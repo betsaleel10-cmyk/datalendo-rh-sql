@@ -1,0 +1,1107 @@
+{
+  "q1": [
+    {
+      "employes_actifs": 1300
+    }
+  ],
+  "q2": [
+    {
+      "departs_12_derniers_mois": 24
+    }
+  ],
+  "q3": [
+    {
+      "nom_departement": "Direction Générale",
+      "effectif_total": 130,
+      "nb_departs": 23,
+      "taux_turnover_pct": 17.7
+    },
+    {
+      "nom_departement": "Opérations",
+      "effectif_total": 150,
+      "nb_departs": 23,
+      "taux_turnover_pct": 15.3
+    },
+    {
+      "nom_departement": "Juridique",
+      "effectif_total": 161,
+      "nb_departs": 24,
+      "taux_turnover_pct": 14.9
+    },
+    {
+      "nom_departement": "Informatique",
+      "effectif_total": 159,
+      "nb_departs": 23,
+      "taux_turnover_pct": 14.5
+    },
+    {
+      "nom_departement": "Data & Analytics",
+      "effectif_total": 152,
+      "nb_departs": 21,
+      "taux_turnover_pct": 13.8
+    },
+    {
+      "nom_departement": "Marketing",
+      "effectif_total": 150,
+      "nb_departs": 20,
+      "taux_turnover_pct": 13.3
+    },
+    {
+      "nom_departement": "Service Client",
+      "effectif_total": 136,
+      "nb_departs": 16,
+      "taux_turnover_pct": 11.8
+    },
+    {
+      "nom_departement": "Finance",
+      "effectif_total": 139,
+      "nb_departs": 16,
+      "taux_turnover_pct": 11.5
+    },
+    {
+      "nom_departement": "Ressources Humaines",
+      "effectif_total": 164,
+      "nb_departs": 18,
+      "taux_turnover_pct": 11
+    },
+    {
+      "nom_departement": "Ventes",
+      "effectif_total": 159,
+      "nb_departs": 16,
+      "taux_turnover_pct": 10.1
+    }
+  ],
+  "q4": [
+    {
+      "nom_departement": "Finance",
+      "effectif_actif": 123,
+      "salaire_moyen": 3113,
+      "salaire_min": 915,
+      "salaire_max": 4935
+    },
+    {
+      "nom_departement": "Direction Générale",
+      "effectif_actif": 107,
+      "salaire_moyen": 3086,
+      "salaire_min": 811,
+      "salaire_max": 4980
+    },
+    {
+      "nom_departement": "Service Client",
+      "effectif_actif": 120,
+      "salaire_moyen": 3046,
+      "salaire_min": 955,
+      "salaire_max": 4938
+    },
+    {
+      "nom_departement": "Juridique",
+      "effectif_actif": 137,
+      "salaire_moyen": 3006,
+      "salaire_min": 875,
+      "salaire_max": 4988
+    },
+    {
+      "nom_departement": "Informatique",
+      "effectif_actif": 136,
+      "salaire_moyen": 2951,
+      "salaire_min": 802,
+      "salaire_max": 4999
+    },
+    {
+      "nom_departement": "Ventes",
+      "effectif_actif": 143,
+      "salaire_moyen": 2927,
+      "salaire_min": 818,
+      "salaire_max": 4980
+    },
+    {
+      "nom_departement": "Ressources Humaines",
+      "effectif_actif": 146,
+      "salaire_moyen": 2884,
+      "salaire_min": 926,
+      "salaire_max": 4982
+    },
+    {
+      "nom_departement": "Data & Analytics",
+      "effectif_actif": 131,
+      "salaire_moyen": 2753,
+      "salaire_min": 834,
+      "salaire_max": 4998
+    },
+    {
+      "nom_departement": "Opérations",
+      "effectif_actif": 127,
+      "salaire_moyen": 2711,
+      "salaire_min": 816,
+      "salaire_max": 4931
+    },
+    {
+      "nom_departement": "Marketing",
+      "effectif_actif": 130,
+      "salaire_moyen": 2691,
+      "salaire_min": 818,
+      "salaire_max": 4906
+    }
+  ],
+  "q5_count": [
+    {
+      "nb_employes_plus_5ans": 696
+    }
+  ],
+  "q6": [
+    {
+      "nom_departement": "Opérations",
+      "nb_evaluations": 1800,
+      "score_moyen_trimestriel": 74.9
+    },
+    {
+      "nom_departement": "Service Client",
+      "nb_evaluations": 1632,
+      "score_moyen_trimestriel": 74.7
+    },
+    {
+      "nom_departement": "Data & Analytics",
+      "nb_evaluations": 1824,
+      "score_moyen_trimestriel": 74.7
+    },
+    {
+      "nom_departement": "Finance",
+      "nb_evaluations": 1668,
+      "score_moyen_trimestriel": 74.6
+    },
+    {
+      "nom_departement": "Ressources Humaines",
+      "nb_evaluations": 1968,
+      "score_moyen_trimestriel": 74.5
+    },
+    {
+      "nom_departement": "Juridique",
+      "nb_evaluations": 1932,
+      "score_moyen_trimestriel": 74.5
+    },
+    {
+      "nom_departement": "Ventes",
+      "nb_evaluations": 1908,
+      "score_moyen_trimestriel": 74.4
+    },
+    {
+      "nom_departement": "Direction Générale",
+      "nb_evaluations": 1560,
+      "score_moyen_trimestriel": 74.4
+    },
+    {
+      "nom_departement": "Informatique",
+      "nb_evaluations": 1908,
+      "score_moyen_trimestriel": 74.2
+    },
+    {
+      "nom_departement": "Marketing",
+      "nb_evaluations": 1800,
+      "score_moyen_trimestriel": 73.8
+    }
+  ],
+  "q7": [
+    {
+      "id_employe": 493,
+      "nom": "Nom_493",
+      "prenom": "Prenom_493",
+      "nom_departement": "Direction Générale",
+      "score_moyen_3_derniers_trimestres": 98.3
+    },
+    {
+      "id_employe": 1156,
+      "nom": "Nom_1156",
+      "prenom": "Prenom_1156",
+      "nom_departement": "Ressources Humaines",
+      "score_moyen_3_derniers_trimestres": 97.3
+    },
+    {
+      "id_employe": 1009,
+      "nom": "Nom_1009",
+      "prenom": "Prenom_1009",
+      "nom_departement": "Data & Analytics",
+      "score_moyen_3_derniers_trimestres": 96
+    },
+    {
+      "id_employe": 424,
+      "nom": "Nom_424",
+      "prenom": "Prenom_424",
+      "nom_departement": "Opérations",
+      "score_moyen_3_derniers_trimestres": 95
+    },
+    {
+      "id_employe": 536,
+      "nom": "Nom_536",
+      "prenom": "Prenom_536",
+      "nom_departement": "Ventes",
+      "score_moyen_3_derniers_trimestres": 95
+    },
+    {
+      "id_employe": 549,
+      "nom": "Nom_549",
+      "prenom": "Prenom_549",
+      "nom_departement": "Ventes",
+      "score_moyen_3_derniers_trimestres": 94.7
+    },
+    {
+      "id_employe": 852,
+      "nom": "Nom_852",
+      "prenom": "Prenom_852",
+      "nom_departement": "Marketing",
+      "score_moyen_3_derniers_trimestres": 94.7
+    },
+    {
+      "id_employe": 1366,
+      "nom": "Nom_1366",
+      "prenom": "Prenom_1366",
+      "nom_departement": "Opérations",
+      "score_moyen_3_derniers_trimestres": 94.7
+    },
+    {
+      "id_employe": 1490,
+      "nom": "Nom_1490",
+      "prenom": "Prenom_1490",
+      "nom_departement": "Marketing",
+      "score_moyen_3_derniers_trimestres": 94.3
+    },
+    {
+      "id_employe": 233,
+      "nom": "Nom_233",
+      "prenom": "Prenom_233",
+      "nom_departement": "Juridique",
+      "score_moyen_3_derniers_trimestres": 94
+    }
+  ],
+  "q8": [
+    {
+      "id_employe": 1309,
+      "nom": "Nom_1309",
+      "prenom": "Prenom_1309",
+      "nom_departement": "Informatique",
+      "score_moyen_global": 59.4,
+      "nb_evaluations": 12
+    },
+    {
+      "id_employe": 582,
+      "nom": "Nom_582",
+      "prenom": "Prenom_582",
+      "nom_departement": "Informatique",
+      "score_moyen_global": 62,
+      "nb_evaluations": 12
+    },
+    {
+      "id_employe": 1001,
+      "nom": "Nom_1001",
+      "prenom": "Prenom_1001",
+      "nom_departement": "Service Client",
+      "score_moyen_global": 63.2,
+      "nb_evaluations": 12
+    },
+    {
+      "id_employe": 31,
+      "nom": "Nom_31",
+      "prenom": "Prenom_31",
+      "nom_departement": "Ventes",
+      "score_moyen_global": 63.3,
+      "nb_evaluations": 12
+    },
+    {
+      "id_employe": 1425,
+      "nom": "Nom_1425",
+      "prenom": "Prenom_1425",
+      "nom_departement": "Marketing",
+      "score_moyen_global": 63.3,
+      "nb_evaluations": 12
+    },
+    {
+      "id_employe": 1445,
+      "nom": "Nom_1445",
+      "prenom": "Prenom_1445",
+      "nom_departement": "Ventes",
+      "score_moyen_global": 63.3,
+      "nb_evaluations": 12
+    },
+    {
+      "id_employe": 39,
+      "nom": "Nom_39",
+      "prenom": "Prenom_39",
+      "nom_departement": "Opérations",
+      "score_moyen_global": 63.8,
+      "nb_evaluations": 12
+    },
+    {
+      "id_employe": 141,
+      "nom": "Nom_141",
+      "prenom": "Prenom_141",
+      "nom_departement": "Informatique",
+      "score_moyen_global": 63.9,
+      "nb_evaluations": 12
+    },
+    {
+      "id_employe": 366,
+      "nom": "Nom_366",
+      "prenom": "Prenom_366",
+      "nom_departement": "Service Client",
+      "score_moyen_global": 63.9,
+      "nb_evaluations": 12
+    },
+    {
+      "id_employe": 985,
+      "nom": "Nom_985",
+      "prenom": "Prenom_985",
+      "nom_departement": "Marketing",
+      "score_moyen_global": 64.1,
+      "nb_evaluations": 12
+    }
+  ],
+  "q9": [
+    {
+      "cohorte_embauche": "2019",
+      "effectif_cohorte": 280,
+      "toujours_actifs": 245,
+      "taux_retention_pct": 87.5
+    },
+    {
+      "cohorte_embauche": "2020",
+      "effectif_cohorte": 288,
+      "toujours_actifs": 246,
+      "taux_retention_pct": 85.4
+    },
+    {
+      "cohorte_embauche": "2021",
+      "effectif_cohorte": 331,
+      "toujours_actifs": 293,
+      "taux_retention_pct": 88.5
+    },
+    {
+      "cohorte_embauche": "2022",
+      "effectif_cohorte": 317,
+      "toujours_actifs": 271,
+      "taux_retention_pct": 85.5
+    },
+    {
+      "cohorte_embauche": "2023",
+      "effectif_cohorte": 284,
+      "toujours_actifs": 245,
+      "taux_retention_pct": 86.3
+    }
+  ],
+  "q10": [
+    {
+      "nom_departement": "Ressources Humaines",
+      "nb_recrutements_total": 164,
+      "recrutements_moyens_par_an": 32.8
+    },
+    {
+      "nom_departement": "Juridique",
+      "nb_recrutements_total": 161,
+      "recrutements_moyens_par_an": 32.2
+    },
+    {
+      "nom_departement": "Ventes",
+      "nb_recrutements_total": 159,
+      "recrutements_moyens_par_an": 31.8
+    },
+    {
+      "nom_departement": "Informatique",
+      "nb_recrutements_total": 159,
+      "recrutements_moyens_par_an": 31.8
+    },
+    {
+      "nom_departement": "Data & Analytics",
+      "nb_recrutements_total": 152,
+      "recrutements_moyens_par_an": 30.4
+    },
+    {
+      "nom_departement": "Opérations",
+      "nb_recrutements_total": 150,
+      "recrutements_moyens_par_an": 30
+    },
+    {
+      "nom_departement": "Marketing",
+      "nb_recrutements_total": 150,
+      "recrutements_moyens_par_an": 30
+    },
+    {
+      "nom_departement": "Finance",
+      "nb_recrutements_total": 139,
+      "recrutements_moyens_par_an": 27.8
+    },
+    {
+      "nom_departement": "Service Client",
+      "nb_recrutements_total": 136,
+      "recrutements_moyens_par_an": 27.2
+    },
+    {
+      "nom_departement": "Direction Générale",
+      "nb_recrutements_total": 130,
+      "recrutements_moyens_par_an": 26
+    }
+  ],
+  "q11": [
+    {
+      "type_depart": "involontaire",
+      "nb_departs": 101,
+      "pct_departs": 50.5
+    },
+    {
+      "type_depart": "volontaire",
+      "nb_departs": 99,
+      "pct_departs": 49.5
+    }
+  ],
+  "q12": [
+    {
+      "poste": "Analyste",
+      "effectif": 290,
+      "anciennete_moyenne": 4.9,
+      "moins_1an": 3,
+      "de_1_a_3ans": 30,
+      "de_3_a_5ans": 115,
+      "plus_5ans": 142
+    },
+    {
+      "poste": "RH",
+      "effectif": 305,
+      "anciennete_moyenne": 4.8,
+      "moins_1an": 5,
+      "de_1_a_3ans": 40,
+      "de_3_a_5ans": 112,
+      "plus_5ans": 148
+    },
+    {
+      "poste": "Manager",
+      "effectif": 275,
+      "anciennete_moyenne": 4.8,
+      "moins_1an": 5,
+      "de_1_a_3ans": 28,
+      "de_3_a_5ans": 119,
+      "plus_5ans": 123
+    },
+    {
+      "poste": "Developpeur",
+      "effectif": 314,
+      "anciennete_moyenne": 4.8,
+      "moins_1an": 3,
+      "de_1_a_3ans": 30,
+      "de_3_a_5ans": 137,
+      "plus_5ans": 144
+    },
+    {
+      "poste": "Finance",
+      "effectif": 316,
+      "anciennete_moyenne": 4.7,
+      "moins_1an": 8,
+      "de_1_a_3ans": 34,
+      "de_3_a_5ans": 135,
+      "plus_5ans": 139
+    }
+  ],
+  "q13": [
+    {
+      "nb_employes_sans_feedback": 0,
+      "annee_reference": "2024"
+    }
+  ],
+  "q14_summary": [
+    {
+      "niveau_performance": "Faible",
+      "effectif": 500,
+      "score_min": 59.4,
+      "score_max": 72.8
+    },
+    {
+      "niveau_performance": "Moyen",
+      "effectif": 500,
+      "score_min": 72.8,
+      "score_max": 76.3
+    },
+    {
+      "niveau_performance": "Élevé",
+      "effectif": 500,
+      "score_min": 76.3,
+      "score_max": 87.8
+    }
+  ],
+  "q15": [
+    {
+      "nom_departement": "Data & Analytics",
+      "cohorte_embauche": "2019",
+      "effectif": 23,
+      "actifs": 20,
+      "taux_retention_pct": 87,
+      "salaire_moyen": 2692,
+      "anciennete_moyenne": 6.4,
+      "score_performance_moyen": 74.6
+    },
+    {
+      "nom_departement": "Data & Analytics",
+      "cohorte_embauche": "2020",
+      "effectif": 42,
+      "actifs": 36,
+      "taux_retention_pct": 85.7,
+      "salaire_moyen": 2763,
+      "anciennete_moyenne": 5.8,
+      "score_performance_moyen": 74.8
+    },
+    {
+      "nom_departement": "Data & Analytics",
+      "cohorte_embauche": "2021",
+      "effectif": 34,
+      "actifs": 29,
+      "taux_retention_pct": 85.3,
+      "salaire_moyen": 2723,
+      "anciennete_moyenne": 4.8,
+      "score_performance_moyen": 74
+    },
+    {
+      "nom_departement": "Data & Analytics",
+      "cohorte_embauche": "2022",
+      "effectif": 21,
+      "actifs": 18,
+      "taux_retention_pct": 85.7,
+      "salaire_moyen": 2968,
+      "anciennete_moyenne": 3.8,
+      "score_performance_moyen": 75.9
+    },
+    {
+      "nom_departement": "Data & Analytics",
+      "cohorte_embauche": "2023",
+      "effectif": 32,
+      "actifs": 28,
+      "taux_retention_pct": 87.5,
+      "salaire_moyen": 2771,
+      "anciennete_moyenne": 3.3,
+      "score_performance_moyen": 74.6
+    },
+    {
+      "nom_departement": "Direction Générale",
+      "cohorte_embauche": "2019",
+      "effectif": 23,
+      "actifs": 18,
+      "taux_retention_pct": 78.3,
+      "salaire_moyen": 2709,
+      "anciennete_moyenne": 6,
+      "score_performance_moyen": 74.2
+    },
+    {
+      "nom_departement": "Direction Générale",
+      "cohorte_embauche": "2020",
+      "effectif": 26,
+      "actifs": 23,
+      "taux_retention_pct": 88.5,
+      "salaire_moyen": 2894,
+      "anciennete_moyenne": 5.6,
+      "score_performance_moyen": 74.9
+    },
+    {
+      "nom_departement": "Direction Générale",
+      "cohorte_embauche": "2021",
+      "effectif": 30,
+      "actifs": 27,
+      "taux_retention_pct": 90,
+      "salaire_moyen": 3206,
+      "anciennete_moyenne": 4.9,
+      "score_performance_moyen": 74
+    },
+    {
+      "nom_departement": "Direction Générale",
+      "cohorte_embauche": "2022",
+      "effectif": 24,
+      "actifs": 17,
+      "taux_retention_pct": 70.8,
+      "salaire_moyen": 2979,
+      "anciennete_moyenne": 3.8,
+      "score_performance_moyen": 76.1
+    },
+    {
+      "nom_departement": "Direction Générale",
+      "cohorte_embauche": "2023",
+      "effectif": 27,
+      "actifs": 22,
+      "taux_retention_pct": 81.5,
+      "salaire_moyen": 3418,
+      "anciennete_moyenne": 3.1,
+      "score_performance_moyen": 73
+    },
+    {
+      "nom_departement": "Finance",
+      "cohorte_embauche": "2019",
+      "effectif": 26,
+      "actifs": 22,
+      "taux_retention_pct": 84.6,
+      "salaire_moyen": 3149,
+      "anciennete_moyenne": 6.5,
+      "score_performance_moyen": 73.9
+    },
+    {
+      "nom_departement": "Finance",
+      "cohorte_embauche": "2020",
+      "effectif": 28,
+      "actifs": 27,
+      "taux_retention_pct": 96.4,
+      "salaire_moyen": 3274,
+      "anciennete_moyenne": 6,
+      "score_performance_moyen": 74.8
+    },
+    {
+      "nom_departement": "Finance",
+      "cohorte_embauche": "2021",
+      "effectif": 29,
+      "actifs": 26,
+      "taux_retention_pct": 89.7,
+      "salaire_moyen": 2902,
+      "anciennete_moyenne": 4.9,
+      "score_performance_moyen": 75.5
+    },
+    {
+      "nom_departement": "Finance",
+      "cohorte_embauche": "2022",
+      "effectif": 30,
+      "actifs": 26,
+      "taux_retention_pct": 86.7,
+      "salaire_moyen": 2919,
+      "anciennete_moyenne": 3.8,
+      "score_performance_moyen": 74.5
+    },
+    {
+      "nom_departement": "Finance",
+      "cohorte_embauche": "2023",
+      "effectif": 26,
+      "actifs": 22,
+      "taux_retention_pct": 84.6,
+      "salaire_moyen": 3037,
+      "anciennete_moyenne": 3.3,
+      "score_performance_moyen": 74.2
+    },
+    {
+      "nom_departement": "Informatique",
+      "cohorte_embauche": "2019",
+      "effectif": 26,
+      "actifs": 22,
+      "taux_retention_pct": 84.6,
+      "salaire_moyen": 3004,
+      "anciennete_moyenne": 6.6,
+      "score_performance_moyen": 75.4
+    },
+    {
+      "nom_departement": "Informatique",
+      "cohorte_embauche": "2020",
+      "effectif": 25,
+      "actifs": 21,
+      "taux_retention_pct": 84,
+      "salaire_moyen": 3044,
+      "anciennete_moyenne": 5.5,
+      "score_performance_moyen": 73.3
+    },
+    {
+      "nom_departement": "Informatique",
+      "cohorte_embauche": "2021",
+      "effectif": 36,
+      "actifs": 29,
+      "taux_retention_pct": 80.6,
+      "salaire_moyen": 3063,
+      "anciennete_moyenne": 4.9,
+      "score_performance_moyen": 74.4
+    },
+    {
+      "nom_departement": "Informatique",
+      "cohorte_embauche": "2022",
+      "effectif": 39,
+      "actifs": 36,
+      "taux_retention_pct": 92.3,
+      "salaire_moyen": 3103,
+      "anciennete_moyenne": 3.9,
+      "score_performance_moyen": 73.7
+    },
+    {
+      "nom_departement": "Informatique",
+      "cohorte_embauche": "2023",
+      "effectif": 33,
+      "actifs": 28,
+      "taux_retention_pct": 84.8,
+      "salaire_moyen": 2720,
+      "anciennete_moyenne": 3.3,
+      "score_performance_moyen": 74.4
+    },
+    {
+      "nom_departement": "Juridique",
+      "cohorte_embauche": "2019",
+      "effectif": 24,
+      "actifs": 20,
+      "taux_retention_pct": 83.3,
+      "salaire_moyen": 3216,
+      "anciennete_moyenne": 6.5,
+      "score_performance_moyen": 74.3
+    },
+    {
+      "nom_departement": "Juridique",
+      "cohorte_embauche": "2020",
+      "effectif": 35,
+      "actifs": 27,
+      "taux_retention_pct": 77.1,
+      "salaire_moyen": 3293,
+      "anciennete_moyenne": 5.4,
+      "score_performance_moyen": 74.1
+    },
+    {
+      "nom_departement": "Juridique",
+      "cohorte_embauche": "2021",
+      "effectif": 45,
+      "actifs": 41,
+      "taux_retention_pct": 91.1,
+      "salaire_moyen": 2851,
+      "anciennete_moyenne": 4.9,
+      "score_performance_moyen": 74.4
+    },
+    {
+      "nom_departement": "Juridique",
+      "cohorte_embauche": "2022",
+      "effectif": 29,
+      "actifs": 27,
+      "taux_retention_pct": 93.1,
+      "salaire_moyen": 2835,
+      "anciennete_moyenne": 4.2,
+      "score_performance_moyen": 75.3
+    },
+    {
+      "nom_departement": "Juridique",
+      "cohorte_embauche": "2023",
+      "effectif": 28,
+      "actifs": 22,
+      "taux_retention_pct": 78.6,
+      "salaire_moyen": 2577,
+      "anciennete_moyenne": 2.8,
+      "score_performance_moyen": 74.5
+    },
+    {
+      "nom_departement": "Marketing",
+      "cohorte_embauche": "2019",
+      "effectif": 27,
+      "actifs": 25,
+      "taux_retention_pct": 92.6,
+      "salaire_moyen": 3118,
+      "anciennete_moyenne": 7,
+      "score_performance_moyen": 72.8
+    },
+    {
+      "nom_departement": "Marketing",
+      "cohorte_embauche": "2020",
+      "effectif": 23,
+      "actifs": 21,
+      "taux_retention_pct": 91.3,
+      "salaire_moyen": 2521,
+      "anciennete_moyenne": 5.8,
+      "score_performance_moyen": 73.4
+    },
+    {
+      "nom_departement": "Marketing",
+      "cohorte_embauche": "2021",
+      "effectif": 34,
+      "actifs": 29,
+      "taux_retention_pct": 85.3,
+      "salaire_moyen": 2500,
+      "anciennete_moyenne": 4.8,
+      "score_performance_moyen": 73.7
+    },
+    {
+      "nom_departement": "Marketing",
+      "cohorte_embauche": "2022",
+      "effectif": 35,
+      "actifs": 28,
+      "taux_retention_pct": 80,
+      "salaire_moyen": 2344,
+      "anciennete_moyenne": 3.8,
+      "score_performance_moyen": 74.3
+    },
+    {
+      "nom_departement": "Marketing",
+      "cohorte_embauche": "2023",
+      "effectif": 31,
+      "actifs": 27,
+      "taux_retention_pct": 87.1,
+      "salaire_moyen": 3062,
+      "anciennete_moyenne": 3.3,
+      "score_performance_moyen": 74.6
+    },
+    {
+      "nom_departement": "Opérations",
+      "cohorte_embauche": "2019",
+      "effectif": 30,
+      "actifs": 25,
+      "taux_retention_pct": 83.3,
+      "salaire_moyen": 2674,
+      "anciennete_moyenne": 6.4,
+      "score_performance_moyen": 75.4
+    },
+    {
+      "nom_departement": "Opérations",
+      "cohorte_embauche": "2020",
+      "effectif": 29,
+      "actifs": 23,
+      "taux_retention_pct": 79.3,
+      "salaire_moyen": 3142,
+      "anciennete_moyenne": 5.4,
+      "score_performance_moyen": 73.3
+    },
+    {
+      "nom_departement": "Opérations",
+      "cohorte_embauche": "2021",
+      "effectif": 26,
+      "actifs": 22,
+      "taux_retention_pct": 84.6,
+      "salaire_moyen": 2545,
+      "anciennete_moyenne": 4.8,
+      "score_performance_moyen": 75.1
+    },
+    {
+      "nom_departement": "Opérations",
+      "cohorte_embauche": "2022",
+      "effectif": 32,
+      "actifs": 25,
+      "taux_retention_pct": 78.1,
+      "salaire_moyen": 2645,
+      "anciennete_moyenne": 3.7,
+      "score_performance_moyen": 74.9
+    },
+    {
+      "nom_departement": "Opérations",
+      "cohorte_embauche": "2023",
+      "effectif": 33,
+      "actifs": 32,
+      "taux_retention_pct": 97,
+      "salaire_moyen": 2882,
+      "anciennete_moyenne": 3.1,
+      "score_performance_moyen": 75.5
+    },
+    {
+      "nom_departement": "Ressources Humaines",
+      "cohorte_embauche": "2019",
+      "effectif": 47,
+      "actifs": 42,
+      "taux_retention_pct": 89.4,
+      "salaire_moyen": 2719,
+      "anciennete_moyenne": 6.7,
+      "score_performance_moyen": 74.7
+    },
+    {
+      "nom_departement": "Ressources Humaines",
+      "cohorte_embauche": "2020",
+      "effectif": 22,
+      "actifs": 18,
+      "taux_retention_pct": 81.8,
+      "salaire_moyen": 2834,
+      "anciennete_moyenne": 5.4,
+      "score_performance_moyen": 74.2
+    },
+    {
+      "nom_departement": "Ressources Humaines",
+      "cohorte_embauche": "2021",
+      "effectif": 37,
+      "actifs": 33,
+      "taux_retention_pct": 89.2,
+      "salaire_moyen": 2931,
+      "anciennete_moyenne": 4.9,
+      "score_performance_moyen": 74.7
+    },
+    {
+      "nom_departement": "Ressources Humaines",
+      "cohorte_embauche": "2022",
+      "effectif": 34,
+      "actifs": 32,
+      "taux_retention_pct": 94.1,
+      "salaire_moyen": 2656,
+      "anciennete_moyenne": 4.1,
+      "score_performance_moyen": 73.7
+    },
+    {
+      "nom_departement": "Ressources Humaines",
+      "cohorte_embauche": "2023",
+      "effectif": 24,
+      "actifs": 21,
+      "taux_retention_pct": 87.5,
+      "salaire_moyen": 3396,
+      "anciennete_moyenne": 3.3,
+      "score_performance_moyen": 75.4
+    },
+    {
+      "nom_departement": "Service Client",
+      "cohorte_embauche": "2019",
+      "effectif": 23,
+      "actifs": 21,
+      "taux_retention_pct": 91.3,
+      "salaire_moyen": 2768,
+      "anciennete_moyenne": 6.9,
+      "score_performance_moyen": 73
+    },
+    {
+      "nom_departement": "Service Client",
+      "cohorte_embauche": "2020",
+      "effectif": 23,
+      "actifs": 18,
+      "taux_retention_pct": 78.3,
+      "salaire_moyen": 2997,
+      "anciennete_moyenne": 5.4,
+      "score_performance_moyen": 73.9
+    },
+    {
+      "nom_departement": "Service Client",
+      "cohorte_embauche": "2021",
+      "effectif": 31,
+      "actifs": 30,
+      "taux_retention_pct": 96.8,
+      "salaire_moyen": 2885,
+      "anciennete_moyenne": 5.1,
+      "score_performance_moyen": 76
+    },
+    {
+      "nom_departement": "Service Client",
+      "cohorte_embauche": "2022",
+      "effectif": 36,
+      "actifs": 31,
+      "taux_retention_pct": 86.1,
+      "salaire_moyen": 3251,
+      "anciennete_moyenne": 3.9,
+      "score_performance_moyen": 75.9
+    },
+    {
+      "nom_departement": "Service Client",
+      "cohorte_embauche": "2023",
+      "effectif": 23,
+      "actifs": 20,
+      "taux_retention_pct": 87,
+      "salaire_moyen": 3212,
+      "anciennete_moyenne": 3.1,
+      "score_performance_moyen": 73.6
+    },
+    {
+      "nom_departement": "Ventes",
+      "cohorte_embauche": "2019",
+      "effectif": 31,
+      "actifs": 30,
+      "taux_retention_pct": 96.8,
+      "salaire_moyen": 2807,
+      "anciennete_moyenne": 7,
+      "score_performance_moyen": 74.1
+    },
+    {
+      "nom_departement": "Ventes",
+      "cohorte_embauche": "2020",
+      "effectif": 35,
+      "actifs": 32,
+      "taux_retention_pct": 91.4,
+      "salaire_moyen": 3083,
+      "anciennete_moyenne": 5.8,
+      "score_performance_moyen": 74.3
+    },
+    {
+      "nom_departement": "Ventes",
+      "cohorte_embauche": "2021",
+      "effectif": 29,
+      "actifs": 27,
+      "taux_retention_pct": 93.1,
+      "salaire_moyen": 2737,
+      "anciennete_moyenne": 4.9,
+      "score_performance_moyen": 72.1
+    },
+    {
+      "nom_departement": "Ventes",
+      "cohorte_embauche": "2022",
+      "effectif": 37,
+      "actifs": 31,
+      "taux_retention_pct": 83.8,
+      "salaire_moyen": 2876,
+      "anciennete_moyenne": 4,
+      "score_performance_moyen": 76.3
+    },
+    {
+      "nom_departement": "Ventes",
+      "cohorte_embauche": "2023",
+      "effectif": 27,
+      "actifs": 23,
+      "taux_retention_pct": 85.2,
+      "salaire_moyen": 3126,
+      "anciennete_moyenne": 2.9,
+      "score_performance_moyen": 74.8
+    }
+  ],
+  "extra_budget": [
+    {
+      "nom_departement": "Data & Analytics",
+      "budget": 565838,
+      "masse_salariale_actifs": 360684
+    },
+    {
+      "nom_departement": "Direction Générale",
+      "budget": 337337,
+      "masse_salariale_actifs": 330193
+    },
+    {
+      "nom_departement": "Finance",
+      "budget": 871155,
+      "masse_salariale_actifs": 382902
+    },
+    {
+      "nom_departement": "Informatique",
+      "budget": 331932,
+      "masse_salariale_actifs": 401385
+    },
+    {
+      "nom_departement": "Juridique",
+      "budget": 254886,
+      "masse_salariale_actifs": 411762
+    },
+    {
+      "nom_departement": "Marketing",
+      "budget": 459178,
+      "masse_salariale_actifs": 349887
+    },
+    {
+      "nom_departement": "Opérations",
+      "budget": 932180,
+      "masse_salariale_actifs": 344333
+    },
+    {
+      "nom_departement": "Ressources Humaines",
+      "budget": 321958,
+      "masse_salariale_actifs": 421077
+    },
+    {
+      "nom_departement": "Service Client",
+      "budget": 310268,
+      "masse_salariale_actifs": 365554
+    },
+    {
+      "nom_departement": "Ventes",
+      "budget": 844167,
+      "masse_salariale_actifs": 418509
+    }
+  ],
+  "extra_poste_score": [
+    {
+      "poste": "Analyste",
+      "score_moyen": 74.8,
+      "effectif": 290
+    },
+    {
+      "poste": "Finance",
+      "score_moyen": 74.6,
+      "effectif": 316
+    },
+    {
+      "poste": "Developpeur",
+      "score_moyen": 74.5,
+      "effectif": 314
+    },
+    {
+      "poste": "RH",
+      "score_moyen": 74.4,
+      "effectif": 305
+    },
+    {
+      "poste": "Manager",
+      "score_moyen": 74.1,
+      "effectif": 275
+    }
+  ]
+}

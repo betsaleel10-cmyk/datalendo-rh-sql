@@ -1,0 +1,1501 @@
+id_employe,nom,prenom,poste,nom_departement,date_embauche,date_depart,statut,salaire,cohorte_embauche,anciennete_annees,score_performance_moyen,nb_evaluations,categorie_performance
+1,Nom_1,Prenom_1,Analyste,Juridique,2020-04-11,,Actif,3500,2020,6.4,65.9,12,Faible
+2,Nom_2,Prenom_2,Finance,Juridique,2022-05-23,,Actif,4429,2022,4.2,77,12,Élevé
+3,Nom_3,Prenom_3,Manager,Ressources Humaines,2019-11-27,,Actif,2447,2019,6.7,68.3,12,Faible
+4,Nom_4,Prenom_4,Manager,Finance,2023-01-22,,Actif,4118,2023,3.6,71.1,12,Faible
+5,Nom_5,Prenom_5,Manager,Marketing,2019-03-29,,Actif,4487,2019,7.4,73.3,12,Moyen
+6,Nom_6,Prenom_6,Finance,Data & Analytics,2022-10-28,2023-11-22,Parti,1396,2022,1.1,76.9,12,Élevé
+7,Nom_7,Prenom_7,Analyste,Direction Générale,2022-01-28,,Actif,1284,2022,4.6,79.3,12,Élevé
+8,Nom_8,Prenom_8,Finance,Juridique,2021-05-21,,Actif,1445,2021,5.3,70.3,12,Faible
+9,Nom_9,Prenom_9,Finance,Service Client,2023-08-15,,Actif,3889,2023,3,74,12,Moyen
+10,Nom_10,Prenom_10,Manager,Ventes,2019-05-11,,Actif,1520,2019,7.3,68.5,12,Faible
+11,Nom_11,Prenom_11,Developpeur,Service Client,2023-08-13,,Actif,1298,2023,3,72.6,12,Faible
+12,Nom_12,Prenom_12,Analyste,Ressources Humaines,2022-08-25,2026-04-12,Parti,2473,2022,3.6,75.3,12,Moyen
+13,Nom_13,Prenom_13,Manager,Ressources Humaines,2021-02-08,,Actif,3867,2021,5.5,82.5,12,Élevé
+14,Nom_14,Prenom_14,Developpeur,Opérations,2019-12-10,,Actif,914,2019,6.7,72.1,12,Faible
+15,Nom_15,Prenom_15,Developpeur,Finance,2023-02-24,,Actif,3779,2023,3.5,73.8,12,Moyen
+16,Nom_16,Prenom_16,RH,Direction Générale,2022-12-08,,Actif,2536,2022,3.7,74,12,Moyen
+17,Nom_17,Prenom_17,Analyste,Juridique,2021-03-16,,Actif,4411,2021,5.4,81.3,12,Élevé
+18,Nom_18,Prenom_18,Developpeur,Service Client,2020-01-21,,Actif,3053,2020,6.6,72.6,12,Faible
+19,Nom_19,Prenom_19,Manager,Ventes,2022-04-30,,Actif,3094,2022,4.3,78.7,12,Élevé
+20,Nom_20,Prenom_20,RH,Ressources Humaines,2021-08-13,,Actif,4430,2021,5,80.2,12,Élevé
+21,Nom_21,Prenom_21,Analyste,Ressources Humaines,2019-10-04,,Actif,946,2019,6.9,72.1,12,Faible
+22,Nom_22,Prenom_22,Finance,Finance,2022-03-30,,Actif,4782,2022,4.4,76.2,12,Moyen
+23,Nom_23,Prenom_23,Manager,Ventes,2020-04-04,2024-03-06,Parti,4253,2020,3.9,77.8,12,Élevé
+24,Nom_24,Prenom_24,Developpeur,Ventes,2022-08-30,,Actif,3210,2022,4,77.7,12,Élevé
+25,Nom_25,Prenom_25,Developpeur,Finance,2019-01-22,,Actif,936,2019,7.6,80.9,12,Élevé
+26,Nom_26,Prenom_26,Manager,Ressources Humaines,2019-09-10,,Actif,4160,2019,6.9,71,12,Faible
+27,Nom_27,Prenom_27,Developpeur,Direction Générale,2021-01-17,,Actif,3805,2021,5.6,72.9,12,Moyen
+28,Nom_28,Prenom_28,RH,Marketing,2021-05-06,,Actif,4352,2021,5.3,72.3,12,Faible
+29,Nom_29,Prenom_29,Analyste,Marketing,2023-05-04,,Actif,818,2023,3.3,67.9,12,Faible
+30,Nom_30,Prenom_30,RH,Finance,2020-04-19,,Actif,3042,2020,6.3,68.4,12,Faible
+31,Nom_31,Prenom_31,Developpeur,Ventes,2021-12-18,,Actif,1248,2021,4.7,63.3,12,Faible
+32,Nom_32,Prenom_32,Finance,Juridique,2020-05-25,,Actif,2748,2020,6.2,73,12,Moyen
+33,Nom_33,Prenom_33,Analyste,Finance,2023-09-02,2028-08-03,Parti,1745,2023,4.9,75.3,12,Moyen
+34,Nom_34,Prenom_34,Analyste,Direction Générale,2023-02-08,2028-03-12,Parti,2720,2023,5.1,69.2,12,Faible
+35,Nom_35,Prenom_35,Manager,Finance,2020-11-30,,Actif,3777,2020,5.7,73.8,12,Moyen
+36,Nom_36,Prenom_36,Manager,Informatique,2021-09-02,2026-01-10,Parti,4988,2021,4.4,68.2,12,Faible
+37,Nom_37,Prenom_37,Finance,Service Client,2023-12-12,,Actif,4815,2023,2.7,77.5,12,Élevé
+38,Nom_38,Prenom_38,Analyste,Ventes,2019-07-09,,Actif,1038,2019,7.1,74.3,12,Moyen
+39,Nom_39,Prenom_39,Finance,Opérations,2021-08-15,,Actif,1004,2021,5,63.8,12,Faible
+40,Nom_40,Prenom_40,Manager,Opérations,2020-11-17,,Actif,3407,2020,5.8,67.9,12,Faible
+41,Nom_41,Prenom_41,Manager,Ventes,2021-08-15,,Actif,4188,2021,5,79.5,12,Élevé
+42,Nom_42,Prenom_42,Analyste,Direction Générale,2020-07-16,,Actif,3772,2020,6.1,77.1,12,Élevé
+43,Nom_43,Prenom_43,RH,Informatique,2023-05-10,,Actif,3487,2023,3.3,73.3,12,Moyen
+44,Nom_44,Prenom_44,Developpeur,Informatique,2022-06-21,,Actif,4966,2022,4.2,71.6,12,Faible
+45,Nom_45,Prenom_45,Manager,Ressources Humaines,2021-04-11,,Actif,2148,2021,5.4,71.5,12,Faible
+46,Nom_46,Prenom_46,Manager,Service Client,2023-03-09,,Actif,1616,2023,3.5,77.2,12,Élevé
+47,Nom_47,Prenom_47,RH,Marketing,2022-02-28,,Actif,1620,2022,4.5,74.2,12,Moyen
+48,Nom_48,Prenom_48,RH,Data & Analytics,2023-02-17,,Actif,992,2023,3.5,74.8,12,Moyen
+49,Nom_49,Prenom_49,Finance,Direction Générale,2020-10-08,,Actif,2576,2020,5.9,73.5,12,Moyen
+50,Nom_50,Prenom_50,Finance,Data & Analytics,2019-01-21,2019-12-06,Parti,4445,2019,0.9,75.3,12,Moyen
+51,Nom_51,Prenom_51,Developpeur,Data & Analytics,2021-04-20,,Actif,1050,2021,5.3,68.6,12,Faible
+52,Nom_52,Prenom_52,Developpeur,Ventes,2019-06-16,,Actif,2588,2019,7.2,70.3,12,Faible
+53,Nom_53,Prenom_53,Analyste,Opérations,2022-07-21,,Actif,4500,2022,4.1,76.8,12,Élevé
+54,Nom_54,Prenom_54,Finance,Opérations,2020-01-23,2022-01-12,Parti,3263,2020,2,74.3,12,Moyen
+55,Nom_55,Prenom_55,Manager,Marketing,2020-08-23,,Actif,1967,2020,6,70.7,12,Faible
+56,Nom_56,Prenom_56,Finance,Ventes,2019-11-12,,Actif,4693,2019,6.8,75.4,12,Moyen
+57,Nom_57,Prenom_57,Manager,Data & Analytics,2019-01-14,,Actif,1896,2019,7.6,74.6,12,Moyen
+58,Nom_58,Prenom_58,RH,Juridique,2019-08-30,,Actif,3479,2019,7,71.3,12,Faible
+59,Nom_59,Prenom_59,Finance,Opérations,2021-02-15,,Actif,2647,2021,5.5,73.8,12,Moyen
+60,Nom_60,Prenom_60,RH,Direction Générale,2022-10-01,2027-02-11,Parti,4704,2022,4.4,71.5,12,Faible
+61,Nom_61,Prenom_61,Developpeur,Direction Générale,2020-07-18,,Actif,1304,2020,6.1,73.1,12,Moyen
+62,Nom_62,Prenom_62,Developpeur,Ressources Humaines,2021-06-16,,Actif,2421,2021,5.2,77.5,12,Élevé
+63,Nom_63,Prenom_63,Analyste,Finance,2022-09-25,,Actif,3272,2022,3.9,73.5,12,Moyen
+64,Nom_64,Prenom_64,Finance,Juridique,2019-04-02,,Actif,3346,2019,7.4,78.1,12,Élevé
+65,Nom_65,Prenom_65,RH,Opérations,2022-10-22,,Actif,2187,2022,3.8,74.3,12,Moyen
+66,Nom_66,Prenom_66,Manager,Informatique,2021-08-13,,Actif,3794,2021,5,79,12,Élevé
+67,Nom_67,Prenom_67,Developpeur,Opérations,2023-01-18,,Actif,4616,2023,3.6,77.3,12,Élevé
+68,Nom_68,Prenom_68,Developpeur,Ressources Humaines,2022-12-22,,Actif,1517,2022,3.7,70.4,12,Faible
+69,Nom_69,Prenom_69,Manager,Direction Générale,2020-05-23,,Actif,4284,2020,6.2,72.8,12,Moyen
+70,Nom_70,Prenom_70,RH,Data & Analytics,2021-02-14,,Actif,1458,2021,5.5,72.3,12,Faible
+71,Nom_71,Prenom_71,RH,Informatique,2019-02-04,,Actif,4808,2019,7.5,71.6,12,Faible
+72,Nom_72,Prenom_72,Finance,Ventes,2019-07-25,,Actif,4564,2019,7.1,73.8,12,Moyen
+73,Nom_73,Prenom_73,Finance,Service Client,2022-01-09,,Actif,3789,2022,4.6,79.6,12,Élevé
+74,Nom_74,Prenom_74,Analyste,Data & Analytics,2023-05-05,,Actif,2904,2023,3.3,79.8,12,Élevé
+75,Nom_75,Prenom_75,Developpeur,Service Client,2022-11-12,,Actif,2055,2022,3.8,76.8,12,Élevé
+76,Nom_76,Prenom_76,Finance,Juridique,2021-10-22,,Actif,3282,2021,4.8,68.3,12,Faible
+77,Nom_77,Prenom_77,RH,Finance,2021-10-18,,Actif,1183,2021,4.8,70.3,12,Faible
+78,Nom_78,Prenom_78,Manager,Informatique,2022-11-14,,Actif,3407,2022,3.8,73.6,12,Moyen
+79,Nom_79,Prenom_79,RH,Marketing,2020-07-19,,Actif,993,2020,6.1,75.1,12,Moyen
+80,Nom_80,Prenom_80,Developpeur,Informatique,2022-02-03,,Actif,4607,2022,4.5,73.5,12,Moyen
+81,Nom_81,Prenom_81,RH,Opérations,2023-12-01,,Actif,4519,2023,2.7,73,12,Moyen
+82,Nom_82,Prenom_82,Analyste,Direction Générale,2023-02-09,,Actif,3381,2023,3.5,71.8,12,Faible
+83,Nom_83,Prenom_83,Developpeur,Opérations,2020-12-03,,Actif,3365,2020,5.7,71.3,12,Faible
+84,Nom_84,Prenom_84,Manager,Opérations,2020-02-06,,Actif,3563,2020,6.5,72,12,Faible
+85,Nom_85,Prenom_85,Analyste,Juridique,2020-12-30,,Actif,3598,2020,5.6,76.2,12,Moyen
+86,Nom_86,Prenom_86,Developpeur,Data & Analytics,2023-04-29,,Actif,3139,2023,3.3,67.8,12,Faible
+87,Nom_87,Prenom_87,Manager,Marketing,2019-06-11,,Actif,4206,2019,7.2,75.7,12,Moyen
+88,Nom_88,Prenom_88,Analyste,Marketing,2019-07-21,,Actif,1531,2019,7.1,69.8,12,Faible
+89,Nom_89,Prenom_89,Analyste,Opérations,2021-09-22,,Actif,3672,2021,4.9,72.9,12,Moyen
+90,Nom_90,Prenom_90,Developpeur,Service Client,2019-09-27,,Actif,3920,2019,6.9,77.8,12,Élevé
+91,Nom_91,Prenom_91,Finance,Juridique,2021-03-26,,Actif,4977,2021,5.4,70.6,12,Faible
+92,Nom_92,Prenom_92,Analyste,Opérations,2022-07-18,,Actif,3404,2022,4.1,75.7,12,Moyen
+93,Nom_93,Prenom_93,Analyste,Finance,2020-03-31,,Actif,3182,2020,6.4,78.3,12,Élevé
+94,Nom_94,Prenom_94,Manager,Direction Générale,2023-01-25,2024-04-18,Parti,1331,2023,1.2,73.7,12,Moyen
+95,Nom_95,Prenom_95,RH,Data & Analytics,2023-10-17,,Actif,1434,2023,2.8,67.3,12,Faible
+96,Nom_96,Prenom_96,Developpeur,Ventes,2022-06-29,,Actif,2569,2022,4.1,78.3,12,Élevé
+97,Nom_97,Prenom_97,Developpeur,Finance,2021-10-13,,Actif,4604,2021,4.9,81.8,12,Élevé
+98,Nom_98,Prenom_98,Finance,Service Client,2023-09-22,,Actif,3170,2023,2.9,76,12,Moyen
+99,Nom_99,Prenom_99,Finance,Informatique,2019-10-23,,Actif,802,2019,6.8,71.7,12,Faible
+100,Nom_100,Prenom_100,Developpeur,Informatique,2023-10-15,2029-02-27,Parti,1005,2023,5.4,66.6,12,Faible
+101,Nom_101,Prenom_101,Finance,Finance,2020-12-20,,Actif,4935,2020,5.7,66.8,12,Faible
+102,Nom_102,Prenom_102,Manager,Opérations,2023-11-08,,Actif,3421,2023,2.8,73.8,12,Moyen
+103,Nom_103,Prenom_103,Developpeur,Ventes,2019-12-04,,Actif,3690,2019,6.7,70.8,12,Faible
+104,Nom_104,Prenom_104,Finance,Ressources Humaines,2021-05-28,2024-09-24,Parti,3993,2021,3.3,71.7,12,Faible
+105,Nom_105,Prenom_105,Developpeur,Ressources Humaines,2021-12-12,,Actif,3466,2021,4.7,79.2,12,Élevé
+106,Nom_106,Prenom_106,RH,Service Client,2021-03-02,,Actif,4106,2021,5.5,72.5,12,Faible
+107,Nom_107,Prenom_107,Analyste,Opérations,2019-08-05,,Actif,1697,2019,7,75.6,12,Moyen
+108,Nom_108,Prenom_108,Developpeur,Marketing,2021-02-02,,Actif,1885,2021,5.5,71.9,12,Faible
+109,Nom_109,Prenom_109,Analyste,Marketing,2019-07-07,,Actif,2079,2019,7.1,76.1,12,Moyen
+110,Nom_110,Prenom_110,Finance,Data & Analytics,2020-01-15,,Actif,1470,2020,6.6,78.8,12,Élevé
+111,Nom_111,Prenom_111,Analyste,Ventes,2020-05-07,,Actif,2305,2020,6.3,72.8,12,Faible
+112,Nom_112,Prenom_112,Developpeur,Ventes,2021-11-30,,Actif,4375,2021,4.7,66.8,12,Faible
+113,Nom_113,Prenom_113,RH,Informatique,2022-03-26,,Actif,2755,2022,4.4,74,12,Moyen
+114,Nom_114,Prenom_114,Finance,Juridique,2019-01-15,,Actif,1049,2019,7.6,68.4,12,Faible
+115,Nom_115,Prenom_115,Developpeur,Service Client,2019-03-06,2023-07-15,Parti,2692,2019,4.4,73.1,12,Moyen
+116,Nom_116,Prenom_116,Finance,Ressources Humaines,2020-06-04,,Actif,4239,2020,6.2,73.8,12,Moyen
+117,Nom_117,Prenom_117,Manager,Service Client,2022-09-29,,Actif,2653,2022,3.9,75.9,12,Moyen
+118,Nom_118,Prenom_118,Analyste,Marketing,2022-02-26,,Actif,3654,2022,4.5,66.5,12,Faible
+119,Nom_119,Prenom_119,Manager,Marketing,2020-10-09,,Actif,2303,2020,5.9,76.1,12,Moyen
+120,Nom_120,Prenom_120,Developpeur,Finance,2023-02-04,,Actif,4185,2023,3.5,74,12,Moyen
+121,Nom_121,Prenom_121,RH,Data & Analytics,2021-12-22,2026-03-11,Parti,4371,2021,4.2,79.4,12,Élevé
+122,Nom_122,Prenom_122,Finance,Ventes,2022-03-08,,Actif,4592,2022,4.5,74.5,12,Moyen
+123,Nom_123,Prenom_123,Analyste,Direction Générale,2023-03-03,,Actif,4226,2023,3.5,80.7,12,Élevé
+124,Nom_124,Prenom_124,Finance,Service Client,2020-08-15,2022-07-01,Parti,843,2020,1.9,76.9,12,Élevé
+125,Nom_125,Prenom_125,Developpeur,Marketing,2020-01-27,,Actif,4412,2020,6.6,73.9,12,Moyen
+126,Nom_126,Prenom_126,Finance,Juridique,2023-08-26,,Actif,3418,2023,3,79.5,12,Élevé
+127,Nom_127,Prenom_127,Analyste,Informatique,2020-02-23,,Actif,3963,2020,6.5,76.5,12,Élevé
+128,Nom_128,Prenom_128,Developpeur,Ressources Humaines,2019-10-16,,Actif,2088,2019,6.8,76,12,Moyen
+129,Nom_129,Prenom_129,Finance,Data & Analytics,2020-01-14,,Actif,3742,2020,6.6,80.8,12,Élevé
+130,Nom_130,Prenom_130,RH,Juridique,2023-12-02,,Actif,1019,2023,2.7,76.7,12,Élevé
+131,Nom_131,Prenom_131,Developpeur,Data & Analytics,2023-02-22,,Actif,2725,2023,3.5,74.4,12,Moyen
+132,Nom_132,Prenom_132,Developpeur,Finance,2019-08-19,,Actif,3772,2019,7,75.1,12,Moyen
+133,Nom_133,Prenom_133,RH,Direction Générale,2021-10-14,,Actif,4313,2021,4.9,77.8,12,Élevé
+134,Nom_134,Prenom_134,Manager,Marketing,2019-02-10,,Actif,3248,2019,7.5,73.4,12,Moyen
+135,Nom_135,Prenom_135,Analyste,Informatique,2021-11-17,,Actif,4271,2021,4.8,79.2,12,Élevé
+136,Nom_136,Prenom_136,Manager,Juridique,2019-05-15,2022-12-14,Parti,3574,2019,3.6,71.5,12,Faible
+137,Nom_137,Prenom_137,Finance,Data & Analytics,2019-07-20,2020-02-16,Parti,1790,2019,0.6,68.6,12,Faible
+138,Nom_138,Prenom_138,RH,Ventes,2021-02-18,,Actif,3746,2021,5.5,76.7,12,Élevé
+139,Nom_139,Prenom_139,Manager,Finance,2021-07-18,,Actif,2612,2021,5.1,73.6,12,Moyen
+140,Nom_140,Prenom_140,Developpeur,Ventes,2021-11-22,,Actif,1603,2021,4.7,71.3,12,Faible
+141,Nom_141,Prenom_141,Finance,Informatique,2021-12-07,,Actif,1289,2021,4.7,63.9,12,Faible
+142,Nom_142,Prenom_142,Finance,Juridique,2020-05-17,2023-11-15,Parti,4356,2020,3.5,71.2,12,Faible
+143,Nom_143,Prenom_143,Manager,Finance,2020-02-11,,Actif,2293,2020,6.5,74.5,12,Moyen
+144,Nom_144,Prenom_144,Manager,Juridique,2023-05-17,,Actif,4445,2023,3.3,65.7,12,Faible
+145,Nom_145,Prenom_145,RH,Marketing,2023-10-18,,Actif,3691,2023,2.8,76.9,12,Élevé
+146,Nom_146,Prenom_146,Analyste,Opérations,2021-03-15,,Actif,2505,2021,5.4,77.2,12,Élevé
+147,Nom_147,Prenom_147,Manager,Finance,2019-04-09,,Actif,4316,2019,7.4,71.1,12,Faible
+148,Nom_148,Prenom_148,Manager,Ventes,2020-11-14,,Actif,4140,2020,5.8,79.8,12,Élevé
+149,Nom_149,Prenom_149,Developpeur,Informatique,2020-12-26,2024-09-30,Parti,853,2020,3.8,71.3,12,Faible
+150,Nom_150,Prenom_150,Finance,Direction Générale,2023-04-20,,Actif,3375,2023,3.3,71.8,12,Faible
+151,Nom_151,Prenom_151,Analyste,Marketing,2021-08-18,,Actif,4391,2021,5,71.4,12,Faible
+152,Nom_152,Prenom_152,Developpeur,Opérations,2023-10-29,,Actif,1415,2023,2.8,78.7,12,Élevé
+153,Nom_153,Prenom_153,RH,Direction Générale,2020-09-04,,Actif,1754,2020,6,66.6,12,Faible
+154,Nom_154,Prenom_154,RH,Ressources Humaines,2023-01-25,,Actif,3233,2023,3.6,72.2,12,Faible
+155,Nom_155,Prenom_155,Manager,Marketing,2020-10-04,,Actif,2429,2020,5.9,74.2,12,Moyen
+156,Nom_156,Prenom_156,Manager,Informatique,2023-11-28,,Actif,3581,2023,2.7,71.9,12,Faible
+157,Nom_157,Prenom_157,RH,Data & Analytics,2021-10-25,,Actif,1449,2021,4.8,75.7,12,Moyen
+158,Nom_158,Prenom_158,Manager,Finance,2022-05-26,,Actif,3147,2022,4.2,69.6,12,Faible
+159,Nom_159,Prenom_159,Analyste,Juridique,2020-05-17,,Actif,4078,2020,6.3,74.6,12,Moyen
+160,Nom_160,Prenom_160,Manager,Informatique,2021-02-05,2024-07-31,Parti,3440,2021,3.5,75.6,12,Moyen
+161,Nom_161,Prenom_161,Finance,Finance,2020-02-02,,Actif,4601,2020,6.5,75.5,12,Moyen
+162,Nom_162,Prenom_162,Manager,Direction Générale,2021-05-20,,Actif,3361,2021,5.3,72,12,Faible
+163,Nom_163,Prenom_163,Developpeur,Juridique,2021-03-05,,Actif,4049,2021,5.5,73,12,Moyen
+164,Nom_164,Prenom_164,Analyste,Service Client,2020-01-28,,Actif,1170,2020,6.6,77.6,12,Élevé
+165,Nom_165,Prenom_165,Developpeur,Ventes,2019-07-26,,Actif,1657,2019,7.1,81.3,12,Élevé
+166,Nom_166,Prenom_166,Developpeur,Ressources Humaines,2021-11-04,,Actif,1183,2021,4.8,74.9,12,Moyen
+167,Nom_167,Prenom_167,Finance,Marketing,2023-04-27,,Actif,4677,2023,3.3,74.7,12,Moyen
+168,Nom_168,Prenom_168,Analyste,Informatique,2021-06-10,,Actif,3352,2021,5.2,80.2,12,Élevé
+169,Nom_169,Prenom_169,Analyste,Ressources Humaines,2023-01-24,,Actif,3525,2023,3.6,71.7,12,Faible
+170,Nom_170,Prenom_170,Analyste,Data & Analytics,2023-09-11,,Actif,4834,2023,2.9,75.7,12,Moyen
+171,Nom_171,Prenom_171,Analyste,Finance,2023-05-18,,Actif,4093,2023,3.3,76.4,12,Élevé
+172,Nom_172,Prenom_172,Analyste,Finance,2021-05-13,2024-01-30,Parti,4788,2021,2.7,73.5,12,Moyen
+173,Nom_173,Prenom_173,Finance,Informatique,2021-01-12,,Actif,1722,2021,5.6,72.6,12,Faible
+174,Nom_174,Prenom_174,Manager,Opérations,2022-06-18,2023-12-11,Parti,3715,2022,1.5,70.7,12,Faible
+175,Nom_175,Prenom_175,Developpeur,Opérations,2020-07-17,2025-08-12,Parti,3750,2020,5.1,76.4,12,Élevé
+176,Nom_176,Prenom_176,Analyste,Service Client,2021-10-17,,Actif,3846,2021,4.8,80.8,12,Élevé
+177,Nom_177,Prenom_177,Manager,Ventes,2019-04-06,,Actif,1774,2019,7.4,72.7,12,Faible
+178,Nom_178,Prenom_178,Manager,Juridique,2023-10-24,,Actif,2030,2023,2.8,66.7,12,Faible
+179,Nom_179,Prenom_179,Developpeur,Data & Analytics,2020-04-29,,Actif,3235,2020,6.3,72.1,12,Faible
+180,Nom_180,Prenom_180,Finance,Ressources Humaines,2022-12-01,,Actif,2614,2022,3.7,73,12,Moyen
+181,Nom_181,Prenom_181,RH,Opérations,2019-08-19,,Actif,3734,2019,7,70.8,12,Faible
+182,Nom_182,Prenom_182,RH,Service Client,2021-01-18,,Actif,2163,2021,5.6,74.6,12,Moyen
+183,Nom_183,Prenom_183,Manager,Service Client,2023-08-06,2028-01-28,Parti,4740,2023,4.5,73.2,12,Moyen
+184,Nom_184,Prenom_184,Developpeur,Informatique,2022-04-09,,Actif,1003,2022,4.4,66.3,12,Faible
+185,Nom_185,Prenom_185,RH,Data & Analytics,2020-06-24,,Actif,960,2020,6.2,68.7,12,Faible
+186,Nom_186,Prenom_186,Manager,Direction Générale,2021-11-25,,Actif,1568,2021,4.7,76.1,12,Moyen
+187,Nom_187,Prenom_187,Finance,Juridique,2020-06-08,,Actif,4548,2020,6.2,72.6,12,Faible
+188,Nom_188,Prenom_188,RH,Ventes,2022-03-29,,Actif,3381,2022,4.4,83.5,12,Élevé
+189,Nom_189,Prenom_189,Manager,Marketing,2023-09-19,,Actif,1893,2023,2.9,74.8,12,Moyen
+190,Nom_190,Prenom_190,Manager,Informatique,2022-06-20,2025-07-02,Parti,1407,2022,3,73.3,12,Moyen
+191,Nom_191,Prenom_191,Analyste,Juridique,2022-01-14,,Actif,2340,2022,4.6,75.9,12,Moyen
+192,Nom_192,Prenom_192,Finance,Marketing,2023-12-25,,Actif,3675,2023,2.7,70.4,12,Faible
+193,Nom_193,Prenom_193,Analyste,Marketing,2020-07-31,,Actif,3991,2020,6.1,75.5,12,Moyen
+194,Nom_194,Prenom_194,Developpeur,Data & Analytics,2020-11-12,,Actif,2637,2020,5.8,77.3,12,Élevé
+195,Nom_195,Prenom_195,Analyste,Data & Analytics,2020-07-10,,Actif,1489,2020,6.1,74,12,Moyen
+196,Nom_196,Prenom_196,Analyste,Ressources Humaines,2023-05-17,,Actif,4559,2023,3.3,74.8,12,Moyen
+197,Nom_197,Prenom_197,RH,Service Client,2021-10-09,,Actif,3749,2021,4.9,77.9,12,Élevé
+198,Nom_198,Prenom_198,Manager,Juridique,2020-10-07,,Actif,2903,2020,5.9,72.3,12,Faible
+199,Nom_199,Prenom_199,Finance,Informatique,2021-03-06,,Actif,1165,2021,5.5,75.9,12,Moyen
+200,Nom_200,Prenom_200,Analyste,Finance,2021-11-17,,Actif,4375,2021,4.8,76.3,12,Moyen
+201,Nom_201,Prenom_201,Finance,Informatique,2023-07-02,,Actif,4999,2023,3.1,76,12,Moyen
+202,Nom_202,Prenom_202,Analyste,Ressources Humaines,2023-04-29,,Actif,4972,2023,3.3,75.1,12,Moyen
+203,Nom_203,Prenom_203,Developpeur,Ventes,2022-09-25,,Actif,3178,2022,3.9,83,12,Élevé
+204,Nom_204,Prenom_204,Analyste,Service Client,2023-12-27,,Actif,2005,2023,2.7,77.2,12,Élevé
+205,Nom_205,Prenom_205,RH,Finance,2022-09-16,,Actif,4639,2022,3.9,78.7,12,Élevé
+206,Nom_206,Prenom_206,Manager,Opérations,2023-07-22,,Actif,3535,2023,3.1,73.2,12,Moyen
+207,Nom_207,Prenom_207,Developpeur,Ventes,2023-03-10,,Actif,4147,2023,3.4,72.1,12,Faible
+208,Nom_208,Prenom_208,Analyste,Data & Analytics,2022-10-03,2023-07-09,Parti,2475,2022,0.8,72.5,12,Faible
+209,Nom_209,Prenom_209,Finance,Marketing,2023-02-05,,Actif,1098,2023,3.5,74.3,12,Moyen
+210,Nom_210,Prenom_210,Developpeur,Opérations,2022-06-08,,Actif,1756,2022,4.2,67.8,12,Faible
+211,Nom_211,Prenom_211,Developpeur,Informatique,2019-07-09,,Actif,1914,2019,7.1,69.7,12,Faible
+212,Nom_212,Prenom_212,Analyste,Informatique,2022-06-02,,Actif,3305,2022,4.2,68.8,12,Faible
+213,Nom_213,Prenom_213,Developpeur,Data & Analytics,2022-11-09,,Actif,2274,2022,3.8,76.8,12,Élevé
+214,Nom_214,Prenom_214,Finance,Ressources Humaines,2022-11-01,,Actif,4526,2022,3.8,73.8,12,Moyen
+215,Nom_215,Prenom_215,Developpeur,Juridique,2022-07-30,,Actif,4271,2022,4.1,78.5,12,Élevé
+216,Nom_216,Prenom_216,Finance,Opérations,2020-09-24,,Actif,3628,2020,5.9,69.8,12,Faible
+217,Nom_217,Prenom_217,Analyste,Opérations,2020-09-19,,Actif,3650,2020,5.9,79.6,12,Élevé
+218,Nom_218,Prenom_218,Manager,Direction Générale,2021-08-30,,Actif,3306,2021,5,73.3,12,Moyen
+219,Nom_219,Prenom_219,Developpeur,Ventes,2023-11-04,,Actif,4570,2023,2.8,72.8,12,Faible
+220,Nom_220,Prenom_220,Manager,Service Client,2022-07-06,,Actif,3764,2022,4.1,79.6,12,Élevé
+221,Nom_221,Prenom_221,Finance,Ventes,2022-10-14,,Actif,1749,2022,3.9,76.8,12,Élevé
+222,Nom_222,Prenom_222,Developpeur,Juridique,2020-12-10,2026-01-14,Parti,3650,2020,5.1,75.6,12,Moyen
+223,Nom_223,Prenom_223,RH,Informatique,2023-01-19,,Actif,965,2023,3.6,74.3,12,Moyen
+224,Nom_224,Prenom_224,Manager,Informatique,2022-12-05,,Actif,4286,2022,3.7,74.2,12,Moyen
+225,Nom_225,Prenom_225,Developpeur,Informatique,2020-10-10,,Actif,3309,2020,5.9,81.4,12,Élevé
+226,Nom_226,Prenom_226,Manager,Direction Générale,2019-11-14,,Actif,1719,2019,6.8,75.2,12,Moyen
+227,Nom_227,Prenom_227,Developpeur,Informatique,2023-08-28,,Actif,913,2023,3,84.3,12,Élevé
+228,Nom_228,Prenom_228,Analyste,Juridique,2022-06-02,,Actif,4304,2022,4.2,74.8,12,Moyen
+229,Nom_229,Prenom_229,Manager,Data & Analytics,2022-06-11,,Actif,1791,2022,4.2,72.1,12,Faible
+230,Nom_230,Prenom_230,RH,Service Client,2020-11-14,,Actif,4639,2020,5.8,82.2,12,Élevé
+231,Nom_231,Prenom_231,RH,Juridique,2020-10-25,,Actif,2058,2020,5.8,69.4,12,Faible
+232,Nom_232,Prenom_232,Finance,Service Client,2022-10-29,,Actif,4226,2022,3.8,77.3,12,Élevé
+233,Nom_233,Prenom_233,Developpeur,Juridique,2023-08-23,2024-02-27,Parti,1314,2023,0.5,71.2,12,Faible
+234,Nom_234,Prenom_234,Manager,Informatique,2023-06-20,2028-05-01,Parti,3996,2023,4.9,76.1,12,Moyen
+235,Nom_235,Prenom_235,Finance,Data & Analytics,2023-02-04,,Actif,3384,2023,3.5,74.6,12,Moyen
+236,Nom_236,Prenom_236,Manager,Opérations,2022-06-10,,Actif,867,2022,4.2,79.2,12,Élevé
+237,Nom_237,Prenom_237,Developpeur,Ventes,2023-09-12,,Actif,2396,2023,2.9,75.8,12,Moyen
+238,Nom_238,Prenom_238,RH,Marketing,2022-02-10,,Actif,818,2022,4.5,83.6,12,Élevé
+239,Nom_239,Prenom_239,Analyste,Data & Analytics,2023-03-01,,Actif,3530,2023,3.5,74,12,Moyen
+240,Nom_240,Prenom_240,RH,Opérations,2020-03-17,2022-08-10,Parti,4321,2020,2.4,70,12,Faible
+241,Nom_241,Prenom_241,Finance,Ressources Humaines,2020-07-17,,Actif,1372,2020,6.1,79.3,12,Élevé
+242,Nom_242,Prenom_242,Analyste,Juridique,2022-07-15,,Actif,3058,2022,4.1,77.1,12,Élevé
+243,Nom_243,Prenom_243,Finance,Ressources Humaines,2023-03-14,,Actif,3702,2023,3.4,80.3,12,Élevé
+244,Nom_244,Prenom_244,Developpeur,Opérations,2022-11-10,,Actif,1450,2022,3.8,74.3,12,Moyen
+245,Nom_245,Prenom_245,Analyste,Data & Analytics,2022-11-11,2026-03-27,Parti,3387,2022,3.4,73.7,12,Moyen
+246,Nom_246,Prenom_246,Finance,Juridique,2022-02-10,,Actif,4062,2022,4.5,78,12,Élevé
+247,Nom_247,Prenom_247,Developpeur,Marketing,2023-06-25,,Actif,2138,2023,3.2,76.2,12,Moyen
+248,Nom_248,Prenom_248,RH,Informatique,2023-07-07,,Actif,4434,2023,3.1,77.2,12,Élevé
+249,Nom_249,Prenom_249,Developpeur,Juridique,2021-08-09,,Actif,3627,2021,5,76.6,12,Élevé
+250,Nom_250,Prenom_250,Manager,Juridique,2022-01-09,,Actif,3017,2022,4.6,68.5,12,Faible
+251,Nom_251,Prenom_251,Developpeur,Data & Analytics,2020-11-29,,Actif,4339,2020,5.7,67.7,12,Faible
+252,Nom_252,Prenom_252,Developpeur,Data & Analytics,2019-04-23,,Actif,1837,2019,7.3,69.8,12,Faible
+253,Nom_253,Prenom_253,Manager,Opérations,2019-01-02,,Actif,4778,2019,7.6,68.3,12,Faible
+254,Nom_254,Prenom_254,Finance,Finance,2020-10-03,,Actif,3761,2020,5.9,75.1,12,Moyen
+255,Nom_255,Prenom_255,Finance,Juridique,2019-08-08,,Actif,4026,2019,7,74.7,12,Moyen
+256,Nom_256,Prenom_256,Developpeur,Ventes,2023-05-09,,Actif,1898,2023,3.3,68.3,12,Faible
+257,Nom_257,Prenom_257,Manager,Juridique,2021-05-04,2024-12-11,Parti,3124,2021,3.6,77,12,Élevé
+258,Nom_258,Prenom_258,Manager,Opérations,2023-10-26,,Actif,1739,2023,2.8,74.8,12,Moyen
+259,Nom_259,Prenom_259,RH,Service Client,2022-06-02,,Actif,4516,2022,4.2,68.3,12,Faible
+260,Nom_260,Prenom_260,Finance,Ressources Humaines,2020-01-20,,Actif,4214,2020,6.6,70.8,12,Faible
+261,Nom_261,Prenom_261,Analyste,Informatique,2022-11-27,,Actif,2248,2022,3.7,75.5,12,Moyen
+262,Nom_262,Prenom_262,Finance,Finance,2023-07-20,,Actif,1370,2023,3.1,75.8,12,Moyen
+263,Nom_263,Prenom_263,Finance,Marketing,2022-02-27,2023-11-30,Parti,3704,2022,1.8,76.5,12,Élevé
+264,Nom_264,Prenom_264,RH,Marketing,2021-12-12,2024-12-16,Parti,3305,2021,3,68,12,Faible
+265,Nom_265,Prenom_265,Analyste,Marketing,2023-09-04,,Actif,1717,2023,3,67.5,12,Faible
+266,Nom_266,Prenom_266,RH,Data & Analytics,2020-12-30,,Actif,2674,2020,5.6,78.8,12,Élevé
+267,Nom_267,Prenom_267,Analyste,Marketing,2023-08-23,,Actif,2478,2023,3,72.5,12,Faible
+268,Nom_268,Prenom_268,Developpeur,Informatique,2023-09-30,,Actif,1415,2023,2.9,73,12,Moyen
+269,Nom_269,Prenom_269,Analyste,Ressources Humaines,2022-12-10,,Actif,2549,2022,3.7,71.5,12,Faible
+270,Nom_270,Prenom_270,RH,Marketing,2019-09-04,,Actif,4625,2019,7,72.8,12,Moyen
+271,Nom_271,Prenom_271,Finance,Juridique,2021-04-15,,Actif,4988,2021,5.3,72.4,12,Faible
+272,Nom_272,Prenom_272,Analyste,Juridique,2023-01-02,,Actif,3277,2023,3.6,72.3,12,Faible
+273,Nom_273,Prenom_273,Analyste,Data & Analytics,2019-07-22,,Actif,4305,2019,7.1,80.4,12,Élevé
+274,Nom_274,Prenom_274,Manager,Informatique,2022-04-22,,Actif,4275,2022,4.3,73.6,12,Moyen
+275,Nom_275,Prenom_275,Finance,Ressources Humaines,2019-05-03,,Actif,1935,2019,7.3,78.8,12,Élevé
+276,Nom_276,Prenom_276,Developpeur,Finance,2020-02-05,2023-10-13,Parti,4800,2020,3.7,70.9,12,Faible
+277,Nom_277,Prenom_277,RH,Opérations,2021-02-05,,Actif,1174,2021,5.5,77.1,12,Élevé
+278,Nom_278,Prenom_278,Developpeur,Ressources Humaines,2019-10-21,,Actif,1006,2019,6.8,74.8,12,Moyen
+279,Nom_279,Prenom_279,Finance,Opérations,2019-10-07,,Actif,2119,2019,6.9,75.6,12,Moyen
+280,Nom_280,Prenom_280,Analyste,Service Client,2021-06-02,,Actif,1941,2021,5.2,79.8,12,Élevé
+281,Nom_281,Prenom_281,Analyste,Opérations,2023-06-22,,Actif,3490,2023,3.2,72.3,12,Faible
+282,Nom_282,Prenom_282,Finance,Ventes,2019-07-17,,Actif,4055,2019,7.1,80.4,12,Élevé
+283,Nom_283,Prenom_283,Analyste,Juridique,2021-09-08,,Actif,889,2021,5,79.9,12,Élevé
+284,Nom_284,Prenom_284,Analyste,Informatique,2023-03-15,,Actif,4908,2023,3.4,69.8,12,Faible
+285,Nom_285,Prenom_285,Analyste,Direction Générale,2021-01-21,,Actif,3820,2021,5.6,73.1,12,Moyen
+286,Nom_286,Prenom_286,RH,Data & Analytics,2019-05-24,,Actif,2657,2019,7.2,73.3,12,Moyen
+287,Nom_287,Prenom_287,RH,Ventes,2020-08-31,,Actif,1604,2020,6,82.5,12,Élevé
+288,Nom_288,Prenom_288,Manager,Opérations,2022-05-09,,Actif,1744,2022,4.3,71.5,12,Faible
+289,Nom_289,Prenom_289,Developpeur,Marketing,2022-02-21,,Actif,3589,2022,4.5,71.2,12,Faible
+290,Nom_290,Prenom_290,Finance,Informatique,2019-07-06,2021-01-25,Parti,4675,2019,1.6,74.4,12,Moyen
+291,Nom_291,Prenom_291,Finance,Ventes,2022-09-11,,Actif,2410,2022,3.9,77.8,12,Élevé
+292,Nom_292,Prenom_292,Finance,Data & Analytics,2020-04-08,,Actif,3723,2020,6.4,78.5,12,Élevé
+293,Nom_293,Prenom_293,Manager,Juridique,2022-10-04,,Actif,4682,2022,3.9,70.2,12,Faible
+294,Nom_294,Prenom_294,RH,Informatique,2023-11-30,,Actif,4021,2023,2.7,70.5,12,Faible
+295,Nom_295,Prenom_295,Manager,Data & Analytics,2020-10-21,,Actif,3187,2020,5.8,66.8,12,Faible
+296,Nom_296,Prenom_296,Finance,Service Client,2021-02-02,,Actif,1741,2021,5.5,74.6,12,Moyen
+297,Nom_297,Prenom_297,Developpeur,Service Client,2021-08-12,,Actif,3366,2021,5,82.6,12,Élevé
+298,Nom_298,Prenom_298,Analyste,Data & Analytics,2020-02-07,,Actif,1775,2020,6.5,72.4,12,Faible
+299,Nom_299,Prenom_299,RH,Ventes,2022-10-01,,Actif,1754,2022,3.9,76,12,Moyen
+300,Nom_300,Prenom_300,RH,Informatique,2023-03-15,,Actif,2062,2023,3.4,77.2,12,Élevé
+301,Nom_301,Prenom_301,Manager,Ventes,2019-05-27,,Actif,1743,2019,7.2,72.1,12,Faible
+302,Nom_302,Prenom_302,RH,Finance,2022-03-17,,Actif,3002,2022,4.4,75,12,Moyen
+303,Nom_303,Prenom_303,Finance,Opérations,2021-05-13,2023-08-02,Parti,4127,2021,2.2,72.7,12,Faible
+304,Nom_304,Prenom_304,Finance,Finance,2023-10-01,,Actif,3059,2023,2.9,69.5,12,Faible
+305,Nom_305,Prenom_305,Manager,Service Client,2020-05-03,2022-09-11,Parti,2628,2020,2.4,66.8,12,Faible
+306,Nom_306,Prenom_306,Finance,Juridique,2021-07-17,,Actif,2057,2021,5.1,81.4,12,Élevé
+307,Nom_307,Prenom_307,Developpeur,Ressources Humaines,2023-07-22,,Actif,1264,2023,3.1,74.7,12,Moyen
+308,Nom_308,Prenom_308,Manager,Opérations,2020-07-04,,Actif,4094,2020,6.1,76.3,12,Moyen
+309,Nom_309,Prenom_309,Developpeur,Service Client,2019-12-04,,Actif,2030,2019,6.7,69.2,12,Faible
+310,Nom_310,Prenom_310,Analyste,Ventes,2021-05-21,,Actif,3454,2021,5.3,73.8,12,Moyen
+311,Nom_311,Prenom_311,Developpeur,Ventes,2020-10-02,,Actif,1684,2020,5.9,72.2,12,Faible
+312,Nom_312,Prenom_312,Analyste,Ventes,2023-12-08,,Actif,4605,2023,2.7,75.3,12,Moyen
+313,Nom_313,Prenom_313,Analyste,Juridique,2020-04-17,,Actif,4656,2020,6.3,79.2,12,Élevé
+314,Nom_314,Prenom_314,Developpeur,Finance,2019-05-31,,Actif,3935,2019,7.2,78.5,12,Élevé
+315,Nom_315,Prenom_315,Manager,Ressources Humaines,2022-12-09,,Actif,1724,2022,3.7,79.3,12,Élevé
+316,Nom_316,Prenom_316,Finance,Ventes,2022-08-14,,Actif,2346,2022,4,75.9,12,Moyen
+317,Nom_317,Prenom_317,Finance,Direction Générale,2023-06-23,2024-05-24,Parti,1894,2023,0.9,72.7,12,Faible
+318,Nom_318,Prenom_318,Analyste,Opérations,2019-09-20,,Actif,3211,2019,6.9,77.1,12,Élevé
+319,Nom_319,Prenom_319,Analyste,Informatique,2023-11-23,,Actif,3417,2023,2.7,71.3,12,Faible
+320,Nom_320,Prenom_320,Manager,Direction Générale,2019-05-24,2020-10-19,Parti,1562,2019,1.4,82,12,Élevé
+321,Nom_321,Prenom_321,RH,Ressources Humaines,2019-12-12,,Actif,3123,2019,6.7,68.8,12,Faible
+322,Nom_322,Prenom_322,Developpeur,Juridique,2020-09-15,,Actif,4945,2020,5.9,78.5,12,Élevé
+323,Nom_323,Prenom_323,Analyste,Ressources Humaines,2021-10-13,,Actif,3575,2021,4.9,73,12,Moyen
+324,Nom_324,Prenom_324,Finance,Informatique,2023-05-15,,Actif,3955,2023,3.3,75.8,12,Moyen
+325,Nom_325,Prenom_325,Manager,Opérations,2021-05-30,,Actif,4770,2021,5.2,74.2,12,Moyen
+326,Nom_326,Prenom_326,Developpeur,Informatique,2019-01-02,,Actif,2840,2019,7.6,76.8,12,Élevé
+327,Nom_327,Prenom_327,Manager,Data & Analytics,2021-06-15,,Actif,1383,2021,5.2,86.3,12,Élevé
+328,Nom_328,Prenom_328,Developpeur,Opérations,2022-08-20,2023-11-02,Parti,2903,2022,1.2,73.2,12,Moyen
+329,Nom_329,Prenom_329,Developpeur,Ressources Humaines,2019-09-11,,Actif,2742,2019,6.9,71.8,12,Faible
+330,Nom_330,Prenom_330,Analyste,Ventes,2023-08-03,,Actif,909,2023,3,73.7,12,Moyen
+331,Nom_331,Prenom_331,Manager,Ressources Humaines,2020-03-28,2020-12-14,Parti,991,2020,0.7,69.9,12,Faible
+332,Nom_332,Prenom_332,Manager,Ressources Humaines,2021-11-26,,Actif,1703,2021,4.7,73.5,12,Moyen
+333,Nom_333,Prenom_333,Finance,Opérations,2022-03-29,,Actif,1661,2022,4.4,77.1,12,Élevé
+334,Nom_334,Prenom_334,Finance,Data & Analytics,2021-10-11,,Actif,1883,2021,4.9,72.6,12,Faible
+335,Nom_335,Prenom_335,Analyste,Ressources Humaines,2019-01-09,,Actif,1449,2019,7.6,83.5,12,Élevé
+336,Nom_336,Prenom_336,Analyste,Direction Générale,2022-06-10,,Actif,4934,2022,4.2,71.7,12,Faible
+337,Nom_337,Prenom_337,RH,Service Client,2022-01-27,,Actif,4411,2022,4.6,75.2,12,Moyen
+338,Nom_338,Prenom_338,Finance,Marketing,2023-08-10,,Actif,1436,2023,3,78.2,12,Élevé
+339,Nom_339,Prenom_339,Developpeur,Marketing,2021-03-26,,Actif,1836,2021,5.4,71.7,12,Faible
+340,Nom_340,Prenom_340,Manager,Ressources Humaines,2019-07-27,,Actif,4931,2019,7.1,74.2,12,Moyen
+341,Nom_341,Prenom_341,Analyste,Direction Générale,2022-02-28,2024-09-18,Parti,2948,2022,2.6,76,12,Moyen
+342,Nom_342,Prenom_342,Manager,Ventes,2020-02-08,,Actif,4665,2020,6.5,73.3,12,Moyen
+343,Nom_343,Prenom_343,Manager,Juridique,2019-06-01,,Actif,3957,2019,7.2,74.8,12,Moyen
+344,Nom_344,Prenom_344,RH,Juridique,2019-02-23,,Actif,4387,2019,7.5,68.3,12,Faible
+345,Nom_345,Prenom_345,Finance,Opérations,2022-02-17,2026-08-19,Parti,4094,2022,4.5,77.8,12,Élevé
+346,Nom_346,Prenom_346,Analyste,Marketing,2023-08-24,2027-05-30,Parti,3230,2023,3.8,70.5,12,Faible
+347,Nom_347,Prenom_347,Manager,Ressources Humaines,2020-09-19,,Actif,2679,2020,5.9,67.3,12,Faible
+348,Nom_348,Prenom_348,Analyste,Juridique,2020-08-09,,Actif,4766,2020,6,75.3,12,Moyen
+349,Nom_349,Prenom_349,Developpeur,Ressources Humaines,2023-07-07,2027-06-10,Parti,4513,2023,3.9,68.3,12,Faible
+350,Nom_350,Prenom_350,RH,Opérations,2022-12-14,,Actif,4926,2022,3.7,72.4,12,Faible
+351,Nom_351,Prenom_351,Developpeur,Marketing,2022-12-16,,Actif,4906,2022,3.7,77,12,Élevé
+352,Nom_352,Prenom_352,Analyste,Informatique,2019-04-14,,Actif,2811,2019,7.4,82.6,12,Élevé
+353,Nom_353,Prenom_353,Analyste,Service Client,2019-09-11,,Actif,4173,2019,6.9,70.3,12,Faible
+354,Nom_354,Prenom_354,Finance,Service Client,2022-06-04,,Actif,2943,2022,4.2,73.6,12,Moyen
+355,Nom_355,Prenom_355,Manager,Juridique,2022-02-09,,Actif,3300,2022,4.5,75.3,12,Moyen
+356,Nom_356,Prenom_356,Manager,Service Client,2020-05-24,2022-11-09,Parti,2089,2020,2.5,72.8,12,Moyen
+357,Nom_357,Prenom_357,Developpeur,Informatique,2023-02-05,,Actif,2247,2023,3.5,72.8,12,Moyen
+358,Nom_358,Prenom_358,RH,Ressources Humaines,2019-04-09,,Actif,3999,2019,7.4,74.5,12,Moyen
+359,Nom_359,Prenom_359,Manager,Opérations,2019-06-02,,Actif,2743,2019,7.2,76,12,Moyen
+360,Nom_360,Prenom_360,Finance,Informatique,2021-07-02,2022-03-13,Parti,3983,2021,0.7,71.8,12,Faible
+361,Nom_361,Prenom_361,Developpeur,Opérations,2021-05-27,,Actif,4016,2021,5.2,76.9,12,Élevé
+362,Nom_362,Prenom_362,Developpeur,Opérations,2019-12-04,,Actif,3936,2019,6.7,71.8,12,Faible
+363,Nom_363,Prenom_363,Finance,Marketing,2023-09-26,,Actif,4118,2023,2.9,79.9,12,Élevé
+364,Nom_364,Prenom_364,RH,Ressources Humaines,2021-04-01,,Actif,3582,2021,5.4,71.3,12,Faible
+365,Nom_365,Prenom_365,Finance,Direction Générale,2022-04-01,,Actif,1790,2022,4.4,82.4,12,Élevé
+366,Nom_366,Prenom_366,RH,Service Client,2023-10-10,,Actif,2953,2023,2.9,63.9,12,Faible
+367,Nom_367,Prenom_367,Finance,Direction Générale,2021-08-14,,Actif,1025,2021,5,74.3,12,Moyen
+368,Nom_368,Prenom_368,Finance,Marketing,2023-09-01,,Actif,1576,2023,3,81.9,12,Élevé
+369,Nom_369,Prenom_369,Analyste,Opérations,2019-06-10,,Actif,3637,2019,7.2,80.1,12,Élevé
+370,Nom_370,Prenom_370,Developpeur,Juridique,2023-05-23,2027-06-04,Parti,1487,2023,4,73.4,12,Moyen
+371,Nom_371,Prenom_371,Finance,Service Client,2021-03-11,,Actif,1329,2021,5.4,77.6,12,Élevé
+372,Nom_372,Prenom_372,Finance,Service Client,2020-02-02,,Actif,4242,2020,6.5,73.8,12,Moyen
+373,Nom_373,Prenom_373,Manager,Ressources Humaines,2022-07-24,,Actif,2953,2022,4.1,76.3,12,Moyen
+374,Nom_374,Prenom_374,Developpeur,Data & Analytics,2021-03-26,,Actif,2094,2021,5.4,76.5,12,Élevé
+375,Nom_375,Prenom_375,Manager,Finance,2023-03-08,,Actif,2326,2023,3.5,77.4,12,Élevé
+376,Nom_376,Prenom_376,Developpeur,Finance,2022-11-16,,Actif,3696,2022,3.8,76.1,12,Moyen
+377,Nom_377,Prenom_377,Manager,Finance,2022-03-04,,Actif,3903,2022,4.5,79.3,12,Élevé
+378,Nom_378,Prenom_378,Finance,Data & Analytics,2022-05-03,,Actif,3240,2022,4.3,80.2,12,Élevé
+379,Nom_379,Prenom_379,Finance,Ressources Humaines,2020-02-05,,Actif,4935,2020,6.5,72.5,12,Faible
+380,Nom_380,Prenom_380,Analyste,Data & Analytics,2020-10-01,,Actif,4602,2020,5.9,84,12,Élevé
+381,Nom_381,Prenom_381,Manager,Finance,2021-11-22,,Actif,1644,2021,4.7,75.9,12,Moyen
+382,Nom_382,Prenom_382,RH,Marketing,2020-11-18,,Actif,1246,2020,5.8,66.3,12,Faible
+383,Nom_383,Prenom_383,Analyste,Informatique,2020-04-04,,Actif,4715,2020,6.4,74.3,12,Moyen
+384,Nom_384,Prenom_384,Manager,Opérations,2021-08-12,,Actif,3909,2021,5,69.7,12,Faible
+385,Nom_385,Prenom_385,Manager,Data & Analytics,2020-04-14,,Actif,2034,2020,6.4,67.9,12,Faible
+386,Nom_386,Prenom_386,Analyste,Ressources Humaines,2022-10-30,,Actif,1026,2022,3.8,74.2,12,Moyen
+387,Nom_387,Prenom_387,Finance,Ressources Humaines,2021-11-11,,Actif,4943,2021,4.8,69.1,12,Faible
+388,Nom_388,Prenom_388,Manager,Direction Générale,2021-01-19,,Actif,3759,2021,5.6,70.2,12,Faible
+389,Nom_389,Prenom_389,Finance,Informatique,2023-08-21,,Actif,2630,2023,3,69.4,12,Faible
+390,Nom_390,Prenom_390,Analyste,Juridique,2019-02-07,,Actif,4579,2019,7.5,77.7,12,Élevé
+391,Nom_391,Prenom_391,Finance,Service Client,2019-08-18,,Actif,986,2019,7,68.8,12,Faible
+392,Nom_392,Prenom_392,Developpeur,Finance,2022-10-20,,Actif,3677,2022,3.8,78.1,12,Élevé
+393,Nom_393,Prenom_393,RH,Juridique,2020-07-16,,Actif,3335,2020,6.1,77.6,12,Élevé
+394,Nom_394,Prenom_394,Manager,Direction Générale,2020-03-13,,Actif,2732,2020,6.4,78.5,12,Élevé
+395,Nom_395,Prenom_395,RH,Finance,2023-12-05,2026-02-17,Parti,3724,2023,2.2,79.6,12,Élevé
+396,Nom_396,Prenom_396,Finance,Informatique,2022-07-30,,Actif,1648,2022,4.1,75.5,12,Moyen
+397,Nom_397,Prenom_397,Manager,Direction Générale,2019-01-27,,Actif,2832,2019,7.6,79.6,12,Élevé
+398,Nom_398,Prenom_398,Finance,Finance,2019-08-14,,Actif,2052,2019,7,70.8,12,Faible
+399,Nom_399,Prenom_399,Developpeur,Informatique,2022-07-24,,Actif,2681,2022,4.1,77.3,12,Élevé
+400,Nom_400,Prenom_400,Analyste,Ventes,2021-03-08,,Actif,1069,2021,5.5,75.3,12,Moyen
+401,Nom_401,Prenom_401,Manager,Juridique,2023-06-21,2024-02-17,Parti,2430,2023,0.7,73.2,12,Moyen
+402,Nom_402,Prenom_402,Developpeur,Juridique,2019-10-11,,Actif,4003,2019,6.9,77.3,12,Élevé
+403,Nom_403,Prenom_403,Developpeur,Service Client,2021-05-28,,Actif,2374,2021,5.2,78.1,12,Élevé
+404,Nom_404,Prenom_404,Manager,Informatique,2021-08-17,,Actif,3692,2021,5,77.3,12,Élevé
+405,Nom_405,Prenom_405,Finance,Data & Analytics,2023-02-13,,Actif,2495,2023,3.5,74.8,12,Moyen
+406,Nom_406,Prenom_406,Developpeur,Ventes,2020-03-28,2023-02-14,Parti,4058,2020,2.9,70.2,12,Faible
+407,Nom_407,Prenom_407,RH,Marketing,2021-10-16,2023-02-27,Parti,4062,2021,1.4,77.3,12,Élevé
+408,Nom_408,Prenom_408,Developpeur,Finance,2021-03-26,,Actif,2245,2021,5.4,70.6,12,Faible
+409,Nom_409,Prenom_409,Finance,Ventes,2020-10-20,,Actif,1019,2020,5.8,66.2,12,Faible
+410,Nom_410,Prenom_410,Finance,Informatique,2023-03-20,,Actif,852,2023,3.4,67.3,12,Faible
+411,Nom_411,Prenom_411,RH,Opérations,2020-06-30,2021-04-07,Parti,2557,2020,0.8,69.8,12,Faible
+412,Nom_412,Prenom_412,Developpeur,Finance,2022-04-30,,Actif,2466,2022,4.3,73.3,12,Moyen
+413,Nom_413,Prenom_413,Finance,Ressources Humaines,2021-12-08,,Actif,3585,2021,4.7,75.4,12,Moyen
+414,Nom_414,Prenom_414,Manager,Juridique,2023-03-16,,Actif,1519,2023,3.4,79.6,12,Élevé
+415,Nom_415,Prenom_415,Analyste,Informatique,2019-01-17,,Actif,1205,2019,7.6,74.8,12,Moyen
+416,Nom_416,Prenom_416,Analyste,Ressources Humaines,2022-04-10,,Actif,3094,2022,4.4,79,12,Élevé
+417,Nom_417,Prenom_417,Analyste,Service Client,2022-05-28,2026-11-15,Parti,871,2022,4.5,80.3,12,Élevé
+418,Nom_418,Prenom_418,Developpeur,Direction Générale,2019-06-07,,Actif,2853,2019,7.2,72.9,12,Moyen
+419,Nom_419,Prenom_419,RH,Marketing,2020-04-21,,Actif,2029,2020,6.3,69.7,12,Faible
+420,Nom_420,Prenom_420,Finance,Marketing,2021-12-05,,Actif,2367,2021,4.7,74.4,12,Moyen
+421,Nom_421,Prenom_421,Manager,Ressources Humaines,2022-10-28,,Actif,4482,2022,3.8,69.9,12,Faible
+422,Nom_422,Prenom_422,Manager,Juridique,2020-06-01,,Actif,3753,2020,6.2,69.9,12,Faible
+423,Nom_423,Prenom_423,Developpeur,Service Client,2019-04-09,,Actif,1498,2019,7.4,78.3,12,Élevé
+424,Nom_424,Prenom_424,Analyste,Opérations,2023-11-04,,Actif,1626,2023,2.8,80.2,12,Élevé
+425,Nom_425,Prenom_425,Developpeur,Juridique,2021-11-26,,Actif,1148,2021,4.7,71,12,Faible
+426,Nom_426,Prenom_426,RH,Ventes,2019-10-07,,Actif,4708,2019,6.9,77.9,12,Élevé
+427,Nom_427,Prenom_427,RH,Marketing,2022-10-04,,Actif,1107,2022,3.9,76.4,12,Élevé
+428,Nom_428,Prenom_428,Finance,Ventes,2020-05-11,,Actif,4216,2020,6.3,64.7,12,Faible
+429,Nom_429,Prenom_429,Finance,Finance,2019-10-29,,Actif,3134,2019,6.8,70.8,12,Faible
+430,Nom_430,Prenom_430,RH,Data & Analytics,2019-06-30,,Actif,3609,2019,7.1,68.3,12,Faible
+431,Nom_431,Prenom_431,RH,Informatique,2020-08-29,,Actif,4358,2020,6,69.1,12,Faible
+432,Nom_432,Prenom_432,RH,Service Client,2022-01-27,2024-12-15,Parti,4277,2022,2.9,79.9,12,Élevé
+433,Nom_433,Prenom_433,Developpeur,Juridique,2020-11-30,,Actif,3486,2020,5.7,75.6,12,Moyen
+434,Nom_434,Prenom_434,RH,Marketing,2021-09-19,,Actif,3785,2021,4.9,73.3,12,Moyen
+435,Nom_435,Prenom_435,Manager,Ventes,2022-02-13,,Actif,1075,2022,4.5,74.9,12,Moyen
+436,Nom_436,Prenom_436,Analyste,Direction Générale,2019-07-10,,Actif,3347,2019,7.1,75.3,12,Moyen
+437,Nom_437,Prenom_437,RH,Finance,2019-09-10,,Actif,3564,2019,6.9,70.7,12,Faible
+438,Nom_438,Prenom_438,Analyste,Informatique,2021-09-07,,Actif,1136,2021,5,70.7,12,Faible
+439,Nom_439,Prenom_439,Developpeur,Informatique,2021-07-16,,Actif,2773,2021,5.1,71,12,Faible
+440,Nom_440,Prenom_440,Analyste,Juridique,2022-03-30,2027-07-07,Parti,3779,2022,5.3,74.1,12,Moyen
+441,Nom_441,Prenom_441,Developpeur,Service Client,2022-07-03,,Actif,4768,2022,4.1,76,12,Moyen
+442,Nom_442,Prenom_442,Manager,Opérations,2022-09-08,,Actif,1710,2022,4,75,12,Moyen
+443,Nom_443,Prenom_443,Developpeur,Direction Générale,2019-05-08,,Actif,2796,2019,7.3,64.9,12,Faible
+444,Nom_444,Prenom_444,Developpeur,Juridique,2019-01-18,,Actif,3929,2019,7.6,77.3,12,Élevé
+445,Nom_445,Prenom_445,Finance,Ventes,2023-12-22,,Actif,4557,2023,2.7,70.8,12,Faible
+446,Nom_446,Prenom_446,RH,Data & Analytics,2023-10-25,,Actif,1127,2023,2.8,74.8,12,Moyen
+447,Nom_447,Prenom_447,RH,Ressources Humaines,2020-07-19,,Actif,2599,2020,6.1,65.9,12,Faible
+448,Nom_448,Prenom_448,Manager,Opérations,2020-07-23,,Actif,1114,2020,6.1,74.9,12,Moyen
+449,Nom_449,Prenom_449,Manager,Service Client,2022-09-08,,Actif,4345,2022,4,73.2,12,Moyen
+450,Nom_450,Prenom_450,RH,Finance,2020-11-16,,Actif,1934,2020,5.8,78.5,12,Élevé
+451,Nom_451,Prenom_451,Finance,Opérations,2023-12-21,,Actif,3546,2023,2.7,75.6,12,Moyen
+452,Nom_452,Prenom_452,RH,Marketing,2020-09-17,,Actif,2320,2020,5.9,68.8,12,Faible
+453,Nom_453,Prenom_453,Finance,Service Client,2022-08-04,,Actif,955,2022,4,76.8,12,Élevé
+454,Nom_454,Prenom_454,Manager,Data & Analytics,2021-05-03,,Actif,2524,2021,5.3,74.8,12,Moyen
+455,Nom_455,Prenom_455,Analyste,Marketing,2023-08-14,,Actif,4143,2023,3,69.5,12,Faible
+456,Nom_456,Prenom_456,Manager,Opérations,2021-08-19,,Actif,1686,2021,5,81.3,12,Élevé
+457,Nom_457,Prenom_457,Manager,Ressources Humaines,2023-07-21,2026-08-27,Parti,3873,2023,3.1,71.6,12,Faible
+458,Nom_458,Prenom_458,Developpeur,Ressources Humaines,2019-06-04,,Actif,3605,2019,7.2,73.3,12,Moyen
+459,Nom_459,Prenom_459,Developpeur,Data & Analytics,2020-05-04,,Actif,1521,2020,6.3,80.3,12,Élevé
+460,Nom_460,Prenom_460,Developpeur,Informatique,2022-11-10,,Actif,1712,2022,3.8,75.7,12,Moyen
+461,Nom_461,Prenom_461,Developpeur,Direction Générale,2021-02-23,,Actif,4157,2021,5.5,75.2,12,Moyen
+462,Nom_462,Prenom_462,Finance,Finance,2022-02-01,2023-04-11,Parti,1670,2022,1.2,76.3,12,Moyen
+463,Nom_463,Prenom_463,RH,Informatique,2022-11-17,,Actif,4908,2022,3.8,66.6,12,Faible
+464,Nom_464,Prenom_464,Analyste,Ressources Humaines,2019-09-03,,Actif,1297,2019,7,67.3,12,Faible
+465,Nom_465,Prenom_465,Manager,Ressources Humaines,2022-04-14,2027-01-13,Parti,2556,2022,4.8,75.8,12,Moyen
+466,Nom_466,Prenom_466,Finance,Ventes,2021-11-28,,Actif,1917,2021,4.7,77.3,12,Élevé
+467,Nom_467,Prenom_467,Analyste,Marketing,2023-02-09,,Actif,4209,2023,3.5,76.4,12,Élevé
+468,Nom_468,Prenom_468,Finance,Opérations,2023-09-02,,Actif,3628,2023,3,81.4,12,Élevé
+469,Nom_469,Prenom_469,Finance,Finance,2021-01-28,,Actif,2447,2021,5.6,72.7,12,Faible
+470,Nom_470,Prenom_470,Manager,Data & Analytics,2020-06-21,,Actif,3783,2020,6.2,66.6,12,Faible
+471,Nom_471,Prenom_471,RH,Opérations,2021-07-09,,Actif,942,2021,5.1,68.7,12,Faible
+472,Nom_472,Prenom_472,Developpeur,Ventes,2020-02-12,,Actif,3561,2020,6.5,66.3,12,Faible
+473,Nom_473,Prenom_473,RH,Ressources Humaines,2020-06-08,2022-06-27,Parti,4235,2020,2.1,69.9,12,Faible
+474,Nom_474,Prenom_474,Manager,Data & Analytics,2021-04-07,,Actif,3231,2021,5.4,73.8,12,Moyen
+475,Nom_475,Prenom_475,Manager,Ressources Humaines,2023-03-10,,Actif,2648,2023,3.4,75.7,12,Moyen
+476,Nom_476,Prenom_476,Manager,Finance,2021-06-21,2022-04-08,Parti,3496,2021,0.8,81.9,12,Élevé
+477,Nom_477,Prenom_477,Analyste,Marketing,2019-02-05,,Actif,2517,2019,7.5,79.2,12,Élevé
+478,Nom_478,Prenom_478,RH,Opérations,2020-11-15,,Actif,3872,2020,5.8,74.9,12,Moyen
+479,Nom_479,Prenom_479,RH,Opérations,2019-01-20,,Actif,1867,2019,7.6,74.9,12,Moyen
+480,Nom_480,Prenom_480,Finance,Informatique,2019-11-17,,Actif,3586,2019,6.8,73.5,12,Moyen
+481,Nom_481,Prenom_481,Finance,Data & Analytics,2023-12-05,,Actif,4591,2023,2.7,74.8,12,Moyen
+482,Nom_482,Prenom_482,Finance,Direction Générale,2020-05-26,,Actif,2088,2020,6.2,74.2,12,Moyen
+483,Nom_483,Prenom_483,Manager,Ventes,2020-02-04,,Actif,4671,2020,6.5,71.8,12,Faible
+484,Nom_484,Prenom_484,RH,Direction Générale,2020-10-15,,Actif,2606,2020,5.8,69,12,Faible
+485,Nom_485,Prenom_485,Manager,Informatique,2021-08-29,,Actif,2304,2021,5,76.4,12,Élevé
+486,Nom_486,Prenom_486,Analyste,Finance,2020-04-15,,Actif,4108,2020,6.3,67.8,12,Faible
+487,Nom_487,Prenom_487,Finance,Ventes,2022-03-12,,Actif,3751,2022,4.4,82.1,12,Élevé
+488,Nom_488,Prenom_488,Manager,Marketing,2022-01-20,2025-03-29,Parti,871,2022,3.2,80.9,12,Élevé
+489,Nom_489,Prenom_489,Manager,Direction Générale,2022-10-09,2026-12-03,Parti,2490,2022,4.2,69.3,12,Faible
+490,Nom_490,Prenom_490,Analyste,Marketing,2021-04-13,2024-07-03,Parti,2144,2021,3.2,74.7,12,Moyen
+491,Nom_491,Prenom_491,Developpeur,Direction Générale,2023-12-29,2025-09-29,Parti,4103,2023,1.8,71.1,12,Faible
+492,Nom_492,Prenom_492,RH,Marketing,2020-12-27,,Actif,3913,2020,5.6,74.2,12,Moyen
+493,Nom_493,Prenom_493,Developpeur,Direction Générale,2021-05-03,2023-10-07,Parti,1682,2021,2.4,77.6,12,Élevé
+494,Nom_494,Prenom_494,Finance,Marketing,2019-02-20,,Actif,3462,2019,7.5,70.8,12,Faible
+495,Nom_495,Prenom_495,Manager,Informatique,2023-08-16,,Actif,2304,2023,3,69.5,12,Faible
+496,Nom_496,Prenom_496,Analyste,Service Client,2023-09-18,,Actif,3263,2023,2.9,78.6,12,Élevé
+497,Nom_497,Prenom_497,Analyste,Ventes,2020-07-28,,Actif,3353,2020,6.1,80.7,12,Élevé
+498,Nom_498,Prenom_498,RH,Data & Analytics,2022-04-28,,Actif,1532,2022,4.3,78.6,12,Élevé
+499,Nom_499,Prenom_499,Developpeur,Finance,2022-02-22,,Actif,2548,2022,4.5,77.9,12,Élevé
+500,Nom_500,Prenom_500,RH,Juridique,2019-05-30,2022-04-30,Parti,4724,2019,2.9,73.2,12,Moyen
+501,Nom_501,Prenom_501,Manager,Ressources Humaines,2019-11-10,,Actif,1223,2019,6.8,77.1,12,Élevé
+502,Nom_502,Prenom_502,RH,Data & Analytics,2020-07-23,,Actif,4278,2020,6.1,78.5,12,Élevé
+503,Nom_503,Prenom_503,Analyste,Ressources Humaines,2022-09-27,,Actif,2391,2022,3.9,73.7,12,Moyen
+504,Nom_504,Prenom_504,Analyste,Ventes,2019-11-01,,Actif,1292,2019,6.8,73.5,12,Moyen
+505,Nom_505,Prenom_505,Finance,Data & Analytics,2023-09-12,2028-04-03,Parti,991,2023,4.6,80.4,12,Élevé
+506,Nom_506,Prenom_506,Finance,Marketing,2020-11-12,,Actif,1298,2020,5.8,76.6,12,Élevé
+507,Nom_507,Prenom_507,Manager,Marketing,2021-04-17,,Actif,2056,2021,5.3,73.7,12,Moyen
+508,Nom_508,Prenom_508,Developpeur,Juridique,2023-12-12,,Actif,2768,2023,2.7,79.7,12,Élevé
+509,Nom_509,Prenom_509,RH,Ressources Humaines,2021-12-13,,Actif,2986,2021,4.7,70.9,12,Faible
+510,Nom_510,Prenom_510,Manager,Finance,2021-09-29,,Actif,1616,2021,4.9,76.2,12,Moyen
+511,Nom_511,Prenom_511,Finance,Ventes,2020-03-19,,Actif,4020,2020,6.4,70.2,12,Faible
+512,Nom_512,Prenom_512,RH,Marketing,2020-09-04,2024-03-22,Parti,2273,2020,3.5,75.3,12,Moyen
+513,Nom_513,Prenom_513,Finance,Service Client,2021-09-19,,Actif,1886,2021,4.9,80.2,12,Élevé
+514,Nom_514,Prenom_514,RH,Informatique,2019-09-21,2023-02-27,Parti,4999,2019,3.4,72.7,12,Faible
+515,Nom_515,Prenom_515,Developpeur,Informatique,2021-12-12,,Actif,2674,2021,4.7,75.3,12,Moyen
+516,Nom_516,Prenom_516,Manager,Direction Générale,2023-05-15,,Actif,1670,2023,3.3,75.3,12,Moyen
+517,Nom_517,Prenom_517,RH,Finance,2021-09-30,,Actif,2842,2021,4.9,67.5,12,Faible
+518,Nom_518,Prenom_518,Analyste,Informatique,2023-07-02,,Actif,1072,2023,3.1,75.7,12,Moyen
+519,Nom_519,Prenom_519,Analyste,Direction Générale,2019-01-05,,Actif,1829,2019,7.6,77.2,12,Élevé
+520,Nom_520,Prenom_520,RH,Ressources Humaines,2022-01-31,,Actif,4018,2022,4.6,77,12,Élevé
+521,Nom_521,Prenom_521,RH,Marketing,2022-05-04,,Actif,4869,2022,4.3,74.3,12,Moyen
+522,Nom_522,Prenom_522,RH,Marketing,2021-02-12,,Actif,1851,2021,5.5,71.6,12,Faible
+523,Nom_523,Prenom_523,Analyste,Service Client,2021-05-26,,Actif,4833,2021,5.2,78.5,12,Élevé
+524,Nom_524,Prenom_524,Analyste,Data & Analytics,2021-09-18,,Actif,2373,2021,4.9,75.3,12,Moyen
+525,Nom_525,Prenom_525,RH,Informatique,2021-06-02,,Actif,3990,2021,5.2,77.2,12,Élevé
+526,Nom_526,Prenom_526,Finance,Ressources Humaines,2022-10-05,,Actif,4597,2022,3.9,75.4,12,Moyen
+527,Nom_527,Prenom_527,Finance,Opérations,2019-02-16,2021-01-15,Parti,4089,2019,1.9,75.8,12,Moyen
+528,Nom_528,Prenom_528,Developpeur,Informatique,2021-05-16,,Actif,4547,2021,5.3,80.2,12,Élevé
+529,Nom_529,Prenom_529,Manager,Finance,2021-04-02,,Actif,2905,2021,5.4,78.1,12,Élevé
+530,Nom_530,Prenom_530,Finance,Data & Analytics,2021-07-24,,Actif,1107,2021,5.1,72.1,12,Faible
+531,Nom_531,Prenom_531,Analyste,Informatique,2020-10-17,,Actif,4159,2020,5.8,67.4,12,Faible
+532,Nom_532,Prenom_532,Finance,Ressources Humaines,2019-09-26,,Actif,3976,2019,6.9,73.8,12,Moyen
+533,Nom_533,Prenom_533,Developpeur,Informatique,2020-01-05,,Actif,2051,2020,6.6,76.5,12,Élevé
+534,Nom_534,Prenom_534,Developpeur,Finance,2020-09-27,,Actif,3547,2020,5.9,79.1,12,Élevé
+535,Nom_535,Prenom_535,Manager,Opérations,2022-02-03,,Actif,2317,2022,4.5,74.8,12,Moyen
+536,Nom_536,Prenom_536,Finance,Ventes,2023-08-21,,Actif,2178,2023,3,76.4,12,Élevé
+537,Nom_537,Prenom_537,Analyste,Juridique,2023-08-10,,Actif,2761,2023,3,71.4,12,Faible
+538,Nom_538,Prenom_538,Analyste,Opérations,2020-10-18,,Actif,3663,2020,5.8,74.3,12,Moyen
+539,Nom_539,Prenom_539,RH,Direction Générale,2019-04-30,,Actif,3456,2019,7.3,75.8,12,Moyen
+540,Nom_540,Prenom_540,Analyste,Informatique,2021-04-10,,Actif,3294,2021,5.4,75.8,12,Moyen
+541,Nom_541,Prenom_541,Manager,Marketing,2023-12-16,2026-09-02,Parti,4805,2023,2.7,74.3,12,Moyen
+542,Nom_542,Prenom_542,Manager,Service Client,2023-06-16,,Actif,4363,2023,3.2,70,12,Faible
+543,Nom_543,Prenom_543,Analyste,Marketing,2021-12-17,,Actif,1722,2021,4.7,73.3,12,Moyen
+544,Nom_544,Prenom_544,Analyste,Opérations,2022-10-01,,Actif,3759,2022,3.9,69.2,12,Faible
+545,Nom_545,Prenom_545,RH,Marketing,2021-01-10,,Actif,983,2021,5.6,71.5,12,Faible
+546,Nom_546,Prenom_546,Analyste,Ressources Humaines,2023-02-06,,Actif,4158,2023,3.5,83.3,12,Élevé
+547,Nom_547,Prenom_547,RH,Marketing,2019-04-27,,Actif,2198,2019,7.3,75.3,12,Moyen
+548,Nom_548,Prenom_548,RH,Data & Analytics,2021-03-01,,Actif,3596,2021,5.5,70.9,12,Faible
+549,Nom_549,Prenom_549,Analyste,Ventes,2022-02-24,,Actif,1336,2022,4.5,82.5,12,Élevé
+550,Nom_550,Prenom_550,Developpeur,Informatique,2022-11-17,,Actif,2073,2022,3.8,74.3,12,Moyen
+551,Nom_551,Prenom_551,Developpeur,Marketing,2021-10-09,,Actif,3767,2021,4.9,74.8,12,Moyen
+552,Nom_552,Prenom_552,RH,Finance,2023-07-23,,Actif,3849,2023,3.1,78.4,12,Élevé
+553,Nom_553,Prenom_553,Analyste,Ventes,2021-12-17,,Actif,1896,2021,4.7,73.4,12,Moyen
+554,Nom_554,Prenom_554,Developpeur,Ventes,2020-09-25,,Actif,2105,2020,5.9,84.1,12,Élevé
+555,Nom_555,Prenom_555,Analyste,Marketing,2020-05-27,,Actif,1715,2020,6.2,74.1,12,Moyen
+556,Nom_556,Prenom_556,Analyste,Ventes,2023-11-10,,Actif,3881,2023,2.8,83,12,Élevé
+557,Nom_557,Prenom_557,Analyste,Service Client,2021-03-12,,Actif,1828,2021,5.4,81.9,12,Élevé
+558,Nom_558,Prenom_558,Finance,Marketing,2022-01-24,,Actif,2777,2022,4.6,71.5,12,Faible
+559,Nom_559,Prenom_559,Analyste,Ressources Humaines,2023-07-20,,Actif,4154,2023,3.1,81.5,12,Élevé
+560,Nom_560,Prenom_560,Finance,Opérations,2022-02-15,,Actif,3311,2022,4.5,74.3,12,Moyen
+561,Nom_561,Prenom_561,RH,Data & Analytics,2020-07-13,,Actif,1070,2020,6.1,73.3,12,Moyen
+562,Nom_562,Prenom_562,Developpeur,Juridique,2023-06-13,,Actif,1986,2023,3.2,78.3,12,Élevé
+563,Nom_563,Prenom_563,Developpeur,Direction Générale,2020-05-02,,Actif,4564,2020,6.3,73.2,12,Moyen
+564,Nom_564,Prenom_564,Developpeur,Ventes,2022-06-14,2026-01-05,Parti,3198,2022,3.6,74.3,12,Moyen
+565,Nom_565,Prenom_565,Developpeur,Ressources Humaines,2021-06-15,,Actif,4982,2021,5.2,77.9,12,Élevé
+566,Nom_566,Prenom_566,Developpeur,Informatique,2022-07-19,2023-09-07,Parti,2511,2022,1.1,74.2,12,Moyen
+567,Nom_567,Prenom_567,Developpeur,Informatique,2022-04-27,,Actif,3030,2022,4.3,78.8,12,Élevé
+568,Nom_568,Prenom_568,Developpeur,Direction Générale,2020-12-04,,Actif,928,2020,5.7,76.8,12,Élevé
+569,Nom_569,Prenom_569,RH,Data & Analytics,2023-01-10,,Actif,2069,2023,3.6,79.6,12,Élevé
+570,Nom_570,Prenom_570,Analyste,Ventes,2020-08-03,,Actif,4472,2020,6,73.7,12,Moyen
+571,Nom_571,Prenom_571,Manager,Service Client,2021-02-28,,Actif,2401,2021,5.5,79.6,12,Élevé
+572,Nom_572,Prenom_572,Finance,Direction Générale,2021-05-10,,Actif,4770,2021,5.3,72,12,Faible
+573,Nom_573,Prenom_573,Manager,Data & Analytics,2019-09-04,,Actif,1427,2019,7,79,12,Élevé
+574,Nom_574,Prenom_574,Manager,Ventes,2022-01-04,,Actif,4597,2022,4.6,69.9,12,Faible
+575,Nom_575,Prenom_575,Analyste,Ressources Humaines,2019-06-03,,Actif,2844,2019,7.2,78.9,12,Élevé
+576,Nom_576,Prenom_576,Analyste,Opérations,2023-08-07,,Actif,4352,2023,3,74.5,12,Moyen
+577,Nom_577,Prenom_577,Analyste,Service Client,2022-12-29,,Actif,3141,2022,3.6,79.8,12,Élevé
+578,Nom_578,Prenom_578,Developpeur,Juridique,2021-09-23,,Actif,4014,2021,4.9,78.1,12,Élevé
+579,Nom_579,Prenom_579,RH,Informatique,2022-01-14,,Actif,1049,2022,4.6,78.8,12,Élevé
+580,Nom_580,Prenom_580,Developpeur,Finance,2020-11-27,,Actif,3725,2020,5.7,72.8,12,Moyen
+581,Nom_581,Prenom_581,RH,Ressources Humaines,2022-08-01,,Actif,1774,2022,4.1,82.7,12,Élevé
+582,Nom_582,Prenom_582,RH,Informatique,2022-05-28,,Actif,2125,2022,4.2,62,12,Faible
+583,Nom_583,Prenom_583,Manager,Marketing,2021-12-28,,Actif,1783,2021,4.6,76.1,12,Moyen
+584,Nom_584,Prenom_584,Manager,Finance,2021-12-06,,Actif,1688,2021,4.7,79.6,12,Élevé
+585,Nom_585,Prenom_585,RH,Informatique,2021-10-05,2026-01-29,Parti,3737,2021,4.3,76.8,12,Élevé
+586,Nom_586,Prenom_586,RH,Data & Analytics,2019-04-04,,Actif,2917,2019,7.4,72.3,12,Faible
+587,Nom_587,Prenom_587,Developpeur,Service Client,2023-11-09,2028-09-27,Parti,3472,2023,4.9,68,12,Faible
+588,Nom_588,Prenom_588,Developpeur,Informatique,2021-08-15,,Actif,2126,2021,5,74.3,12,Moyen
+589,Nom_589,Prenom_589,Manager,Juridique,2021-10-08,,Actif,1270,2021,4.9,81.5,12,Élevé
+590,Nom_590,Prenom_590,Analyste,Opérations,2020-03-28,,Actif,2787,2020,6.4,75.2,12,Moyen
+591,Nom_591,Prenom_591,RH,Data & Analytics,2022-05-12,,Actif,890,2022,4.3,76.1,12,Moyen
+592,Nom_592,Prenom_592,Developpeur,Ressources Humaines,2021-06-30,,Actif,1329,2021,5.1,77,12,Élevé
+593,Nom_593,Prenom_593,Manager,Ressources Humaines,2019-08-06,,Actif,4859,2019,7,66,12,Faible
+594,Nom_594,Prenom_594,Developpeur,Ressources Humaines,2020-04-18,,Actif,3573,2020,6.3,76.3,12,Moyen
+595,Nom_595,Prenom_595,RH,Ressources Humaines,2020-03-07,,Actif,2486,2020,6.5,75.3,12,Moyen
+596,Nom_596,Prenom_596,RH,Opérations,2019-12-07,,Actif,991,2019,6.7,73.1,12,Moyen
+597,Nom_597,Prenom_597,Finance,Informatique,2020-07-04,,Actif,2786,2020,6.1,75.3,12,Moyen
+598,Nom_598,Prenom_598,Analyste,Ventes,2023-06-24,,Actif,4423,2023,3.2,76.8,12,Élevé
+599,Nom_599,Prenom_599,Finance,Informatique,2022-08-05,,Actif,2985,2022,4,70.4,12,Faible
+600,Nom_600,Prenom_600,Manager,Marketing,2022-07-01,2025-07-11,Parti,1808,2022,3,80.1,12,Élevé
+601,Nom_601,Prenom_601,Developpeur,Service Client,2023-10-24,,Actif,4583,2023,2.8,73.8,12,Moyen
+602,Nom_602,Prenom_602,Manager,Finance,2019-12-23,,Actif,2852,2019,6.7,75.9,12,Moyen
+603,Nom_603,Prenom_603,RH,Ventes,2019-01-23,,Actif,4108,2019,7.6,75.2,12,Moyen
+604,Nom_604,Prenom_604,Finance,Ventes,2023-11-21,,Actif,2516,2023,2.7,70.5,12,Faible
+605,Nom_605,Prenom_605,Finance,Informatique,2020-06-05,,Actif,1110,2020,6.2,79.2,12,Élevé
+606,Nom_606,Prenom_606,Finance,Ventes,2023-11-17,2025-11-22,Parti,2060,2023,2,79.3,12,Élevé
+607,Nom_607,Prenom_607,Manager,Direction Générale,2022-01-28,2024-05-05,Parti,4732,2022,2.3,80.3,12,Élevé
+608,Nom_608,Prenom_608,RH,Direction Générale,2021-03-12,,Actif,4068,2021,5.4,68.6,12,Faible
+609,Nom_609,Prenom_609,Developpeur,Marketing,2022-04-18,,Actif,1384,2022,4.3,70.8,12,Faible
+610,Nom_610,Prenom_610,Developpeur,Finance,2022-05-31,,Actif,3599,2022,4.2,86.5,12,Élevé
+611,Nom_611,Prenom_611,Manager,Juridique,2021-01-31,,Actif,1159,2021,5.6,67.4,12,Faible
+612,Nom_612,Prenom_612,Finance,Opérations,2023-08-10,,Actif,3666,2023,3,74.8,12,Moyen
+613,Nom_613,Prenom_613,Analyste,Informatique,2020-03-17,2021-05-04,Parti,2811,2020,1.1,67.3,12,Faible
+614,Nom_614,Prenom_614,Manager,Opérations,2023-06-20,2026-11-06,Parti,4806,2023,3.4,75.8,12,Moyen
+615,Nom_615,Prenom_615,Manager,Juridique,2021-02-07,,Actif,2425,2021,5.5,71.5,12,Faible
+616,Nom_616,Prenom_616,RH,Informatique,2021-10-12,,Actif,3564,2021,4.9,80.8,12,Élevé
+617,Nom_617,Prenom_617,Developpeur,Informatique,2022-09-10,,Actif,1690,2022,3.9,72.1,12,Faible
+618,Nom_618,Prenom_618,Manager,Finance,2020-05-30,,Actif,1531,2020,6.2,78.3,12,Élevé
+619,Nom_619,Prenom_619,Manager,Opérations,2021-11-05,,Actif,4761,2021,4.8,76.1,12,Moyen
+620,Nom_620,Prenom_620,Finance,Direction Générale,2021-03-02,,Actif,3304,2021,5.5,71.2,12,Faible
+621,Nom_621,Prenom_621,Finance,Ressources Humaines,2019-12-02,,Actif,1414,2019,6.7,75.5,12,Moyen
+622,Nom_622,Prenom_622,Analyste,Opérations,2023-11-18,,Actif,4606,2023,2.8,79.5,12,Élevé
+623,Nom_623,Prenom_623,RH,Service Client,2019-09-15,2023-10-16,Parti,2519,2019,4.1,75.1,12,Moyen
+624,Nom_624,Prenom_624,Analyste,Service Client,2020-05-11,,Actif,2387,2020,6.3,74.7,12,Moyen
+625,Nom_625,Prenom_625,Finance,Informatique,2021-06-14,,Actif,2411,2021,5.2,70.2,12,Faible
+626,Nom_626,Prenom_626,Developpeur,Ressources Humaines,2019-06-09,,Actif,1696,2019,7.2,66.7,12,Faible
+627,Nom_627,Prenom_627,Finance,Data & Analytics,2023-02-07,,Actif,1077,2023,3.5,79,12,Élevé
+628,Nom_628,Prenom_628,RH,Juridique,2021-05-01,,Actif,2436,2021,5.3,77.6,12,Élevé
+629,Nom_629,Prenom_629,Finance,Marketing,2023-08-15,2028-08-29,Parti,2958,2023,5,78.8,12,Élevé
+630,Nom_630,Prenom_630,RH,Ressources Humaines,2020-11-20,,Actif,3232,2020,5.7,71.1,12,Faible
+631,Nom_631,Prenom_631,RH,Marketing,2023-08-26,,Actif,4704,2023,3,70.8,12,Faible
+632,Nom_632,Prenom_632,RH,Opérations,2020-01-15,,Actif,4062,2020,6.6,70,12,Faible
+633,Nom_633,Prenom_633,RH,Opérations,2023-04-18,,Actif,2249,2023,3.3,71.8,12,Faible
+634,Nom_634,Prenom_634,RH,Marketing,2021-08-14,,Actif,2032,2021,5,75.9,12,Moyen
+635,Nom_635,Prenom_635,Developpeur,Juridique,2020-11-21,,Actif,4917,2020,5.7,68.6,12,Faible
+636,Nom_636,Prenom_636,Analyste,Ressources Humaines,2022-12-21,,Actif,1477,2022,3.7,80.2,12,Élevé
+637,Nom_637,Prenom_637,Manager,Data & Analytics,2023-06-25,,Actif,3458,2023,3.2,80.2,12,Élevé
+638,Nom_638,Prenom_638,Analyste,Informatique,2022-07-15,2024-08-11,Parti,2828,2022,2.1,71.5,12,Faible
+639,Nom_639,Prenom_639,RH,Finance,2023-05-20,,Actif,4558,2023,3.3,71,12,Faible
+640,Nom_640,Prenom_640,Developpeur,Opérations,2022-12-11,,Actif,2837,2022,3.7,75.9,12,Moyen
+641,Nom_641,Prenom_641,Finance,Service Client,2022-04-06,,Actif,3449,2022,4.4,73.1,12,Moyen
+642,Nom_642,Prenom_642,Developpeur,Juridique,2021-12-02,,Actif,1456,2021,4.7,75,12,Moyen
+643,Nom_643,Prenom_643,RH,Finance,2023-04-29,,Actif,965,2023,3.3,70.5,12,Faible
+644,Nom_644,Prenom_644,Developpeur,Data & Analytics,2019-10-12,,Actif,1389,2019,6.9,71.8,12,Faible
+645,Nom_645,Prenom_645,Developpeur,Ventes,2020-02-01,,Actif,3621,2020,6.6,75.9,12,Moyen
+646,Nom_646,Prenom_646,RH,Informatique,2019-01-12,,Actif,2062,2019,7.6,78.1,12,Élevé
+647,Nom_647,Prenom_647,Developpeur,Opérations,2023-06-19,,Actif,871,2023,3.2,67,12,Faible
+648,Nom_648,Prenom_648,Manager,Informatique,2022-08-18,,Actif,4316,2022,4,74.3,12,Moyen
+649,Nom_649,Prenom_649,Manager,Finance,2022-06-30,,Actif,4380,2022,4.1,70.4,12,Faible
+650,Nom_650,Prenom_650,Developpeur,Informatique,2020-05-13,,Actif,1068,2020,6.3,79.8,12,Élevé
+651,Nom_651,Prenom_651,Finance,Ventes,2021-01-23,,Actif,2576,2021,5.6,69.7,12,Faible
+652,Nom_652,Prenom_652,RH,Finance,2019-02-04,,Actif,3262,2019,7.5,72.2,12,Faible
+653,Nom_653,Prenom_653,Manager,Opérations,2020-12-27,,Actif,2068,2020,5.6,73.8,12,Moyen
+654,Nom_654,Prenom_654,Finance,Ressources Humaines,2021-04-28,,Actif,1815,2021,5.3,75.1,12,Moyen
+655,Nom_655,Prenom_655,Developpeur,Service Client,2019-03-31,,Actif,3522,2019,7.4,68.4,12,Faible
+656,Nom_656,Prenom_656,Finance,Finance,2021-02-14,,Actif,1883,2021,5.5,76.2,12,Moyen
+657,Nom_657,Prenom_657,Analyste,Direction Générale,2020-08-27,,Actif,4901,2020,6,72.6,12,Faible
+658,Nom_658,Prenom_658,Manager,Ventes,2021-08-27,,Actif,1206,2021,5,75.9,12,Moyen
+659,Nom_659,Prenom_659,Developpeur,Finance,2023-06-14,,Actif,3876,2023,3.2,70.8,12,Faible
+660,Nom_660,Prenom_660,RH,Finance,2021-10-18,,Actif,1785,2021,4.8,73.8,12,Moyen
+661,Nom_661,Prenom_661,Developpeur,Direction Générale,2020-02-22,,Actif,4403,2020,6.5,79,12,Élevé
+662,Nom_662,Prenom_662,RH,Opérations,2019-04-25,2021-04-15,Parti,1509,2019,2,72.1,12,Faible
+663,Nom_663,Prenom_663,Developpeur,Finance,2020-09-08,,Actif,3418,2020,5.9,71.6,12,Faible
+664,Nom_664,Prenom_664,Finance,Service Client,2022-05-04,,Actif,2211,2022,4.3,67.9,12,Faible
+665,Nom_665,Prenom_665,Finance,Informatique,2021-04-05,,Actif,2285,2021,5.4,71.6,12,Faible
+666,Nom_666,Prenom_666,Finance,Opérations,2023-03-05,,Actif,3750,2023,3.5,76.6,12,Élevé
+667,Nom_667,Prenom_667,Analyste,Service Client,2023-07-08,,Actif,3734,2023,3.1,74.8,12,Moyen
+668,Nom_668,Prenom_668,RH,Opérations,2023-02-25,,Actif,4914,2023,3.5,74.3,12,Moyen
+669,Nom_669,Prenom_669,Finance,Service Client,2022-01-03,2022-10-23,Parti,1803,2022,0.8,76.8,12,Élevé
+670,Nom_670,Prenom_670,Analyste,Ventes,2020-02-17,,Actif,3266,2020,6.5,72,12,Faible
+671,Nom_671,Prenom_671,RH,Service Client,2022-10-31,,Actif,3266,2022,3.8,75,12,Moyen
+672,Nom_672,Prenom_672,Developpeur,Marketing,2022-12-14,2024-01-01,Parti,2738,2022,1,78.7,12,Élevé
+673,Nom_673,Prenom_673,Analyste,Service Client,2020-12-29,2024-05-14,Parti,2739,2020,3.4,71.9,12,Faible
+674,Nom_674,Prenom_674,Manager,Ressources Humaines,2022-07-24,,Actif,2435,2022,4.1,82,12,Élevé
+675,Nom_675,Prenom_675,Analyste,Ressources Humaines,2021-10-17,2024-01-17,Parti,2498,2021,2.3,72.4,12,Faible
+676,Nom_676,Prenom_676,Analyste,Juridique,2021-01-30,,Actif,2891,2021,5.6,77.3,12,Élevé
+677,Nom_677,Prenom_677,RH,Marketing,2020-11-06,2022-08-21,Parti,2695,2020,1.8,74.7,12,Moyen
+678,Nom_678,Prenom_678,Developpeur,Marketing,2022-11-18,,Actif,4198,2022,3.8,74.3,12,Moyen
+679,Nom_679,Prenom_679,Manager,Informatique,2020-04-01,,Actif,1873,2020,6.4,74.6,12,Moyen
+680,Nom_680,Prenom_680,Finance,Marketing,2021-07-08,,Actif,3202,2021,5.1,72.4,12,Faible
+681,Nom_681,Prenom_681,Finance,Informatique,2019-07-11,,Actif,4012,2019,7.1,79.3,12,Élevé
+682,Nom_682,Prenom_682,Analyste,Juridique,2021-01-08,,Actif,4837,2021,5.6,71.1,12,Faible
+683,Nom_683,Prenom_683,RH,Juridique,2023-09-09,,Actif,1951,2023,2.9,74.8,12,Moyen
+684,Nom_684,Prenom_684,RH,Ventes,2022-01-27,,Actif,3245,2022,4.6,71.8,12,Faible
+685,Nom_685,Prenom_685,Finance,Ressources Humaines,2023-04-21,,Actif,2756,2023,3.3,84.5,12,Élevé
+686,Nom_686,Prenom_686,Manager,Service Client,2021-09-04,,Actif,4707,2021,5,73.6,12,Moyen
+687,Nom_687,Prenom_687,Developpeur,Service Client,2021-10-05,,Actif,1607,2021,4.9,74.1,12,Moyen
+688,Nom_688,Prenom_688,Manager,Direction Générale,2019-04-06,,Actif,986,2019,7.4,70.3,12,Faible
+689,Nom_689,Prenom_689,Developpeur,Direction Générale,2023-08-15,,Actif,2107,2023,3,64.3,12,Faible
+690,Nom_690,Prenom_690,Finance,Data & Analytics,2020-10-24,2023-03-19,Parti,3084,2020,2.4,67.8,12,Faible
+691,Nom_691,Prenom_691,Developpeur,Opérations,2022-04-28,,Actif,1557,2022,4.3,75.8,12,Moyen
+692,Nom_692,Prenom_692,RH,Ventes,2023-10-26,2024-12-31,Parti,4654,2023,1.2,74.3,12,Moyen
+693,Nom_693,Prenom_693,Analyste,Data & Analytics,2019-02-06,,Actif,3006,2019,7.5,80.3,12,Élevé
+694,Nom_694,Prenom_694,Analyste,Data & Analytics,2023-12-09,,Actif,4358,2023,2.7,77.4,12,Élevé
+695,Nom_695,Prenom_695,Finance,Finance,2022-10-24,,Actif,2380,2022,3.8,77,12,Élevé
+696,Nom_696,Prenom_696,RH,Finance,2023-09-15,2026-09-03,Parti,1761,2023,3,72.1,12,Faible
+697,Nom_697,Prenom_697,Manager,Data & Analytics,2023-03-29,,Actif,4647,2023,3.4,69.6,12,Faible
+698,Nom_698,Prenom_698,RH,Marketing,2019-10-06,,Actif,4375,2019,6.9,67,12,Faible
+699,Nom_699,Prenom_699,Analyste,Opérations,2019-08-05,,Actif,1675,2019,7,81.5,12,Élevé
+700,Nom_700,Prenom_700,Analyste,Ventes,2021-05-16,,Actif,3218,2021,5.3,74.6,12,Moyen
+701,Nom_701,Prenom_701,RH,Data & Analytics,2021-05-22,,Actif,4998,2021,5.2,76.6,12,Élevé
+702,Nom_702,Prenom_702,RH,Service Client,2023-12-27,,Actif,1801,2023,2.7,78.8,12,Élevé
+703,Nom_703,Prenom_703,Analyste,Opérations,2022-07-20,,Actif,4184,2022,4.1,73.4,12,Moyen
+704,Nom_704,Prenom_704,Manager,Finance,2019-03-03,,Actif,4866,2019,7.5,72,12,Faible
+705,Nom_705,Prenom_705,Finance,Service Client,2020-08-18,,Actif,3645,2020,6,68.3,12,Faible
+706,Nom_706,Prenom_706,Finance,Finance,2020-12-29,,Actif,2281,2020,5.6,67.5,12,Faible
+707,Nom_707,Prenom_707,RH,Finance,2022-09-27,2024-04-14,Parti,4101,2022,1.5,73.9,12,Moyen
+708,Nom_708,Prenom_708,Finance,Opérations,2020-02-01,,Actif,1457,2020,6.6,77.6,12,Élevé
+709,Nom_709,Prenom_709,Analyste,Finance,2020-11-29,,Actif,3580,2020,5.7,74.6,12,Moyen
+710,Nom_710,Prenom_710,Analyste,Juridique,2021-11-08,,Actif,1222,2021,4.8,72.6,12,Faible
+711,Nom_711,Prenom_711,RH,Ressources Humaines,2019-06-26,2020-02-22,Parti,4481,2019,0.7,79.3,12,Élevé
+712,Nom_712,Prenom_712,RH,Juridique,2023-06-24,,Actif,3510,2023,3.2,73.8,12,Moyen
+713,Nom_713,Prenom_713,RH,Ressources Humaines,2020-01-31,2021-12-25,Parti,1252,2020,1.9,76.2,12,Moyen
+714,Nom_714,Prenom_714,Manager,Direction Générale,2020-03-20,,Actif,3197,2020,6.4,78.4,12,Élevé
+715,Nom_715,Prenom_715,Finance,Direction Générale,2022-06-10,,Actif,2775,2022,4.2,69.2,12,Faible
+716,Nom_716,Prenom_716,RH,Finance,2019-03-17,,Actif,2457,2019,7.4,80,12,Élevé
+717,Nom_717,Prenom_717,Developpeur,Ventes,2019-09-22,,Actif,3341,2019,6.9,78.3,12,Élevé
+718,Nom_718,Prenom_718,Developpeur,Ventes,2020-03-30,,Actif,3875,2020,6.4,77.4,12,Élevé
+719,Nom_719,Prenom_719,Analyste,Ressources Humaines,2023-12-25,,Actif,3964,2023,2.7,72.4,12,Faible
+720,Nom_720,Prenom_720,Finance,Service Client,2020-12-18,,Actif,3766,2020,5.7,78.7,12,Élevé
+721,Nom_721,Prenom_721,RH,Opérations,2021-01-04,2022-09-05,Parti,2853,2021,1.7,72.8,12,Moyen
+722,Nom_722,Prenom_722,Developpeur,Finance,2022-11-08,,Actif,1087,2022,3.8,75.2,12,Moyen
+723,Nom_723,Prenom_723,Finance,Opérations,2023-05-07,,Actif,4017,2023,3.3,74.8,12,Moyen
+724,Nom_724,Prenom_724,Analyste,Juridique,2021-04-30,,Actif,4654,2021,5.3,82.3,12,Élevé
+725,Nom_725,Prenom_725,Manager,Ventes,2023-03-10,,Actif,2247,2023,3.4,68.9,12,Faible
+726,Nom_726,Prenom_726,Finance,Marketing,2022-10-22,,Actif,1407,2022,3.8,75,12,Moyen
+727,Nom_727,Prenom_727,Finance,Juridique,2019-05-24,,Actif,2564,2019,7.2,76.3,12,Moyen
+728,Nom_728,Prenom_728,Manager,Juridique,2021-06-03,,Actif,2025,2021,5.2,77.3,12,Élevé
+729,Nom_729,Prenom_729,Finance,Ressources Humaines,2021-12-28,,Actif,2035,2021,4.6,78.3,12,Élevé
+730,Nom_730,Prenom_730,Analyste,Informatique,2022-01-27,,Actif,1829,2022,4.6,77.4,12,Élevé
+731,Nom_731,Prenom_731,Analyste,Juridique,2020-01-31,,Actif,3471,2020,6.6,74.7,12,Moyen
+732,Nom_732,Prenom_732,Manager,Finance,2021-11-14,,Actif,4762,2021,4.8,74.2,12,Moyen
+733,Nom_733,Prenom_733,RH,Data & Analytics,2021-08-05,,Actif,3977,2021,5,68.7,12,Faible
+734,Nom_734,Prenom_734,Developpeur,Data & Analytics,2021-06-09,,Actif,4522,2021,5.2,73.8,12,Moyen
+735,Nom_735,Prenom_735,RH,Finance,2023-02-01,,Actif,2275,2023,3.6,72,12,Faible
+736,Nom_736,Prenom_736,Finance,Informatique,2023-02-16,2025-03-16,Parti,3696,2023,2.1,77.5,12,Élevé
+737,Nom_737,Prenom_737,Developpeur,Informatique,2023-05-08,,Actif,1608,2023,3.3,74.1,12,Moyen
+738,Nom_738,Prenom_738,Manager,Ressources Humaines,2022-03-20,,Actif,1778,2022,4.4,68.5,12,Faible
+739,Nom_739,Prenom_739,Manager,Ventes,2022-03-13,2026-12-17,Parti,3263,2022,4.8,72.7,12,Faible
+740,Nom_740,Prenom_740,Developpeur,Opérations,2020-07-22,,Actif,1525,2020,6.1,73.8,12,Moyen
+741,Nom_741,Prenom_741,Analyste,Informatique,2021-11-28,,Actif,3301,2021,4.7,68.9,12,Faible
+742,Nom_742,Prenom_742,Developpeur,Marketing,2019-04-19,2024-06-25,Parti,4162,2019,5.2,79.4,12,Élevé
+743,Nom_743,Prenom_743,Finance,Ressources Humaines,2023-09-13,2027-05-19,Parti,2016,2023,3.7,76.2,12,Moyen
+744,Nom_744,Prenom_744,Analyste,Direction Générale,2021-12-01,,Actif,4851,2021,4.7,81.6,12,Élevé
+745,Nom_745,Prenom_745,Manager,Service Client,2022-04-24,2024-11-01,Parti,2997,2022,2.5,77.8,12,Élevé
+746,Nom_746,Prenom_746,Developpeur,Direction Générale,2021-07-23,,Actif,3606,2021,5.1,67.3,12,Faible
+747,Nom_747,Prenom_747,RH,Ressources Humaines,2020-02-02,,Actif,1578,2020,6.5,82.5,12,Élevé
+748,Nom_748,Prenom_748,RH,Juridique,2022-05-31,,Actif,1772,2022,4.2,78.9,12,Élevé
+749,Nom_749,Prenom_749,Finance,Opérations,2020-09-25,,Actif,3610,2020,5.9,65.8,12,Faible
+750,Nom_750,Prenom_750,RH,Service Client,2022-03-02,,Actif,2923,2022,4.5,76.5,12,Élevé
+751,Nom_751,Prenom_751,Developpeur,Direction Générale,2022-04-01,,Actif,1398,2022,4.4,71.5,12,Faible
+752,Nom_752,Prenom_752,Developpeur,Service Client,2022-05-23,,Actif,4141,2022,4.2,70,12,Faible
+753,Nom_753,Prenom_753,RH,Marketing,2021-01-02,,Actif,1024,2021,5.6,72.9,12,Moyen
+754,Nom_754,Prenom_754,Developpeur,Marketing,2019-08-23,,Actif,1640,2019,7,75.3,12,Moyen
+755,Nom_755,Prenom_755,Finance,Marketing,2020-10-19,,Actif,2614,2020,5.8,66.4,12,Faible
+756,Nom_756,Prenom_756,Analyste,Ressources Humaines,2021-01-20,,Actif,1906,2021,5.6,78.3,12,Élevé
+757,Nom_757,Prenom_757,Finance,Opérations,2020-08-10,,Actif,924,2020,6,72,12,Faible
+758,Nom_758,Prenom_758,Finance,Ressources Humaines,2021-10-29,,Actif,4046,2021,4.8,83.8,12,Élevé
+759,Nom_759,Prenom_759,Developpeur,Data & Analytics,2022-01-02,,Actif,3731,2022,4.6,73.9,12,Moyen
+760,Nom_760,Prenom_760,Analyste,Juridique,2021-08-11,,Actif,4925,2021,5,79.1,12,Élevé
+761,Nom_761,Prenom_761,Developpeur,Juridique,2020-05-06,,Actif,3771,2020,6.3,77.4,12,Élevé
+762,Nom_762,Prenom_762,Manager,Marketing,2021-07-01,,Actif,2817,2021,5.1,74.8,12,Moyen
+763,Nom_763,Prenom_763,Developpeur,Data & Analytics,2022-06-30,,Actif,3215,2022,4.1,87.3,12,Élevé
+764,Nom_764,Prenom_764,Developpeur,Informatique,2022-06-07,,Actif,3896,2022,4.2,76.3,12,Moyen
+765,Nom_765,Prenom_765,Developpeur,Informatique,2023-03-23,,Actif,2409,2023,3.4,75.3,12,Moyen
+766,Nom_766,Prenom_766,Analyste,Marketing,2022-04-12,,Actif,1517,2022,4.4,74.4,12,Moyen
+767,Nom_767,Prenom_767,Developpeur,Direction Générale,2023-08-04,2027-09-15,Parti,4361,2023,4.1,73.6,12,Moyen
+768,Nom_768,Prenom_768,Analyste,Ressources Humaines,2022-04-06,,Actif,1816,2022,4.4,72.3,12,Faible
+769,Nom_769,Prenom_769,RH,Marketing,2019-06-19,,Actif,4365,2019,7.2,75.4,12,Moyen
+770,Nom_770,Prenom_770,Manager,Ventes,2022-11-17,,Actif,2760,2022,3.8,64.9,12,Faible
+771,Nom_771,Prenom_771,Analyste,Service Client,2021-08-03,,Actif,1848,2021,5,71.8,12,Faible
+772,Nom_772,Prenom_772,RH,Juridique,2021-03-05,,Actif,2157,2021,5.5,74.4,12,Moyen
+773,Nom_773,Prenom_773,Analyste,Informatique,2020-09-25,,Actif,4226,2020,5.9,72.6,12,Faible
+774,Nom_774,Prenom_774,Analyste,Finance,2022-05-02,,Actif,915,2022,4.3,74,12,Moyen
+775,Nom_775,Prenom_775,Manager,Informatique,2023-03-21,,Actif,2895,2023,3.4,84.4,12,Élevé
+776,Nom_776,Prenom_776,Finance,Juridique,2019-01-29,,Actif,2601,2019,7.6,87.3,12,Élevé
+777,Nom_777,Prenom_777,Finance,Service Client,2022-04-03,,Actif,2946,2022,4.4,75.2,12,Moyen
+778,Nom_778,Prenom_778,Analyste,Juridique,2022-12-16,,Actif,2420,2022,3.7,78.6,12,Élevé
+779,Nom_779,Prenom_779,Developpeur,Finance,2019-12-05,2022-04-07,Parti,3750,2019,2.3,74.5,12,Moyen
+780,Nom_780,Prenom_780,RH,Marketing,2023-07-30,,Actif,4592,2023,3.1,73.8,12,Moyen
+781,Nom_781,Prenom_781,Developpeur,Data & Analytics,2023-02-28,,Actif,3741,2023,3.5,80.3,12,Élevé
+782,Nom_782,Prenom_782,Developpeur,Finance,2022-10-20,2024-02-22,Parti,1777,2022,1.3,71.8,12,Faible
+783,Nom_783,Prenom_783,Analyste,Juridique,2022-09-27,,Actif,3866,2022,3.9,71.4,12,Faible
+784,Nom_784,Prenom_784,Analyste,Juridique,2020-05-14,,Actif,1583,2020,6.3,81.9,12,Élevé
+785,Nom_785,Prenom_785,Analyste,Ventes,2023-08-08,2025-05-19,Parti,1040,2023,1.8,66.9,12,Faible
+786,Nom_786,Prenom_786,Analyste,Ventes,2020-05-25,,Actif,2353,2020,6.2,76,12,Moyen
+787,Nom_787,Prenom_787,Finance,Opérations,2022-09-12,,Actif,1812,2022,3.9,74.3,12,Moyen
+788,Nom_788,Prenom_788,Analyste,Ventes,2019-08-05,,Actif,986,2019,7,73.1,12,Moyen
+789,Nom_789,Prenom_789,Finance,Ressources Humaines,2022-08-17,,Actif,2681,2022,4,73.1,12,Moyen
+790,Nom_790,Prenom_790,Finance,Data & Analytics,2022-03-01,,Actif,1230,2022,4.5,78.8,12,Élevé
+791,Nom_791,Prenom_791,Analyste,Service Client,2021-12-29,,Actif,1038,2021,4.6,67.4,12,Faible
+792,Nom_792,Prenom_792,Manager,Finance,2022-06-29,,Actif,3145,2022,4.1,67.8,12,Faible
+793,Nom_793,Prenom_793,RH,Juridique,2022-12-09,,Actif,875,2022,3.7,77.3,12,Élevé
+794,Nom_794,Prenom_794,Developpeur,Opérations,2023-12-16,,Actif,2156,2023,2.7,76.8,12,Élevé
+795,Nom_795,Prenom_795,Finance,Opérations,2020-03-20,,Actif,3130,2020,6.4,70.9,12,Faible
+796,Nom_796,Prenom_796,RH,Service Client,2021-05-25,,Actif,2702,2021,5.2,71.1,12,Faible
+797,Nom_797,Prenom_797,Manager,Data & Analytics,2022-04-20,,Actif,4813,2022,4.3,80.7,12,Élevé
+798,Nom_798,Prenom_798,Developpeur,Finance,2019-06-16,,Actif,2859,2019,7.2,81.6,12,Élevé
+799,Nom_799,Prenom_799,Developpeur,Informatique,2019-04-01,,Actif,940,2019,7.4,76.6,12,Élevé
+800,Nom_800,Prenom_800,Finance,Ventes,2020-12-14,,Actif,2589,2020,5.7,74.4,12,Moyen
+801,Nom_801,Prenom_801,Analyste,Marketing,2023-04-04,,Actif,4426,2023,3.4,82.2,12,Élevé
+802,Nom_802,Prenom_802,Manager,Opérations,2019-02-08,,Actif,816,2019,7.5,78,12,Élevé
+803,Nom_803,Prenom_803,Finance,Ventes,2022-02-23,,Actif,1264,2022,4.5,71,12,Faible
+804,Nom_804,Prenom_804,Manager,Ventes,2023-01-14,,Actif,2627,2023,3.6,71,12,Faible
+805,Nom_805,Prenom_805,Analyste,Ressources Humaines,2019-06-22,,Actif,3828,2019,7.2,73.5,12,Moyen
+806,Nom_806,Prenom_806,Analyste,Data & Analytics,2020-10-14,,Actif,1319,2020,5.9,67.8,12,Faible
+807,Nom_807,Prenom_807,Finance,Marketing,2021-01-23,2025-06-07,Parti,889,2021,4.4,74.2,12,Moyen
+808,Nom_808,Prenom_808,Analyste,Informatique,2022-05-28,,Actif,3651,2022,4.2,70.4,12,Faible
+809,Nom_809,Prenom_809,RH,Juridique,2023-07-20,,Actif,3643,2023,3.1,72,12,Faible
+810,Nom_810,Prenom_810,Developpeur,Ressources Humaines,2021-12-17,,Actif,2684,2021,4.7,73.2,12,Moyen
+811,Nom_811,Prenom_811,Finance,Ventes,2023-08-11,,Actif,4971,2023,3,74.8,12,Moyen
+812,Nom_812,Prenom_812,Manager,Ventes,2020-04-20,,Actif,1725,2020,6.3,71.7,12,Faible
+813,Nom_813,Prenom_813,RH,Direction Générale,2020-03-31,,Actif,4534,2020,6.4,73.6,12,Moyen
+814,Nom_814,Prenom_814,Finance,Marketing,2021-04-08,,Actif,1769,2021,5.4,83.7,12,Élevé
+815,Nom_815,Prenom_815,Analyste,Marketing,2021-06-13,,Actif,1894,2021,5.2,72.3,12,Faible
+816,Nom_816,Prenom_816,Analyste,Direction Générale,2022-10-16,,Actif,3995,2022,3.8,77.6,12,Élevé
+817,Nom_817,Prenom_817,Analyste,Marketing,2021-10-21,,Actif,2204,2021,4.8,68.4,12,Faible
+818,Nom_818,Prenom_818,Analyste,Ventes,2020-01-22,,Actif,4164,2020,6.6,75.8,12,Moyen
+819,Nom_819,Prenom_819,Manager,Opérations,2019-12-14,,Actif,4782,2019,6.7,78.3,12,Élevé
+820,Nom_820,Prenom_820,RH,Finance,2019-07-09,,Actif,4813,2019,7.1,70.3,12,Faible
+821,Nom_821,Prenom_821,Developpeur,Ventes,2020-05-19,,Actif,3892,2020,6.3,68.9,12,Faible
+822,Nom_822,Prenom_822,Manager,Ressources Humaines,2022-04-29,,Actif,4959,2022,4.3,67.3,12,Faible
+823,Nom_823,Prenom_823,Manager,Data & Analytics,2023-03-12,,Actif,2874,2023,3.4,71.3,12,Faible
+824,Nom_824,Prenom_824,Developpeur,Direction Générale,2022-10-24,,Actif,1084,2022,3.8,78.9,12,Élevé
+825,Nom_825,Prenom_825,Developpeur,Informatique,2022-12-03,,Actif,1987,2022,3.7,74.9,12,Moyen
+826,Nom_826,Prenom_826,Analyste,Juridique,2021-04-03,,Actif,4769,2021,5.4,75.5,12,Moyen
+827,Nom_827,Prenom_827,Manager,Informatique,2021-07-17,2026-08-05,Parti,3765,2021,5.1,73.7,12,Moyen
+828,Nom_828,Prenom_828,Finance,Ventes,2021-07-22,2026-01-25,Parti,1583,2021,4.5,76.3,12,Moyen
+829,Nom_829,Prenom_829,Developpeur,Ressources Humaines,2022-02-14,,Actif,1749,2022,4.5,70.7,12,Faible
+830,Nom_830,Prenom_830,Developpeur,Ventes,2019-05-14,,Actif,4739,2019,7.3,69.9,12,Faible
+831,Nom_831,Prenom_831,RH,Data & Analytics,2019-02-27,,Actif,844,2019,7.5,72.5,12,Faible
+832,Nom_832,Prenom_832,Finance,Opérations,2023-04-29,,Actif,2610,2023,3.3,76.7,12,Élevé
+833,Nom_833,Prenom_833,Finance,Juridique,2020-11-15,,Actif,2881,2020,5.8,78.8,12,Élevé
+834,Nom_834,Prenom_834,Developpeur,Data & Analytics,2020-11-02,2026-03-17,Parti,4298,2020,5.4,75.3,12,Moyen
+835,Nom_835,Prenom_835,Analyste,Direction Générale,2019-06-22,,Actif,1629,2019,7.2,70.6,12,Faible
+836,Nom_836,Prenom_836,RH,Direction Générale,2021-03-25,,Actif,2709,2021,5.4,69.2,12,Faible
+837,Nom_837,Prenom_837,Finance,Ventes,2022-03-18,,Actif,3381,2022,4.4,74.8,12,Moyen
+838,Nom_838,Prenom_838,Developpeur,Ressources Humaines,2019-03-21,,Actif,1491,2019,7.4,74.8,12,Moyen
+839,Nom_839,Prenom_839,Finance,Data & Analytics,2021-06-04,,Actif,4819,2021,5.2,71.6,12,Faible
+840,Nom_840,Prenom_840,RH,Service Client,2022-05-21,,Actif,1731,2022,4.3,75.9,12,Moyen
+841,Nom_841,Prenom_841,RH,Ressources Humaines,2019-07-22,,Actif,4206,2019,7.1,80.8,12,Élevé
+842,Nom_842,Prenom_842,Manager,Opérations,2021-02-02,,Actif,947,2021,5.5,73.7,12,Moyen
+843,Nom_843,Prenom_843,Developpeur,Direction Générale,2022-06-06,,Actif,1832,2022,4.2,69.1,12,Faible
+844,Nom_844,Prenom_844,RH,Ventes,2023-08-27,,Actif,2111,2023,3,83.6,12,Élevé
+845,Nom_845,Prenom_845,Manager,Marketing,2022-06-04,2025-02-16,Parti,1187,2022,2.7,78.8,12,Élevé
+846,Nom_846,Prenom_846,Manager,Direction Générale,2023-08-10,,Actif,3921,2023,3,68.3,12,Faible
+847,Nom_847,Prenom_847,Finance,Juridique,2023-04-05,,Actif,2673,2023,3.4,74.5,12,Moyen
+848,Nom_848,Prenom_848,Finance,Finance,2023-01-04,,Actif,4388,2023,3.6,76.5,12,Élevé
+849,Nom_849,Prenom_849,Manager,Marketing,2022-11-26,,Actif,1715,2022,3.7,65.8,12,Faible
+850,Nom_850,Prenom_850,Finance,Ventes,2019-02-16,,Actif,2678,2019,7.5,72.7,12,Faible
+851,Nom_851,Prenom_851,RH,Service Client,2022-06-10,,Actif,4548,2022,4.2,74.8,12,Moyen
+852,Nom_852,Prenom_852,Analyste,Marketing,2022-08-21,,Actif,1077,2022,4,78.2,12,Élevé
+853,Nom_853,Prenom_853,RH,Juridique,2023-03-30,,Actif,2777,2023,3.4,74.3,12,Moyen
+854,Nom_854,Prenom_854,Manager,Ressources Humaines,2022-03-12,,Actif,2659,2022,4.4,82,12,Élevé
+855,Nom_855,Prenom_855,Manager,Service Client,2022-12-09,,Actif,3836,2022,3.7,77.4,12,Élevé
+856,Nom_856,Prenom_856,RH,Direction Générale,2023-03-17,,Actif,4171,2023,3.4,66.7,12,Faible
+857,Nom_857,Prenom_857,Finance,Service Client,2022-10-28,,Actif,2982,2022,3.8,77.9,12,Élevé
+858,Nom_858,Prenom_858,Finance,Data & Analytics,2023-05-09,,Actif,1970,2023,3.3,69.4,12,Faible
+859,Nom_859,Prenom_859,Manager,Juridique,2022-07-06,,Actif,1289,2022,4.1,79.5,12,Élevé
+860,Nom_860,Prenom_860,Developpeur,Marketing,2020-10-17,,Actif,3325,2020,5.8,76.2,12,Moyen
+861,Nom_861,Prenom_861,Finance,Data & Analytics,2020-04-15,2021-04-01,Parti,1982,2020,1,70.4,12,Faible
+862,Nom_862,Prenom_862,RH,Service Client,2021-08-28,,Actif,3288,2021,5,76.8,12,Élevé
+863,Nom_863,Prenom_863,Finance,Data & Analytics,2021-11-01,,Actif,2676,2021,4.8,67.9,12,Faible
+864,Nom_864,Prenom_864,RH,Informatique,2022-09-15,,Actif,3262,2022,3.9,73.7,12,Moyen
+865,Nom_865,Prenom_865,Manager,Juridique,2021-01-05,,Actif,2430,2021,5.6,73.7,12,Moyen
+866,Nom_866,Prenom_866,Finance,Opérations,2021-02-22,,Actif,1087,2021,5.5,80.3,12,Élevé
+867,Nom_867,Prenom_867,RH,Ressources Humaines,2021-08-25,,Actif,2707,2021,5,72.8,12,Moyen
+868,Nom_868,Prenom_868,Manager,Service Client,2019-12-24,,Actif,1961,2019,6.7,69.3,12,Faible
+869,Nom_869,Prenom_869,Developpeur,Juridique,2021-08-29,,Actif,929,2021,5,73.7,12,Moyen
+870,Nom_870,Prenom_870,RH,Opérations,2022-12-02,2024-12-26,Parti,3163,2022,2.1,74.9,12,Moyen
+871,Nom_871,Prenom_871,Developpeur,Opérations,2020-10-29,,Actif,943,2020,5.8,77,12,Élevé
+872,Nom_872,Prenom_872,Developpeur,Ventes,2020-01-08,2020-08-05,Parti,815,2020,0.6,72,12,Faible
+873,Nom_873,Prenom_873,Analyste,Data & Analytics,2021-10-28,,Actif,1044,2021,4.8,81.3,12,Élevé
+874,Nom_874,Prenom_874,Finance,Opérations,2022-02-19,,Actif,1726,2022,4.5,81.4,12,Élevé
+875,Nom_875,Prenom_875,RH,Informatique,2022-10-03,,Actif,3978,2022,3.9,77.8,12,Élevé
+876,Nom_876,Prenom_876,Developpeur,Juridique,2020-11-06,,Actif,2976,2020,5.8,74.7,12,Moyen
+877,Nom_877,Prenom_877,Analyste,Finance,2019-03-31,2019-11-12,Parti,1686,2019,0.6,75.1,12,Moyen
+878,Nom_878,Prenom_878,Manager,Finance,2023-07-30,,Actif,1140,2023,3.1,67.8,12,Faible
+879,Nom_879,Prenom_879,RH,Service Client,2020-11-28,,Actif,2851,2020,5.7,75.9,12,Moyen
+880,Nom_880,Prenom_880,Developpeur,Direction Générale,2022-09-01,,Actif,4198,2022,4,79.8,12,Élevé
+881,Nom_881,Prenom_881,Finance,Data & Analytics,2022-04-16,,Actif,4750,2022,4.3,77.2,12,Élevé
+882,Nom_882,Prenom_882,Analyste,Direction Générale,2020-06-23,,Actif,1105,2020,6.2,79,12,Élevé
+883,Nom_883,Prenom_883,Developpeur,Opérations,2021-01-01,,Actif,1707,2021,5.6,72.2,12,Faible
+884,Nom_884,Prenom_884,Finance,Juridique,2021-05-18,,Actif,3454,2021,5.3,77.3,12,Élevé
+885,Nom_885,Prenom_885,Developpeur,Service Client,2019-02-10,,Actif,4592,2019,7.5,68.9,12,Faible
+886,Nom_886,Prenom_886,RH,Marketing,2021-01-09,,Actif,4842,2021,5.6,73.4,12,Moyen
+887,Nom_887,Prenom_887,RH,Opérations,2023-09-24,,Actif,2171,2023,2.9,71.5,12,Faible
+888,Nom_888,Prenom_888,RH,Data & Analytics,2020-05-16,,Actif,1120,2020,6.3,77.8,12,Élevé
+889,Nom_889,Prenom_889,Analyste,Finance,2021-08-16,,Actif,4859,2021,5,75.3,12,Moyen
+890,Nom_890,Prenom_890,RH,Ventes,2022-03-14,,Actif,1931,2022,4.4,72.3,12,Faible
+891,Nom_891,Prenom_891,Finance,Juridique,2022-05-09,,Actif,3378,2022,4.3,81.5,12,Élevé
+892,Nom_892,Prenom_892,Developpeur,Ressources Humaines,2021-07-17,,Actif,4842,2021,5.1,72.8,12,Moyen
+893,Nom_893,Prenom_893,Manager,Direction Générale,2023-10-14,,Actif,4167,2023,2.9,75.9,12,Moyen
+894,Nom_894,Prenom_894,Finance,Service Client,2020-04-05,,Actif,1617,2020,6.4,68.6,12,Faible
+895,Nom_895,Prenom_895,Finance,Direction Générale,2021-01-01,,Actif,811,2021,5.6,77,12,Élevé
+896,Nom_896,Prenom_896,RH,Juridique,2021-01-21,2021-11-26,Parti,994,2021,0.8,82.9,12,Élevé
+897,Nom_897,Prenom_897,Analyste,Direction Générale,2021-07-13,,Actif,3337,2021,5.1,74.3,12,Moyen
+898,Nom_898,Prenom_898,Developpeur,Juridique,2021-06-27,2022-12-10,Parti,3642,2021,1.5,73.8,12,Moyen
+899,Nom_899,Prenom_899,Analyste,Direction Générale,2023-05-01,,Actif,3029,2023,3.3,76.7,12,Élevé
+900,Nom_900,Prenom_900,Developpeur,Informatique,2023-04-20,,Actif,3809,2023,3.3,77.3,12,Élevé
+901,Nom_901,Prenom_901,Developpeur,Marketing,2022-06-30,,Actif,2877,2022,4.1,70.6,12,Faible
+902,Nom_902,Prenom_902,Analyste,Opérations,2020-01-25,,Actif,4667,2020,6.6,73.4,12,Moyen
+903,Nom_903,Prenom_903,Finance,Opérations,2023-06-06,,Actif,1243,2023,3.2,72.3,12,Faible
+904,Nom_904,Prenom_904,Developpeur,Data & Analytics,2021-06-01,2024-08-01,Parti,1097,2021,3.2,73,12,Moyen
+905,Nom_905,Prenom_905,Analyste,Ressources Humaines,2019-09-13,,Actif,1644,2019,6.9,78.3,12,Élevé
+906,Nom_906,Prenom_906,Developpeur,Ressources Humaines,2020-12-09,,Actif,1815,2020,5.7,77.4,12,Élevé
+907,Nom_907,Prenom_907,Manager,Data & Analytics,2020-03-25,,Actif,2184,2020,6.4,70.8,12,Faible
+908,Nom_908,Prenom_908,Finance,Ventes,2019-01-10,,Actif,2197,2019,7.6,70.2,12,Faible
+909,Nom_909,Prenom_909,RH,Opérations,2021-04-03,,Actif,1353,2021,5.4,81.9,12,Élevé
+910,Nom_910,Prenom_910,Developpeur,Ventes,2021-03-08,,Actif,3150,2021,5.5,72.2,12,Faible
+911,Nom_911,Prenom_911,Manager,Juridique,2022-06-19,2027-06-18,Parti,2069,2022,5,77.8,12,Élevé
+912,Nom_912,Prenom_912,RH,Juridique,2022-06-28,,Actif,2060,2022,4.1,79.4,12,Élevé
+913,Nom_913,Prenom_913,RH,Finance,2021-05-26,,Actif,984,2021,5.2,74.8,12,Moyen
+914,Nom_914,Prenom_914,Developpeur,Direction Générale,2021-10-25,,Actif,3210,2021,4.8,75.8,12,Moyen
+915,Nom_915,Prenom_915,Analyste,Ressources Humaines,2022-02-16,,Actif,3009,2022,4.5,71.3,12,Faible
+916,Nom_916,Prenom_916,Developpeur,Finance,2021-10-12,,Actif,4472,2021,4.9,77.4,12,Élevé
+917,Nom_917,Prenom_917,Manager,Marketing,2023-12-30,,Actif,2681,2023,2.6,71.6,12,Faible
+918,Nom_918,Prenom_918,RH,Data & Analytics,2020-01-09,,Actif,1321,2020,6.6,80.7,12,Élevé
+919,Nom_919,Prenom_919,Developpeur,Data & Analytics,2021-12-24,,Actif,2687,2021,4.7,73.9,12,Moyen
+920,Nom_920,Prenom_920,Analyste,Juridique,2019-05-26,,Actif,3352,2019,7.2,73.1,12,Moyen
+921,Nom_921,Prenom_921,Developpeur,Opérations,2019-08-12,,Actif,4609,2019,7,71,12,Faible
+922,Nom_922,Prenom_922,Finance,Ventes,2022-06-16,,Actif,4955,2022,4.2,79.5,12,Élevé
+923,Nom_923,Prenom_923,Analyste,Ressources Humaines,2019-06-26,,Actif,4279,2019,7.2,75.8,12,Moyen
+924,Nom_924,Prenom_924,Manager,Finance,2023-12-08,,Actif,2209,2023,2.7,79.8,12,Élevé
+925,Nom_925,Prenom_925,RH,Ventes,2021-05-02,,Actif,2494,2021,5.3,68.3,12,Faible
+926,Nom_926,Prenom_926,Developpeur,Finance,2022-07-29,,Actif,1326,2022,4.1,74.3,12,Moyen
+927,Nom_927,Prenom_927,Analyste,Direction Générale,2019-03-04,,Actif,3460,2019,7.5,68.8,12,Faible
+928,Nom_928,Prenom_928,Finance,Marketing,2022-05-25,,Actif,2972,2022,4.2,69.3,12,Faible
+929,Nom_929,Prenom_929,Analyste,Marketing,2021-04-06,,Actif,1079,2021,5.4,75.6,12,Moyen
+930,Nom_930,Prenom_930,Finance,Ventes,2021-03-05,,Actif,3764,2021,5.5,75.6,12,Moyen
+931,Nom_931,Prenom_931,Manager,Ventes,2020-11-19,,Actif,4777,2020,5.8,81.3,12,Élevé
+932,Nom_932,Prenom_932,RH,Ventes,2023-01-24,,Actif,3469,2023,3.6,82.8,12,Élevé
+933,Nom_933,Prenom_933,Manager,Finance,2023-06-22,2028-05-10,Parti,3693,2023,4.9,73.3,12,Moyen
+934,Nom_934,Prenom_934,Developpeur,Direction Générale,2019-04-15,,Actif,2551,2019,7.4,75.4,12,Moyen
+935,Nom_935,Prenom_935,Analyste,Informatique,2022-01-27,,Actif,4781,2022,4.6,72.6,12,Faible
+936,Nom_936,Prenom_936,Finance,Ventes,2020-05-25,,Actif,3161,2020,6.2,82.3,12,Élevé
+937,Nom_937,Prenom_937,Finance,Opérations,2020-01-20,,Actif,4931,2020,6.6,75.1,12,Moyen
+938,Nom_938,Prenom_938,Analyste,Ressources Humaines,2020-02-09,,Actif,2508,2020,6.5,77.5,12,Élevé
+939,Nom_939,Prenom_939,Analyste,Ressources Humaines,2021-04-02,,Actif,3486,2021,5.4,73.3,12,Moyen
+940,Nom_940,Prenom_940,Developpeur,Finance,2020-06-01,,Actif,3695,2020,6.2,83.3,12,Élevé
+941,Nom_941,Prenom_941,Manager,Ventes,2020-04-20,,Actif,3576,2020,6.3,74.2,12,Moyen
+942,Nom_942,Prenom_942,Finance,Juridique,2020-12-09,2021-08-03,Parti,1919,2020,0.6,74.1,12,Moyen
+943,Nom_943,Prenom_943,Developpeur,Data & Analytics,2023-07-27,,Actif,3788,2023,3.1,79.7,12,Élevé
+944,Nom_944,Prenom_944,Manager,Informatique,2021-02-09,,Actif,994,2021,5.5,78.2,12,Élevé
+945,Nom_945,Prenom_945,Developpeur,Opérations,2022-12-31,,Actif,1462,2022,3.6,67.5,12,Faible
+946,Nom_946,Prenom_946,Finance,Direction Générale,2021-11-12,2025-06-13,Parti,1279,2021,3.6,79.9,12,Élevé
+947,Nom_947,Prenom_947,Analyste,Juridique,2021-09-23,,Actif,2223,2021,4.9,71.2,12,Faible
+948,Nom_948,Prenom_948,Analyste,Marketing,2023-05-08,,Actif,3508,2023,3.3,78.8,12,Élevé
+949,Nom_949,Prenom_949,Manager,Juridique,2020-11-07,,Actif,3975,2020,5.8,74.9,12,Moyen
+950,Nom_950,Prenom_950,RH,Finance,2020-12-14,,Actif,4614,2020,5.7,80.2,12,Élevé
+951,Nom_951,Prenom_951,Manager,Informatique,2023-01-21,,Actif,2814,2023,3.6,77,12,Élevé
+952,Nom_952,Prenom_952,RH,Service Client,2019-03-24,,Actif,4589,2019,7.4,69.4,12,Faible
+953,Nom_953,Prenom_953,Developpeur,Service Client,2022-03-14,,Actif,3243,2022,4.4,72.4,12,Faible
+954,Nom_954,Prenom_954,Developpeur,Ventes,2022-01-13,,Actif,1711,2022,4.6,70.1,12,Faible
+955,Nom_955,Prenom_955,Finance,Ventes,2022-01-06,,Actif,4013,2022,4.6,82.6,12,Élevé
+956,Nom_956,Prenom_956,RH,Finance,2020-04-01,,Actif,3164,2020,6.4,79.7,12,Élevé
+957,Nom_957,Prenom_957,Finance,Direction Générale,2019-01-01,2021-09-18,Parti,4429,2019,2.7,66.9,12,Faible
+958,Nom_958,Prenom_958,Analyste,Ventes,2019-02-20,,Actif,4272,2019,7.5,80.1,12,Élevé
+959,Nom_959,Prenom_959,RH,Data & Analytics,2020-11-15,2025-01-26,Parti,1480,2020,4.2,72.9,12,Moyen
+960,Nom_960,Prenom_960,Manager,Informatique,2020-12-17,,Actif,1409,2020,5.7,78.8,12,Élevé
+961,Nom_961,Prenom_961,Analyste,Finance,2023-12-01,,Actif,2956,2023,2.7,77.6,12,Élevé
+962,Nom_962,Prenom_962,Analyste,Ressources Humaines,2023-01-09,,Actif,4666,2023,3.6,71.2,12,Faible
+963,Nom_963,Prenom_963,Manager,Marketing,2020-03-24,,Actif,1171,2020,6.4,74.5,12,Moyen
+964,Nom_964,Prenom_964,Analyste,Finance,2021-05-30,,Actif,1415,2021,5.2,72.3,12,Faible
+965,Nom_965,Prenom_965,RH,Finance,2020-05-02,,Actif,3053,2020,6.3,72.6,12,Faible
+966,Nom_966,Prenom_966,Finance,Service Client,2023-12-29,,Actif,4938,2023,2.6,73.3,12,Moyen
+967,Nom_967,Prenom_967,Analyste,Opérations,2019-02-03,2021-09-07,Parti,1664,2019,2.6,72.3,12,Faible
+968,Nom_968,Prenom_968,RH,Direction Générale,2022-10-03,,Actif,2068,2022,3.9,83.2,12,Élevé
+969,Nom_969,Prenom_969,Developpeur,Opérations,2019-04-05,,Actif,1584,2019,7.4,77.8,12,Élevé
+970,Nom_970,Prenom_970,RH,Data & Analytics,2021-12-31,2024-05-11,Parti,4978,2021,2.4,69.6,12,Faible
+971,Nom_971,Prenom_971,Finance,Ressources Humaines,2023-04-24,,Actif,3037,2023,3.3,67.6,12,Faible
+972,Nom_972,Prenom_972,RH,Service Client,2019-06-03,,Actif,4854,2019,7.2,74.7,12,Moyen
+973,Nom_973,Prenom_973,Manager,Ressources Humaines,2019-09-07,,Actif,1735,2019,7,73.4,12,Moyen
+974,Nom_974,Prenom_974,Finance,Data & Analytics,2020-11-04,,Actif,4780,2020,5.8,71,12,Faible
+975,Nom_975,Prenom_975,Developpeur,Opérations,2020-03-13,,Actif,3138,2020,6.4,75.4,12,Moyen
+976,Nom_976,Prenom_976,Manager,Finance,2019-04-28,2023-08-31,Parti,1125,2019,4.3,74.4,12,Moyen
+977,Nom_977,Prenom_977,RH,Ventes,2021-02-09,,Actif,2334,2021,5.5,71.3,12,Faible
+978,Nom_978,Prenom_978,Finance,Ventes,2022-08-22,2026-05-18,Parti,4280,2022,3.7,75.2,12,Moyen
+979,Nom_979,Prenom_979,Developpeur,Juridique,2019-09-25,,Actif,4661,2019,6.9,78.6,12,Élevé
+980,Nom_980,Prenom_980,Manager,Marketing,2021-12-13,,Actif,2785,2021,4.7,67.3,12,Faible
+981,Nom_981,Prenom_981,Developpeur,Direction Générale,2019-08-24,,Actif,3578,2019,7,74.8,12,Moyen
+982,Nom_982,Prenom_982,RH,Data & Analytics,2020-01-24,,Actif,2070,2020,6.6,72.8,12,Moyen
+983,Nom_983,Prenom_983,Developpeur,Marketing,2021-09-16,,Actif,1440,2021,4.9,74.2,12,Moyen
+984,Nom_984,Prenom_984,Analyste,Direction Générale,2023-10-24,,Actif,4878,2023,2.8,76.4,12,Élevé
+985,Nom_985,Prenom_985,Manager,Marketing,2021-02-01,,Actif,2167,2021,5.5,64.1,12,Faible
+986,Nom_986,Prenom_986,Developpeur,Opérations,2020-02-05,,Actif,4842,2020,6.5,69.7,12,Faible
+987,Nom_987,Prenom_987,RH,Direction Générale,2020-09-15,,Actif,3375,2020,5.9,69.3,12,Faible
+988,Nom_988,Prenom_988,RH,Opérations,2021-02-05,,Actif,4403,2021,5.5,82.7,12,Élevé
+989,Nom_989,Prenom_989,Developpeur,Finance,2022-08-19,,Actif,2381,2022,4,73.1,12,Moyen
+990,Nom_990,Prenom_990,RH,Service Client,2021-07-07,,Actif,2786,2021,5.1,67.1,12,Faible
+991,Nom_991,Prenom_991,Finance,Opérations,2022-05-15,,Actif,3040,2022,4.3,77.8,12,Élevé
+992,Nom_992,Prenom_992,Finance,Ventes,2022-06-06,2025-08-25,Parti,4766,2022,3.2,67.7,12,Faible
+993,Nom_993,Prenom_993,Finance,Marketing,2021-05-02,,Actif,2905,2021,5.3,76.2,12,Moyen
+994,Nom_994,Prenom_994,Analyste,Juridique,2020-07-31,2021-11-08,Parti,928,2020,1.3,74.6,12,Moyen
+995,Nom_995,Prenom_995,Developpeur,Informatique,2019-03-16,,Actif,4796,2019,7.4,77.6,12,Élevé
+996,Nom_996,Prenom_996,Analyste,Direction Générale,2020-03-10,,Actif,1651,2020,6.4,71.3,12,Faible
+997,Nom_997,Prenom_997,RH,Data & Analytics,2019-04-13,,Actif,4903,2019,7.4,75.1,12,Moyen
+998,Nom_998,Prenom_998,Analyste,Juridique,2022-12-16,,Actif,2876,2022,3.7,69.9,12,Faible
+999,Nom_999,Prenom_999,RH,Ventes,2023-09-24,,Actif,3794,2023,2.9,72.2,12,Faible
+1000,Nom_1000,Prenom_1000,RH,Opérations,2021-02-02,,Actif,4544,2021,5.5,74.3,12,Moyen
+1001,Nom_1001,Prenom_1001,Manager,Service Client,2021-01-07,2024-07-04,Parti,3556,2021,3.5,63.2,12,Faible
+1002,Nom_1002,Prenom_1002,Finance,Finance,2021-03-16,,Actif,2444,2021,5.4,68.2,12,Faible
+1003,Nom_1003,Prenom_1003,RH,Informatique,2022-08-22,,Actif,3944,2022,4,73,12,Moyen
+1004,Nom_1004,Prenom_1004,Manager,Ressources Humaines,2019-04-08,,Actif,1042,2019,7.4,73.9,12,Moyen
+1005,Nom_1005,Prenom_1005,Finance,Juridique,2021-03-08,,Actif,4885,2021,5.5,75.9,12,Moyen
+1006,Nom_1006,Prenom_1006,RH,Service Client,2022-09-20,,Actif,970,2022,3.9,74.8,12,Moyen
+1007,Nom_1007,Prenom_1007,RH,Ressources Humaines,2021-05-08,2026-09-29,Parti,1452,2021,5.4,77.2,12,Élevé
+1008,Nom_1008,Prenom_1008,Analyste,Informatique,2020-03-10,,Actif,4312,2020,6.4,70.8,12,Faible
+1009,Nom_1009,Prenom_1009,Analyste,Data & Analytics,2020-03-22,,Actif,2299,2020,6.4,85.6,12,Élevé
+1010,Nom_1010,Prenom_1010,Finance,Data & Analytics,2022-08-24,,Actif,2899,2022,4,68.6,12,Faible
+1011,Nom_1011,Prenom_1011,RH,Marketing,2019-09-06,,Actif,2958,2019,7,70.5,12,Faible
+1012,Nom_1012,Prenom_1012,Developpeur,Informatique,2019-06-15,,Actif,2772,2019,7.2,74.7,12,Moyen
+1013,Nom_1013,Prenom_1013,Analyste,Informatique,2023-02-13,2027-08-28,Parti,4725,2023,4.5,75.6,12,Moyen
+1014,Nom_1014,Prenom_1014,Finance,Ressources Humaines,2021-09-10,,Actif,3058,2021,4.9,74.4,12,Moyen
+1015,Nom_1015,Prenom_1015,RH,Service Client,2022-09-20,2025-08-20,Parti,4839,2022,2.9,79,12,Élevé
+1016,Nom_1016,Prenom_1016,RH,Direction Générale,2021-10-16,,Actif,2835,2021,4.8,73.9,12,Moyen
+1017,Nom_1017,Prenom_1017,Developpeur,Ressources Humaines,2020-06-25,,Actif,4071,2020,6.2,74.5,12,Moyen
+1018,Nom_1018,Prenom_1018,Finance,Finance,2021-01-28,,Actif,1657,2021,5.6,78.9,12,Élevé
+1019,Nom_1019,Prenom_1019,RH,Data & Analytics,2022-02-03,,Actif,4623,2022,4.5,70.5,12,Faible
+1020,Nom_1020,Prenom_1020,Analyste,Data & Analytics,2023-05-06,2028-03-10,Parti,1849,2023,4.8,69.4,12,Faible
+1021,Nom_1021,Prenom_1021,Developpeur,Marketing,2019-03-22,,Actif,4790,2019,7.4,71.3,12,Faible
+1022,Nom_1022,Prenom_1022,Finance,Finance,2019-05-13,2020-12-09,Parti,1098,2019,1.6,73,12,Moyen
+1023,Nom_1023,Prenom_1023,Developpeur,Data & Analytics,2021-03-07,,Actif,1723,2021,5.5,67.9,12,Faible
+1024,Nom_1024,Prenom_1024,Analyste,Ressources Humaines,2021-06-18,,Actif,3599,2021,5.2,72.1,12,Faible
+1025,Nom_1025,Prenom_1025,Finance,Finance,2019-05-18,,Actif,4862,2019,7.3,79.9,12,Élevé
+1026,Nom_1026,Prenom_1026,Developpeur,Ressources Humaines,2019-07-03,,Actif,4845,2019,7.1,72,12,Faible
+1027,Nom_1027,Prenom_1027,Manager,Direction Générale,2022-11-25,2027-08-09,Parti,2602,2022,4.7,68.6,12,Faible
+1028,Nom_1028,Prenom_1028,Analyste,Direction Générale,2022-09-15,,Actif,3513,2022,3.9,76.7,12,Élevé
+1029,Nom_1029,Prenom_1029,Analyste,Data & Analytics,2021-02-23,,Actif,3653,2021,5.5,75.6,12,Moyen
+1030,Nom_1030,Prenom_1030,Analyste,Data & Analytics,2023-03-12,,Actif,3457,2023,3.4,71.5,12,Faible
+1031,Nom_1031,Prenom_1031,Manager,Service Client,2021-09-10,,Actif,4146,2021,4.9,72.2,12,Faible
+1032,Nom_1032,Prenom_1032,Manager,Direction Générale,2019-03-10,2019-10-01,Parti,2271,2019,0.6,75.6,12,Moyen
+1033,Nom_1033,Prenom_1033,RH,Juridique,2020-06-29,,Actif,3749,2020,6.1,69.7,12,Faible
+1034,Nom_1034,Prenom_1034,Developpeur,Juridique,2023-12-03,,Actif,1741,2023,2.7,76.8,12,Élevé
+1035,Nom_1035,Prenom_1035,RH,Marketing,2019-02-22,,Actif,2707,2019,7.5,72,12,Faible
+1036,Nom_1036,Prenom_1036,Developpeur,Direction Générale,2023-01-13,,Actif,2043,2023,3.6,80,12,Élevé
+1037,Nom_1037,Prenom_1037,Manager,Ressources Humaines,2019-07-24,,Actif,2266,2019,7.1,73.5,12,Moyen
+1038,Nom_1038,Prenom_1038,Manager,Ressources Humaines,2019-05-06,,Actif,4757,2019,7.3,75.4,12,Moyen
+1039,Nom_1039,Prenom_1039,RH,Ventes,2023-11-06,,Actif,2766,2023,2.8,74.3,12,Moyen
+1040,Nom_1040,Prenom_1040,Finance,Finance,2019-02-12,,Actif,1175,2019,7.5,70.1,12,Faible
+1041,Nom_1041,Prenom_1041,RH,Opérations,2023-11-11,,Actif,1062,2023,2.8,79.3,12,Élevé
+1042,Nom_1042,Prenom_1042,Developpeur,Juridique,2019-04-21,,Actif,4188,2019,7.3,68.3,12,Faible
+1043,Nom_1043,Prenom_1043,RH,Data & Analytics,2021-01-30,,Actif,4195,2021,5.6,70.2,12,Faible
+1044,Nom_1044,Prenom_1044,Analyste,Marketing,2023-08-14,,Actif,2744,2023,3,75.9,12,Moyen
+1045,Nom_1045,Prenom_1045,Developpeur,Opérations,2022-04-21,,Actif,2693,2022,4.3,71.7,12,Faible
+1046,Nom_1046,Prenom_1046,Developpeur,Informatique,2021-04-27,,Actif,4434,2021,5.3,72.6,12,Faible
+1047,Nom_1047,Prenom_1047,Finance,Marketing,2019-04-05,,Actif,2452,2019,7.4,76.3,12,Moyen
+1048,Nom_1048,Prenom_1048,Manager,Informatique,2022-10-29,,Actif,4941,2022,3.8,71.8,12,Faible
+1049,Nom_1049,Prenom_1049,Developpeur,Direction Générale,2023-03-24,,Actif,4692,2023,3.4,76.7,12,Élevé
+1050,Nom_1050,Prenom_1050,Manager,Informatique,2021-06-18,,Actif,1399,2021,5.2,79.2,12,Élevé
+1051,Nom_1051,Prenom_1051,RH,Informatique,2019-12-26,,Actif,2712,2019,6.7,78.8,12,Élevé
+1052,Nom_1052,Prenom_1052,Analyste,Service Client,2021-06-18,,Actif,2092,2021,5.2,83.9,12,Élevé
+1053,Nom_1053,Prenom_1053,Finance,Service Client,2023-09-16,,Actif,1400,2023,2.9,71.9,12,Faible
+1054,Nom_1054,Prenom_1054,Manager,Service Client,2019-10-08,,Actif,1180,2019,6.9,73.8,12,Moyen
+1055,Nom_1055,Prenom_1055,Developpeur,Direction Générale,2022-05-03,,Actif,4437,2022,4.3,78.3,12,Élevé
+1056,Nom_1056,Prenom_1056,Manager,Opérations,2022-05-03,2023-09-07,Parti,2963,2022,1.3,77.8,12,Élevé
+1057,Nom_1057,Prenom_1057,Developpeur,Marketing,2020-10-28,,Actif,1898,2020,5.8,77.2,12,Élevé
+1058,Nom_1058,Prenom_1058,Manager,Marketing,2019-04-03,,Actif,1165,2019,7.4,69.6,12,Faible
+1059,Nom_1059,Prenom_1059,Developpeur,Data & Analytics,2020-11-02,,Actif,3370,2020,5.8,70.4,12,Faible
+1060,Nom_1060,Prenom_1060,RH,Service Client,2019-03-02,,Actif,4219,2019,7.5,77,12,Élevé
+1061,Nom_1061,Prenom_1061,Developpeur,Direction Générale,2020-09-25,2021-07-27,Parti,3276,2020,0.8,83.8,12,Élevé
+1062,Nom_1062,Prenom_1062,Developpeur,Data & Analytics,2021-12-10,,Actif,1590,2021,4.7,64.3,12,Faible
+1063,Nom_1063,Prenom_1063,Analyste,Finance,2022-11-27,,Actif,4369,2022,3.7,77.6,12,Élevé
+1064,Nom_1064,Prenom_1064,Developpeur,Data & Analytics,2023-12-18,,Actif,1546,2023,2.7,75.1,12,Moyen
+1065,Nom_1065,Prenom_1065,Analyste,Opérations,2021-10-25,,Actif,1112,2021,4.8,73,12,Moyen
+1066,Nom_1066,Prenom_1066,Finance,Juridique,2023-01-29,2027-06-28,Parti,1720,2023,4.4,77.3,12,Élevé
+1067,Nom_1067,Prenom_1067,Analyste,Informatique,2020-08-26,,Actif,1877,2020,6,69.9,12,Faible
+1068,Nom_1068,Prenom_1068,RH,Service Client,2020-11-12,,Actif,3629,2020,5.8,77.9,12,Élevé
+1069,Nom_1069,Prenom_1069,Analyste,Juridique,2020-06-17,,Actif,3181,2020,6.2,69.7,12,Faible
+1070,Nom_1070,Prenom_1070,Finance,Data & Analytics,2022-11-29,,Actif,4418,2022,3.7,75.3,12,Moyen
+1071,Nom_1071,Prenom_1071,RH,Direction Générale,2021-04-17,,Actif,1597,2021,5.3,81.9,12,Élevé
+1072,Nom_1072,Prenom_1072,Manager,Informatique,2023-03-17,,Actif,1072,2023,3.4,71.3,12,Faible
+1073,Nom_1073,Prenom_1073,Manager,Marketing,2020-10-06,,Actif,3810,2020,5.9,65.9,12,Faible
+1074,Nom_1074,Prenom_1074,Analyste,Ressources Humaines,2019-08-21,,Actif,2573,2019,7,81.2,12,Élevé
+1075,Nom_1075,Prenom_1075,Analyste,Informatique,2020-06-07,,Actif,3347,2020,6.2,74.3,12,Moyen
+1076,Nom_1076,Prenom_1076,Finance,Opérations,2019-12-12,2024-10-14,Parti,3964,2019,4.8,77.1,12,Élevé
+1077,Nom_1077,Prenom_1077,Finance,Opérations,2021-12-05,,Actif,1746,2021,4.7,76.1,12,Moyen
+1078,Nom_1078,Prenom_1078,Developpeur,Data & Analytics,2020-06-29,,Actif,3465,2020,6.1,72.7,12,Faible
+1079,Nom_1079,Prenom_1079,Finance,Finance,2022-01-06,,Actif,1306,2022,4.6,76,12,Moyen
+1080,Nom_1080,Prenom_1080,Developpeur,Opérations,2023-10-20,,Actif,1043,2023,2.8,83.8,12,Élevé
+1081,Nom_1081,Prenom_1081,RH,Opérations,2022-01-01,,Actif,1305,2022,4.6,73.2,12,Moyen
+1082,Nom_1082,Prenom_1082,Analyste,Direction Générale,2021-03-04,,Actif,3958,2021,5.5,69.3,12,Faible
+1083,Nom_1083,Prenom_1083,RH,Data & Analytics,2019-09-06,2023-07-08,Parti,4390,2019,3.8,75.8,12,Moyen
+1084,Nom_1084,Prenom_1084,Finance,Informatique,2019-02-16,,Actif,2672,2019,7.5,76.3,12,Moyen
+1085,Nom_1085,Prenom_1085,RH,Finance,2022-02-18,,Actif,4593,2022,4.5,80.5,12,Élevé
+1086,Nom_1086,Prenom_1086,RH,Juridique,2019-08-02,,Actif,1992,2019,7.1,76.7,12,Élevé
+1087,Nom_1087,Prenom_1087,RH,Ressources Humaines,2019-08-27,2022-05-13,Parti,2264,2019,2.7,69.2,12,Faible
+1088,Nom_1088,Prenom_1088,Finance,Service Client,2021-12-15,,Actif,1190,2021,4.7,76.3,12,Moyen
+1089,Nom_1089,Prenom_1089,RH,Marketing,2019-12-16,,Actif,4177,2019,6.7,65.5,12,Faible
+1090,Nom_1090,Prenom_1090,Developpeur,Opérations,2019-04-17,,Actif,1472,2019,7.3,77.2,12,Élevé
+1091,Nom_1091,Prenom_1091,Finance,Data & Analytics,2021-04-10,,Actif,3360,2021,5.4,76.2,12,Moyen
+1092,Nom_1092,Prenom_1092,RH,Service Client,2019-02-17,,Actif,2011,2019,7.5,74.1,12,Moyen
+1093,Nom_1093,Prenom_1093,Finance,Marketing,2023-05-16,,Actif,1729,2023,3.3,75.7,12,Moyen
+1094,Nom_1094,Prenom_1094,Manager,Marketing,2019-12-03,,Actif,2339,2019,6.7,64.3,12,Faible
+1095,Nom_1095,Prenom_1095,Developpeur,Juridique,2021-11-15,,Actif,1712,2021,4.8,72.9,12,Moyen
+1096,Nom_1096,Prenom_1096,RH,Juridique,2021-03-14,,Actif,1443,2021,5.4,70.2,12,Faible
+1097,Nom_1097,Prenom_1097,Manager,Juridique,2022-07-04,,Actif,1301,2022,4.1,72.2,12,Faible
+1098,Nom_1098,Prenom_1098,Manager,Ventes,2019-01-08,,Actif,1529,2019,7.6,73.6,12,Moyen
+1099,Nom_1099,Prenom_1099,Finance,Ventes,2020-09-16,,Actif,2083,2020,5.9,68.9,12,Faible
+1100,Nom_1100,Prenom_1100,Manager,Marketing,2022-06-30,,Actif,2918,2022,4.1,75.5,12,Moyen
+1101,Nom_1101,Prenom_1101,Developpeur,Juridique,2023-09-12,2024-09-13,Parti,4636,2023,1,69.7,12,Faible
+1102,Nom_1102,Prenom_1102,Developpeur,Direction Générale,2020-12-19,,Actif,1719,2020,5.7,72.3,12,Faible
+1103,Nom_1103,Prenom_1103,Analyste,Opérations,2019-10-30,,Actif,4850,2019,6.8,78.6,12,Élevé
+1104,Nom_1104,Prenom_1104,Developpeur,Service Client,2020-09-30,,Actif,3139,2020,5.9,71.4,12,Faible
+1105,Nom_1105,Prenom_1105,Manager,Service Client,2019-02-25,,Actif,1555,2019,7.5,73.3,12,Moyen
+1106,Nom_1106,Prenom_1106,Developpeur,Ventes,2020-12-26,,Actif,2669,2020,5.7,71.8,12,Faible
+1107,Nom_1107,Prenom_1107,Finance,Marketing,2020-06-09,,Actif,1307,2020,6.2,72.4,12,Faible
+1108,Nom_1108,Prenom_1108,Analyste,Data & Analytics,2020-04-18,,Actif,2236,2020,6.3,74.1,12,Moyen
+1109,Nom_1109,Prenom_1109,Manager,Informatique,2019-01-28,,Actif,3375,2019,7.6,71.5,12,Faible
+1110,Nom_1110,Prenom_1110,Analyste,Informatique,2019-03-19,2021-08-12,Parti,4226,2019,2.4,70.7,12,Faible
+1111,Nom_1111,Prenom_1111,Manager,Ventes,2022-05-24,,Actif,1358,2022,4.2,77.2,12,Élevé
+1112,Nom_1112,Prenom_1112,Finance,Data & Analytics,2022-11-10,,Actif,3902,2022,3.8,78.8,12,Élevé
+1113,Nom_1113,Prenom_1113,Analyste,Ventes,2019-12-31,,Actif,4422,2019,6.6,78.8,12,Élevé
+1114,Nom_1114,Prenom_1114,RH,Informatique,2020-10-27,,Actif,4857,2020,5.8,74.3,12,Moyen
+1115,Nom_1115,Prenom_1115,Manager,Data & Analytics,2020-06-09,2023-02-23,Parti,4515,2020,2.7,79,12,Élevé
+1116,Nom_1116,Prenom_1116,RH,Juridique,2020-11-29,2023-05-13,Parti,2101,2020,2.5,67.6,12,Faible
+1117,Nom_1117,Prenom_1117,Analyste,Marketing,2022-08-28,,Actif,2955,2022,4,69.2,12,Faible
+1118,Nom_1118,Prenom_1118,RH,Service Client,2021-06-01,,Actif,1492,2021,5.2,81,12,Élevé
+1119,Nom_1119,Prenom_1119,RH,Direction Générale,2021-10-27,,Actif,2278,2021,4.8,74.5,12,Moyen
+1120,Nom_1120,Prenom_1120,Analyste,Finance,2021-10-23,2026-06-06,Parti,1056,2021,4.6,74.4,12,Moyen
+1121,Nom_1121,Prenom_1121,Finance,Marketing,2023-07-05,,Actif,3230,2023,3.1,70.3,12,Faible
+1122,Nom_1122,Prenom_1122,RH,Juridique,2021-07-07,,Actif,1241,2021,5.1,76.1,12,Moyen
+1123,Nom_1123,Prenom_1123,RH,Informatique,2021-01-19,,Actif,2681,2021,5.6,78.1,12,Élevé
+1124,Nom_1124,Prenom_1124,Finance,Juridique,2019-12-29,2021-09-18,Parti,3446,2019,1.7,74.3,12,Moyen
+1125,Nom_1125,Prenom_1125,RH,Ventes,2023-11-10,2025-10-12,Parti,4620,2023,1.9,74.9,12,Moyen
+1126,Nom_1126,Prenom_1126,RH,Data & Analytics,2023-03-12,,Actif,2535,2023,3.4,76.3,12,Moyen
+1127,Nom_1127,Prenom_1127,RH,Service Client,2022-07-21,,Actif,4535,2022,4.1,79.9,12,Élevé
+1128,Nom_1128,Prenom_1128,Developpeur,Opérations,2023-03-10,,Actif,3445,2023,3.4,80,12,Élevé
+1129,Nom_1129,Prenom_1129,Finance,Ventes,2021-03-16,,Actif,818,2021,5.4,76.3,12,Moyen
+1130,Nom_1130,Prenom_1130,RH,Marketing,2021-01-08,,Actif,1924,2021,5.6,79.5,12,Élevé
+1131,Nom_1131,Prenom_1131,Finance,Ventes,2021-11-04,,Actif,4785,2021,4.8,68.3,12,Faible
+1132,Nom_1132,Prenom_1132,Manager,Marketing,2022-04-30,2026-08-04,Parti,3454,2022,4.3,72.9,12,Moyen
+1133,Nom_1133,Prenom_1133,Manager,Opérations,2023-07-13,,Actif,2880,2023,3.1,77.6,12,Élevé
+1134,Nom_1134,Prenom_1134,RH,Ressources Humaines,2020-04-29,,Actif,2347,2020,6.3,79.7,12,Élevé
+1135,Nom_1135,Prenom_1135,Finance,Service Client,2019-01-28,,Actif,1661,2019,7.6,73.4,12,Moyen
+1136,Nom_1136,Prenom_1136,Finance,Direction Générale,2020-12-14,,Actif,954,2020,5.7,81.1,12,Élevé
+1137,Nom_1137,Prenom_1137,Finance,Direction Générale,2021-11-28,,Actif,4294,2021,4.7,79.3,12,Élevé
+1138,Nom_1138,Prenom_1138,Developpeur,Finance,2022-07-20,,Actif,1704,2022,4.1,66.8,12,Faible
+1139,Nom_1139,Prenom_1139,Manager,Juridique,2022-06-08,,Actif,2069,2022,4.2,80.7,12,Élevé
+1140,Nom_1140,Prenom_1140,Finance,Ressources Humaines,2019-03-27,,Actif,1204,2019,7.4,71.5,12,Faible
+1141,Nom_1141,Prenom_1141,Finance,Direction Générale,2023-02-06,,Actif,1643,2023,3.5,67.1,12,Faible
+1142,Nom_1142,Prenom_1142,Developpeur,Ventes,2019-05-06,2022-07-14,Parti,2582,2019,3.2,70.6,12,Faible
+1143,Nom_1143,Prenom_1143,Developpeur,Juridique,2021-03-22,,Actif,2364,2021,5.4,67.6,12,Faible
+1144,Nom_1144,Prenom_1144,Finance,Ressources Humaines,2020-06-20,,Actif,1984,2020,6.2,75.6,12,Moyen
+1145,Nom_1145,Prenom_1145,Analyste,Data & Analytics,2019-05-25,,Actif,1546,2019,7.2,74.5,12,Moyen
+1146,Nom_1146,Prenom_1146,Finance,Data & Analytics,2023-03-29,,Actif,2525,2023,3.4,74.1,12,Moyen
+1147,Nom_1147,Prenom_1147,Finance,Juridique,2022-05-20,,Actif,3988,2022,4.3,71.6,12,Faible
+1148,Nom_1148,Prenom_1148,Developpeur,Marketing,2019-01-25,,Actif,1070,2019,7.6,71.8,12,Faible
+1149,Nom_1149,Prenom_1149,Developpeur,Marketing,2023-05-23,,Actif,4756,2023,3.2,77.5,12,Élevé
+1150,Nom_1150,Prenom_1150,Finance,Ventes,2022-11-18,2025-03-04,Parti,971,2022,2.3,78.3,12,Élevé
+1151,Nom_1151,Prenom_1151,Finance,Ressources Humaines,2019-03-08,,Actif,1073,2019,7.5,72,12,Faible
+1152,Nom_1152,Prenom_1152,Finance,Ressources Humaines,2019-08-21,,Actif,3106,2019,7,82,12,Élevé
+1153,Nom_1153,Prenom_1153,Developpeur,Juridique,2019-04-19,2021-06-03,Parti,1958,2019,2.1,77.6,12,Élevé
+1154,Nom_1154,Prenom_1154,Finance,Informatique,2022-03-15,,Actif,2506,2022,4.4,79.7,12,Élevé
+1155,Nom_1155,Prenom_1155,Finance,Data & Analytics,2019-04-21,,Actif,2571,2019,7.3,74.1,12,Moyen
+1156,Nom_1156,Prenom_1156,RH,Ressources Humaines,2019-08-16,,Actif,1221,2019,7,75.8,12,Moyen
+1157,Nom_1157,Prenom_1157,Analyste,Juridique,2019-04-21,,Actif,2009,2019,7.3,76.5,12,Élevé
+1158,Nom_1158,Prenom_1158,Manager,Opérations,2023-02-02,,Actif,1690,2023,3.5,79.4,12,Élevé
+1159,Nom_1159,Prenom_1159,Analyste,Finance,2019-02-03,,Actif,4067,2019,7.5,76.7,12,Élevé
+1160,Nom_1160,Prenom_1160,RH,Opérations,2020-09-14,2021-06-20,Parti,2273,2020,0.8,74.5,12,Moyen
+1161,Nom_1161,Prenom_1161,Manager,Service Client,2023-12-05,,Actif,4043,2023,2.7,75,12,Moyen
+1162,Nom_1162,Prenom_1162,Finance,Ventes,2022-10-24,2024-12-27,Parti,2981,2022,2.2,82.3,12,Élevé
+1163,Nom_1163,Prenom_1163,RH,Ressources Humaines,2021-01-17,,Actif,2249,2021,5.6,75.7,12,Moyen
+1164,Nom_1164,Prenom_1164,Finance,Service Client,2020-08-17,2023-09-18,Parti,3896,2020,3.1,73.9,12,Moyen
+1165,Nom_1165,Prenom_1165,Developpeur,Direction Générale,2023-04-27,,Actif,4056,2023,3.3,68.8,12,Faible
+1166,Nom_1166,Prenom_1166,RH,Service Client,2020-02-29,,Actif,3956,2020,6.5,67.8,12,Faible
+1167,Nom_1167,Prenom_1167,Developpeur,Juridique,2020-09-04,,Actif,2390,2020,6,76.2,12,Moyen
+1168,Nom_1168,Prenom_1168,RH,Ressources Humaines,2023-03-22,,Actif,4781,2023,3.4,78.6,12,Élevé
+1169,Nom_1169,Prenom_1169,RH,Finance,2020-11-22,,Actif,2235,2020,5.7,75.3,12,Moyen
+1170,Nom_1170,Prenom_1170,Developpeur,Juridique,2022-07-29,,Actif,1023,2022,4.1,75.7,12,Moyen
+1171,Nom_1171,Prenom_1171,Manager,Juridique,2022-09-05,,Actif,1019,2022,4,69,12,Faible
+1172,Nom_1172,Prenom_1172,Analyste,Ventes,2023-10-28,,Actif,2454,2023,2.8,76.7,12,Élevé
+1173,Nom_1173,Prenom_1173,Finance,Ventes,2023-01-06,,Actif,1064,2023,3.6,71.2,12,Faible
+1174,Nom_1174,Prenom_1174,RH,Data & Analytics,2019-11-11,,Actif,1753,2019,6.8,73.6,12,Moyen
+1175,Nom_1175,Prenom_1175,Finance,Data & Analytics,2021-05-26,,Actif,4533,2021,5.2,69.6,12,Faible
+1176,Nom_1176,Prenom_1176,Developpeur,Marketing,2023-10-31,2028-08-26,Parti,3574,2023,4.8,77.9,12,Élevé
+1177,Nom_1177,Prenom_1177,Finance,Informatique,2022-11-01,,Actif,3924,2022,3.8,79,12,Élevé
+1178,Nom_1178,Prenom_1178,Developpeur,Ressources Humaines,2022-08-05,,Actif,1279,2022,4,72.2,12,Faible
+1179,Nom_1179,Prenom_1179,Finance,Ressources Humaines,2022-12-31,,Actif,4314,2022,3.6,70.3,12,Faible
+1180,Nom_1180,Prenom_1180,Analyste,Service Client,2020-10-23,,Actif,2153,2020,5.8,74.3,12,Moyen
+1181,Nom_1181,Prenom_1181,Analyste,Ressources Humaines,2019-10-04,2021-10-08,Parti,4122,2019,2,84,12,Élevé
+1182,Nom_1182,Prenom_1182,Analyste,Ressources Humaines,2023-09-30,,Actif,4678,2023,2.9,65.4,12,Faible
+1183,Nom_1183,Prenom_1183,Analyste,Informatique,2023-05-25,,Actif,1689,2023,3.2,72.8,12,Moyen
+1184,Nom_1184,Prenom_1184,Analyste,Direction Générale,2023-03-07,,Actif,4654,2023,3.5,69.2,12,Faible
+1185,Nom_1185,Prenom_1185,Analyste,Data & Analytics,2020-09-15,,Actif,1724,2020,5.9,78,12,Élevé
+1186,Nom_1186,Prenom_1186,Developpeur,Data & Analytics,2020-05-30,,Actif,2970,2020,6.2,74.6,12,Moyen
+1187,Nom_1187,Prenom_1187,RH,Finance,2022-10-05,,Actif,2702,2022,3.9,73.5,12,Moyen
+1188,Nom_1188,Prenom_1188,Finance,Ressources Humaines,2021-04-22,,Actif,3195,2021,5.3,71.4,12,Faible
+1189,Nom_1189,Prenom_1189,Analyste,Informatique,2023-01-09,,Actif,828,2023,3.6,74.1,12,Moyen
+1190,Nom_1190,Prenom_1190,Developpeur,Data & Analytics,2019-12-16,,Actif,834,2019,6.7,71.3,12,Faible
+1191,Nom_1191,Prenom_1191,Developpeur,Informatique,2023-06-19,,Actif,4389,2023,3.2,72.8,12,Moyen
+1192,Nom_1192,Prenom_1192,Developpeur,Opérations,2023-08-15,,Actif,3470,2023,3,75.2,12,Moyen
+1193,Nom_1193,Prenom_1193,RH,Direction Générale,2021-04-02,2022-07-03,Parti,4165,2021,1.3,72.8,12,Moyen
+1194,Nom_1194,Prenom_1194,Finance,Ressources Humaines,2022-03-06,,Actif,1388,2022,4.5,77.5,12,Élevé
+1195,Nom_1195,Prenom_1195,RH,Finance,2021-01-28,,Actif,4018,2021,5.6,73.6,12,Moyen
+1196,Nom_1196,Prenom_1196,Manager,Service Client,2021-06-17,,Actif,3938,2021,5.2,78.3,12,Élevé
+1197,Nom_1197,Prenom_1197,Developpeur,Data & Analytics,2019-08-31,,Actif,1703,2019,7,82.2,12,Élevé
+1198,Nom_1198,Prenom_1198,Manager,Opérations,2020-06-26,,Actif,4886,2020,6.2,73.5,12,Moyen
+1199,Nom_1199,Prenom_1199,Analyste,Informatique,2021-11-29,2027-02-07,Parti,2969,2021,5.2,73.3,12,Moyen
+1200,Nom_1200,Prenom_1200,Analyste,Ventes,2019-08-17,,Actif,1139,2019,7,81.3,12,Élevé
+1201,Nom_1201,Prenom_1201,RH,Juridique,2020-07-01,2025-09-15,Parti,2514,2020,5.2,78.6,12,Élevé
+1202,Nom_1202,Prenom_1202,Finance,Ressources Humaines,2021-07-08,,Actif,1356,2021,5.1,76.8,12,Élevé
+1203,Nom_1203,Prenom_1203,Manager,Ressources Humaines,2022-05-31,,Actif,3887,2022,4.2,73.8,12,Moyen
+1204,Nom_1204,Prenom_1204,Finance,Opérations,2019-01-06,,Actif,4066,2019,7.6,70.8,12,Faible
+1205,Nom_1205,Prenom_1205,RH,Informatique,2022-09-07,,Actif,4367,2022,4,76.9,12,Élevé
+1206,Nom_1206,Prenom_1206,Analyste,Marketing,2020-04-12,,Actif,2856,2020,6.4,73.7,12,Moyen
+1207,Nom_1207,Prenom_1207,Finance,Ressources Humaines,2023-10-22,,Actif,4699,2023,2.8,76.5,12,Élevé
+1208,Nom_1208,Prenom_1208,Finance,Marketing,2019-03-16,,Actif,1816,2019,7.4,66.3,12,Faible
+1209,Nom_1209,Prenom_1209,Analyste,Ventes,2019-01-04,,Actif,2862,2019,7.6,68.1,12,Faible
+1210,Nom_1210,Prenom_1210,Manager,Opérations,2020-10-07,2025-10-10,Parti,1638,2020,5,75.4,12,Moyen
+1211,Nom_1211,Prenom_1211,Analyste,Informatique,2019-04-28,,Actif,2437,2019,7.3,76.5,12,Élevé
+1212,Nom_1212,Prenom_1212,Finance,Informatique,2021-05-30,,Actif,4296,2021,5.2,74.3,12,Moyen
+1213,Nom_1213,Prenom_1213,Manager,Direction Générale,2023-06-18,,Actif,2613,2023,3.2,73.8,12,Moyen
+1214,Nom_1214,Prenom_1214,Manager,Juridique,2020-05-18,,Actif,4279,2020,6.3,77,12,Élevé
+1215,Nom_1215,Prenom_1215,Analyste,Data & Analytics,2021-08-04,,Actif,2251,2021,5,74.6,12,Moyen
+1216,Nom_1216,Prenom_1216,Finance,Data & Analytics,2020-07-27,,Actif,3113,2020,6.1,72.9,12,Moyen
+1217,Nom_1217,Prenom_1217,RH,Service Client,2023-01-04,,Actif,2314,2023,3.6,70.1,12,Faible
+1218,Nom_1218,Prenom_1218,Finance,Finance,2019-07-13,,Actif,2031,2019,7.1,66.3,12,Faible
+1219,Nom_1219,Prenom_1219,Developpeur,Opérations,2021-04-26,2023-02-25,Parti,2445,2021,1.8,75,12,Moyen
+1220,Nom_1220,Prenom_1220,RH,Ventes,2020-12-15,,Actif,3799,2020,5.7,77.8,12,Élevé
+1221,Nom_1221,Prenom_1221,Manager,Informatique,2022-11-16,,Actif,4240,2022,3.8,71.2,12,Faible
+1222,Nom_1222,Prenom_1222,RH,Juridique,2021-11-15,,Actif,4856,2021,4.8,71.8,12,Faible
+1223,Nom_1223,Prenom_1223,Manager,Marketing,2022-12-29,,Actif,1105,2022,3.6,76.6,12,Élevé
+1224,Nom_1224,Prenom_1224,Manager,Opérations,2019-06-22,,Actif,4336,2019,7.2,75.1,12,Moyen
+1225,Nom_1225,Prenom_1225,RH,Service Client,2022-08-16,,Actif,2523,2022,4,77.2,12,Élevé
+1226,Nom_1226,Prenom_1226,Manager,Opérations,2023-07-27,,Actif,2489,2023,3.1,73.8,12,Moyen
+1227,Nom_1227,Prenom_1227,Manager,Service Client,2019-11-22,,Actif,2317,2019,6.7,74.2,12,Moyen
+1228,Nom_1228,Prenom_1228,Developpeur,Informatique,2022-12-04,,Actif,4717,2022,3.7,76.3,12,Élevé
+1229,Nom_1229,Prenom_1229,Finance,Finance,2022-02-15,,Actif,1219,2022,4.5,67.6,12,Faible
+1230,Nom_1230,Prenom_1230,Finance,Service Client,2021-04-15,,Actif,3736,2021,5.3,77.6,12,Élevé
+1231,Nom_1231,Prenom_1231,Developpeur,Informatique,2023-12-16,,Actif,4662,2023,2.7,76,12,Moyen
+1232,Nom_1232,Prenom_1232,RH,Informatique,2020-12-24,,Actif,2250,2020,5.7,65.4,12,Faible
+1233,Nom_1233,Prenom_1233,Analyste,Finance,2019-08-13,,Actif,3896,2019,7,73.7,12,Moyen
+1234,Nom_1234,Prenom_1234,Analyste,Data & Analytics,2020-06-15,,Actif,4061,2020,6.2,77.8,12,Élevé
+1235,Nom_1235,Prenom_1235,Analyste,Opérations,2019-04-23,2020-06-30,Parti,1964,2019,1.2,71.8,12,Faible
+1236,Nom_1236,Prenom_1236,Developpeur,Ressources Humaines,2019-05-20,,Actif,2669,2019,7.3,78.3,12,Élevé
+1237,Nom_1237,Prenom_1237,Developpeur,Ressources Humaines,2020-07-12,,Actif,2619,2020,6.1,71.6,12,Faible
+1238,Nom_1238,Prenom_1238,Manager,Marketing,2019-01-01,2020-07-14,Parti,3505,2019,1.5,67.3,12,Faible
+1239,Nom_1239,Prenom_1239,Analyste,Marketing,2019-03-31,,Actif,4315,2019,7.4,75.7,12,Moyen
+1240,Nom_1240,Prenom_1240,RH,Ressources Humaines,2020-10-15,2023-09-21,Parti,2142,2020,2.9,69.8,12,Faible
+1241,Nom_1241,Prenom_1241,RH,Ventes,2019-11-16,,Actif,3026,2019,6.8,74.2,12,Moyen
+1242,Nom_1242,Prenom_1242,Analyste,Ressources Humaines,2023-04-23,,Actif,1879,2023,3.3,81.6,12,Élevé
+1243,Nom_1243,Prenom_1243,Analyste,Marketing,2019-05-19,,Actif,3579,2019,7.3,74.3,12,Moyen
+1244,Nom_1244,Prenom_1244,Analyste,Juridique,2023-03-15,,Actif,3328,2023,3.4,76.4,12,Élevé
+1245,Nom_1245,Prenom_1245,Developpeur,Marketing,2021-04-24,2023-04-15,Parti,1613,2021,2,78.9,12,Élevé
+1246,Nom_1246,Prenom_1246,Developpeur,Ventes,2019-09-16,,Actif,2831,2019,6.9,76.9,12,Élevé
+1247,Nom_1247,Prenom_1247,Developpeur,Opérations,2023-08-24,,Actif,1122,2023,3,68.3,12,Faible
+1248,Nom_1248,Prenom_1248,Finance,Ressources Humaines,2021-06-20,,Actif,3769,2021,5.2,82.4,12,Élevé
+1249,Nom_1249,Prenom_1249,RH,Finance,2020-11-20,,Actif,1703,2020,5.7,81.3,12,Élevé
+1250,Nom_1250,Prenom_1250,RH,Juridique,2019-01-10,,Actif,2341,2019,7.6,74.8,12,Moyen
+1251,Nom_1251,Prenom_1251,Manager,Informatique,2019-09-18,,Actif,4303,2019,6.9,79.6,12,Élevé
+1252,Nom_1252,Prenom_1252,Developpeur,Ventes,2023-08-01,,Actif,3453,2023,3.1,77.2,12,Élevé
+1253,Nom_1253,Prenom_1253,Finance,Marketing,2019-06-21,,Actif,3276,2019,7.2,76.4,12,Élevé
+1254,Nom_1254,Prenom_1254,Finance,Finance,2021-06-16,,Actif,4140,2021,5.2,77.1,12,Élevé
+1255,Nom_1255,Prenom_1255,RH,Service Client,2019-01-13,,Actif,1941,2019,7.6,77.5,12,Élevé
+1256,Nom_1256,Prenom_1256,Developpeur,Data & Analytics,2022-04-06,,Actif,1649,2022,4.4,78.2,12,Élevé
+1257,Nom_1257,Prenom_1257,Manager,Ressources Humaines,2023-07-24,,Actif,1166,2023,3.1,76.3,12,Élevé
+1258,Nom_1258,Prenom_1258,Developpeur,Data & Analytics,2023-06-08,2027-06-14,Parti,3697,2023,4,76.6,12,Élevé
+1259,Nom_1259,Prenom_1259,Analyste,Ventes,2019-11-17,,Actif,1889,2019,6.8,70.1,12,Faible
+1260,Nom_1260,Prenom_1260,Developpeur,Service Client,2022-09-04,,Actif,4841,2022,4,78.8,12,Élevé
+1261,Nom_1261,Prenom_1261,Analyste,Service Client,2023-06-25,,Actif,2838,2023,3.2,77.8,12,Élevé
+1262,Nom_1262,Prenom_1262,Analyste,Service Client,2019-11-25,,Actif,3660,2019,6.7,67.8,12,Faible
+1263,Nom_1263,Prenom_1263,Manager,Informatique,2021-02-23,,Actif,2654,2021,5.5,73.5,12,Moyen
+1264,Nom_1264,Prenom_1264,RH,Ventes,2021-02-15,,Actif,1294,2021,5.5,67.1,12,Faible
+1265,Nom_1265,Prenom_1265,Developpeur,Opérations,2021-06-29,2026-06-16,Parti,3982,2021,5,74.2,12,Moyen
+1266,Nom_1266,Prenom_1266,Analyste,Data & Analytics,2023-04-23,,Actif,2584,2023,3.3,77.8,12,Élevé
+1267,Nom_1267,Prenom_1267,Developpeur,Opérations,2022-12-13,,Actif,4310,2022,3.7,84.6,12,Élevé
+1268,Nom_1268,Prenom_1268,RH,Finance,2023-06-18,,Actif,4586,2023,3.2,71.3,12,Faible
+1269,Nom_1269,Prenom_1269,RH,Direction Générale,2022-01-23,,Actif,4930,2022,4.6,78.5,12,Élevé
+1270,Nom_1270,Prenom_1270,Finance,Juridique,2023-05-24,,Actif,1798,2023,3.2,78,12,Élevé
+1271,Nom_1271,Prenom_1271,RH,Juridique,2019-11-14,,Actif,2251,2019,6.8,71.2,12,Faible
+1272,Nom_1272,Prenom_1272,Manager,Opérations,2019-08-24,,Actif,2551,2019,7,76.8,12,Élevé
+1273,Nom_1273,Prenom_1273,Analyste,Direction Générale,2019-11-30,,Actif,3080,2019,6.7,83.3,12,Élevé
+1274,Nom_1274,Prenom_1274,Finance,Direction Générale,2020-01-11,2022-10-11,Parti,3734,2020,2.7,75.7,12,Moyen
+1275,Nom_1275,Prenom_1275,Manager,Ressources Humaines,2023-01-22,,Actif,4534,2023,3.6,77.4,12,Élevé
+1276,Nom_1276,Prenom_1276,Developpeur,Finance,2022-03-06,,Actif,4146,2022,4.5,74.8,12,Moyen
+1277,Nom_1277,Prenom_1277,Analyste,Ventes,2020-08-10,,Actif,2673,2020,6,72.9,12,Moyen
+1278,Nom_1278,Prenom_1278,RH,Direction Générale,2023-04-20,,Actif,4603,2023,3.3,72.3,12,Faible
+1279,Nom_1279,Prenom_1279,Analyste,Marketing,2020-05-27,,Actif,2779,2020,6.2,80.2,12,Élevé
+1280,Nom_1280,Prenom_1280,Developpeur,Juridique,2022-08-12,,Actif,1498,2022,4,77.9,12,Élevé
+1281,Nom_1281,Prenom_1281,Finance,Marketing,2022-09-05,,Actif,2112,2022,4,77.8,12,Élevé
+1282,Nom_1282,Prenom_1282,Finance,Finance,2021-07-06,,Actif,3762,2021,5.1,82.5,12,Élevé
+1283,Nom_1283,Prenom_1283,Finance,Direction Générale,2023-05-15,,Actif,3738,2023,3.3,74.3,12,Moyen
+1284,Nom_1284,Prenom_1284,RH,Data & Analytics,2022-10-04,,Actif,3100,2022,3.9,76.4,12,Élevé
+1285,Nom_1285,Prenom_1285,Manager,Juridique,2023-12-08,,Actif,3997,2023,2.7,74.1,12,Moyen
+1286,Nom_1286,Prenom_1286,Manager,Ressources Humaines,2021-05-22,,Actif,926,2021,5.2,78.9,12,Élevé
+1287,Nom_1287,Prenom_1287,Analyste,Ressources Humaines,2022-06-06,,Actif,1991,2022,4.2,70.8,12,Faible
+1288,Nom_1288,Prenom_1288,RH,Service Client,2019-09-27,,Actif,3439,2019,6.9,65.5,12,Faible
+1289,Nom_1289,Prenom_1289,Finance,Informatique,2021-03-08,,Actif,4716,2021,5.5,72.3,12,Faible
+1290,Nom_1290,Prenom_1290,Finance,Direction Générale,2022-08-07,,Actif,2166,2022,4,74.1,12,Moyen
+1291,Nom_1291,Prenom_1291,Developpeur,Finance,2020-12-25,,Actif,1819,2020,5.7,77.5,12,Élevé
+1292,Nom_1292,Prenom_1292,Developpeur,Juridique,2022-04-03,,Actif,4879,2022,4.4,72.3,12,Faible
+1293,Nom_1293,Prenom_1293,Finance,Informatique,2019-01-05,,Actif,1484,2019,7.6,72.9,12,Moyen
+1294,Nom_1294,Prenom_1294,Finance,Finance,2021-04-30,,Actif,4429,2021,5.3,82.3,12,Élevé
+1295,Nom_1295,Prenom_1295,RH,Opérations,2022-11-03,2025-09-26,Parti,3687,2022,2.9,77.5,12,Élevé
+1296,Nom_1296,Prenom_1296,Manager,Direction Générale,2019-03-19,,Actif,2262,2019,7.4,71,12,Faible
+1297,Nom_1297,Prenom_1297,Developpeur,Ventes,2022-12-04,,Actif,4886,2022,3.7,81,12,Élevé
+1298,Nom_1298,Prenom_1298,Manager,Ventes,2020-07-27,,Actif,3061,2020,6.1,77.2,12,Élevé
+1299,Nom_1299,Prenom_1299,RH,Direction Générale,2019-05-12,,Actif,4980,2019,7.3,82.6,12,Élevé
+1300,Nom_1300,Prenom_1300,Finance,Service Client,2020-08-23,,Actif,3641,2020,6,80.8,12,Élevé
+1301,Nom_1301,Prenom_1301,Manager,Service Client,2023-11-08,,Actif,2567,2023,2.8,70,12,Faible
+1302,Nom_1302,Prenom_1302,Finance,Ventes,2021-12-01,,Actif,4980,2021,4.7,74.8,12,Moyen
+1303,Nom_1303,Prenom_1303,Finance,Data & Analytics,2019-03-30,,Actif,4360,2019,7.4,81.5,12,Élevé
+1304,Nom_1304,Prenom_1304,Analyste,Juridique,2020-02-06,2024-04-17,Parti,2912,2020,4.2,71.2,12,Faible
+1305,Nom_1305,Prenom_1305,Manager,Ventes,2019-10-23,,Actif,1426,2019,6.8,75,12,Moyen
+1306,Nom_1306,Prenom_1306,Manager,Data & Analytics,2022-08-11,,Actif,4959,2022,4,69.9,12,Faible
+1307,Nom_1307,Prenom_1307,Finance,Informatique,2020-09-07,,Actif,4214,2020,6,74.9,12,Moyen
+1308,Nom_1308,Prenom_1308,RH,Data & Analytics,2023-03-30,,Actif,2175,2023,3.4,70.3,12,Faible
+1309,Nom_1309,Prenom_1309,Analyste,Informatique,2021-03-10,2024-10-18,Parti,1981,2021,3.6,59.4,12,Faible
+1310,Nom_1310,Prenom_1310,Finance,Finance,2023-09-11,,Actif,1290,2023,2.9,81.1,12,Élevé
+1311,Nom_1311,Prenom_1311,Developpeur,Marketing,2023-07-19,,Actif,4529,2023,3.1,78.7,12,Élevé
+1312,Nom_1312,Prenom_1312,Developpeur,Finance,2020-02-26,,Actif,4334,2020,6.5,75.5,12,Moyen
+1313,Nom_1313,Prenom_1313,Analyste,Ventes,2021-11-12,,Actif,4096,2021,4.8,65.8,12,Faible
+1314,Nom_1314,Prenom_1314,RH,Informatique,2020-07-28,,Actif,2740,2020,6.1,74.6,12,Moyen
+1315,Nom_1315,Prenom_1315,Finance,Ventes,2019-05-23,,Actif,2682,2019,7.2,65.8,12,Faible
+1316,Nom_1316,Prenom_1316,Manager,Direction Générale,2021-09-19,,Actif,3787,2021,4.9,77.8,12,Élevé
+1317,Nom_1317,Prenom_1317,Analyste,Juridique,2020-10-26,,Actif,3959,2020,5.8,72.8,12,Moyen
+1318,Nom_1318,Prenom_1318,RH,Ressources Humaines,2019-05-25,,Actif,1481,2019,7.2,70.8,12,Faible
+1319,Nom_1319,Prenom_1319,Manager,Ventes,2022-06-02,,Actif,1873,2022,4.2,82.4,12,Élevé
+1320,Nom_1320,Prenom_1320,Developpeur,Juridique,2021-10-03,,Actif,3187,2021,4.9,68.1,12,Faible
+1321,Nom_1321,Prenom_1321,Developpeur,Data & Analytics,2020-05-17,2024-06-04,Parti,3194,2020,4,78.8,12,Élevé
+1322,Nom_1322,Prenom_1322,Manager,Finance,2021-03-31,,Actif,3493,2021,5.4,79.3,12,Élevé
+1323,Nom_1323,Prenom_1323,Analyste,Data & Analytics,2023-06-28,,Actif,2170,2023,3.1,67.3,12,Faible
+1324,Nom_1324,Prenom_1324,Developpeur,Ressources Humaines,2019-04-14,2023-11-30,Parti,2956,2019,4.6,75.8,12,Moyen
+1325,Nom_1325,Prenom_1325,Finance,Informatique,2021-11-28,,Actif,3380,2021,4.7,79.5,12,Élevé
+1326,Nom_1326,Prenom_1326,Manager,Direction Générale,2019-07-17,2020-10-19,Parti,2959,2019,1.3,72.8,12,Moyen
+1327,Nom_1327,Prenom_1327,Manager,Juridique,2023-07-28,,Actif,4048,2023,3.1,76.1,12,Moyen
+1328,Nom_1328,Prenom_1328,Developpeur,Direction Générale,2020-08-01,,Actif,4531,2020,6.1,69.7,12,Faible
+1329,Nom_1329,Prenom_1329,Analyste,Marketing,2020-01-26,,Actif,4629,2020,6.6,75.9,12,Moyen
+1330,Nom_1330,Prenom_1330,Finance,Ventes,2022-04-17,,Actif,2427,2022,4.3,73.3,12,Moyen
+1331,Nom_1331,Prenom_1331,Analyste,Informatique,2020-07-07,,Actif,4272,2020,6.1,66.7,12,Faible
+1332,Nom_1332,Prenom_1332,RH,Marketing,2023-01-11,,Actif,827,2023,3.6,74.6,12,Moyen
+1333,Nom_1333,Prenom_1333,RH,Opérations,2023-03-04,,Actif,2785,2023,3.5,68.2,12,Faible
+1334,Nom_1334,Prenom_1334,Developpeur,Ventes,2021-11-04,,Actif,4953,2021,4.8,66,12,Faible
+1335,Nom_1335,Prenom_1335,Developpeur,Data & Analytics,2023-07-05,,Actif,2321,2023,3.1,76.3,12,Moyen
+1336,Nom_1336,Prenom_1336,Developpeur,Finance,2023-08-20,,Actif,1096,2023,3,71.8,12,Faible
+1337,Nom_1337,Prenom_1337,RH,Juridique,2022-08-05,,Actif,2981,2022,4,79.4,12,Élevé
+1338,Nom_1338,Prenom_1338,Analyste,Ressources Humaines,2020-04-22,,Actif,4202,2020,6.3,76.9,12,Élevé
+1339,Nom_1339,Prenom_1339,Analyste,Ressources Humaines,2022-06-08,,Actif,3096,2022,4.2,78.1,12,Élevé
+1340,Nom_1340,Prenom_1340,Developpeur,Data & Analytics,2021-07-11,,Actif,3397,2021,5.1,76.3,12,Élevé
+1341,Nom_1341,Prenom_1341,Finance,Service Client,2020-02-24,,Actif,1701,2020,6.5,73.3,12,Moyen
+1342,Nom_1342,Prenom_1342,Analyste,Ressources Humaines,2019-06-06,,Actif,1898,2019,7.2,67.4,12,Faible
+1343,Nom_1343,Prenom_1343,RH,Juridique,2020-07-03,2024-07-20,Parti,2477,2020,4,70.8,12,Faible
+1344,Nom_1344,Prenom_1344,Manager,Data & Analytics,2023-01-04,2025-08-13,Parti,3681,2023,2.6,74.2,12,Moyen
+1345,Nom_1345,Prenom_1345,Manager,Informatique,2022-01-25,,Actif,2178,2022,4.6,75.8,12,Moyen
+1346,Nom_1346,Prenom_1346,Manager,Ressources Humaines,2021-10-17,2024-08-04,Parti,2048,2021,2.8,67.8,12,Faible
+1347,Nom_1347,Prenom_1347,Finance,Direction Générale,2021-09-23,,Actif,4535,2021,4.9,73.3,12,Moyen
+1348,Nom_1348,Prenom_1348,Developpeur,Data & Analytics,2022-12-05,,Actif,2064,2022,3.7,72.1,12,Faible
+1349,Nom_1349,Prenom_1349,RH,Juridique,2021-08-08,,Actif,2707,2021,5,68.8,12,Faible
+1350,Nom_1350,Prenom_1350,Finance,Direction Générale,2019-10-16,,Actif,1858,2019,6.8,77.3,12,Élevé
+1351,Nom_1351,Prenom_1351,RH,Ventes,2022-07-01,,Actif,3549,2022,4.1,81.3,12,Élevé
+1352,Nom_1352,Prenom_1352,RH,Ventes,2019-07-15,,Actif,2848,2019,7.1,79.8,12,Élevé
+1353,Nom_1353,Prenom_1353,Developpeur,Ressources Humaines,2020-08-20,,Actif,3276,2020,6,78.7,12,Élevé
+1354,Nom_1354,Prenom_1354,Manager,Direction Générale,2023-03-26,,Actif,4816,2023,3.4,77,12,Élevé
+1355,Nom_1355,Prenom_1355,Developpeur,Finance,2020-05-31,,Actif,3997,2020,6.2,71.8,12,Faible
+1356,Nom_1356,Prenom_1356,Finance,Ventes,2023-07-17,,Actif,4353,2023,3.1,78.2,12,Élevé
+1357,Nom_1357,Prenom_1357,Finance,Finance,2021-05-14,,Actif,2561,2021,5.3,71.6,12,Faible
+1358,Nom_1358,Prenom_1358,Finance,Informatique,2022-02-15,,Actif,1020,2022,4.5,71.9,12,Faible
+1359,Nom_1359,Prenom_1359,Developpeur,Data & Analytics,2021-03-16,,Actif,3688,2021,5.4,73.7,12,Moyen
+1360,Nom_1360,Prenom_1360,RH,Marketing,2022-03-28,,Actif,2464,2022,4.4,75.8,12,Moyen
+1361,Nom_1361,Prenom_1361,RH,Juridique,2021-03-25,,Actif,4786,2021,5.4,72.3,12,Faible
+1362,Nom_1362,Prenom_1362,Analyste,Data & Analytics,2019-08-16,,Actif,3777,2019,7,78.1,12,Élevé
+1363,Nom_1363,Prenom_1363,Finance,Juridique,2019-08-04,,Actif,2671,2019,7,67.9,12,Faible
+1364,Nom_1364,Prenom_1364,RH,Direction Générale,2021-08-05,,Actif,2262,2021,5,72.8,12,Moyen
+1365,Nom_1365,Prenom_1365,Analyste,Informatique,2023-09-16,2026-03-02,Parti,1144,2023,2.5,78.2,12,Élevé
+1366,Nom_1366,Prenom_1366,RH,Opérations,2019-01-15,,Actif,844,2019,7.6,80.5,12,Élevé
+1367,Nom_1367,Prenom_1367,Finance,Ressources Humaines,2022-03-26,,Actif,2868,2022,4.4,64.3,12,Faible
+1368,Nom_1368,Prenom_1368,Manager,Juridique,2023-07-30,,Actif,2314,2023,3.1,71.1,12,Faible
+1369,Nom_1369,Prenom_1369,Finance,Juridique,2022-07-08,,Actif,3398,2022,4.1,69.1,12,Faible
+1370,Nom_1370,Prenom_1370,Developpeur,Direction Générale,2022-03-26,,Actif,1801,2022,4.4,79.4,12,Élevé
+1371,Nom_1371,Prenom_1371,RH,Finance,2019-02-16,,Actif,1833,2019,7.5,73.2,12,Moyen
+1372,Nom_1372,Prenom_1372,RH,Data & Analytics,2019-11-20,,Actif,2840,2019,6.8,73.6,12,Moyen
+1373,Nom_1373,Prenom_1373,Developpeur,Opérations,2021-04-23,,Actif,1073,2021,5.3,74.8,12,Moyen
+1374,Nom_1374,Prenom_1374,Developpeur,Service Client,2023-09-05,2025-01-24,Parti,3447,2023,1.4,77,12,Élevé
+1375,Nom_1375,Prenom_1375,Manager,Ressources Humaines,2019-05-10,,Actif,2579,2019,7.3,77.6,12,Élevé
+1376,Nom_1376,Prenom_1376,RH,Marketing,2022-12-05,,Actif,1278,2022,3.7,78.7,12,Élevé
+1377,Nom_1377,Prenom_1377,RH,Service Client,2019-04-05,,Actif,1315,2019,7.4,81.5,12,Élevé
+1378,Nom_1378,Prenom_1378,Manager,Data & Analytics,2020-09-18,,Actif,1991,2020,5.9,78.9,12,Élevé
+1379,Nom_1379,Prenom_1379,Analyste,Ressources Humaines,2021-01-24,,Actif,3468,2021,5.6,74.3,12,Moyen
+1380,Nom_1380,Prenom_1380,Manager,Juridique,2022-08-08,,Actif,2211,2022,4,71.3,12,Faible
+1381,Nom_1381,Prenom_1381,Finance,Marketing,2021-03-04,,Actif,4080,2021,5.5,68.6,12,Faible
+1382,Nom_1382,Prenom_1382,RH,Finance,2022-07-30,2023-08-24,Parti,1071,2022,1.1,69.9,12,Faible
+1383,Nom_1383,Prenom_1383,Developpeur,Opérations,2019-03-10,,Actif,942,2019,7.4,75.7,12,Moyen
+1384,Nom_1384,Prenom_1384,Finance,Finance,2023-08-11,,Actif,4132,2023,3,79.3,12,Élevé
+1385,Nom_1385,Prenom_1385,RH,Informatique,2019-01-11,,Actif,1587,2019,7.6,72.7,12,Faible
+1386,Nom_1386,Prenom_1386,Manager,Direction Générale,2022-07-01,2024-12-23,Parti,2481,2022,2.5,75.7,12,Moyen
+1387,Nom_1387,Prenom_1387,Finance,Ressources Humaines,2021-05-21,,Actif,1422,2021,5.3,69.7,12,Faible
+1388,Nom_1388,Prenom_1388,RH,Finance,2020-07-03,,Actif,4641,2020,6.1,73.3,12,Moyen
+1389,Nom_1389,Prenom_1389,Analyste,Service Client,2022-03-03,,Actif,4476,2022,4.5,77.9,12,Élevé
+1390,Nom_1390,Prenom_1390,Analyste,Direction Générale,2020-12-12,,Actif,3372,2020,5.7,80.2,12,Élevé
+1391,Nom_1391,Prenom_1391,Developpeur,Finance,2019-01-23,,Actif,4060,2019,7.6,72.3,12,Faible
+1392,Nom_1392,Prenom_1392,RH,Ventes,2021-03-25,,Actif,866,2021,5.4,66.3,12,Faible
+1393,Nom_1393,Prenom_1393,Analyste,Informatique,2019-12-12,,Actif,1940,2019,6.7,70.9,12,Faible
+1394,Nom_1394,Prenom_1394,Manager,Data & Analytics,2019-10-29,,Actif,3114,2019,6.8,70.1,12,Faible
+1395,Nom_1395,Prenom_1395,RH,Opérations,2019-12-29,,Actif,3332,2019,6.6,76.1,12,Moyen
+1396,Nom_1396,Prenom_1396,Manager,Informatique,2020-01-31,2023-02-06,Parti,4380,2020,3,74.3,12,Moyen
+1397,Nom_1397,Prenom_1397,Manager,Direction Générale,2019-08-06,,Actif,1987,2019,7,70.3,12,Faible
+1398,Nom_1398,Prenom_1398,Analyste,Ventes,2019-05-21,,Actif,4139,2019,7.3,73.8,12,Moyen
+1399,Nom_1399,Prenom_1399,RH,Ressources Humaines,2023-06-28,,Actif,1348,2023,3.1,77.8,12,Élevé
+1400,Nom_1400,Prenom_1400,Finance,Service Client,2021-08-15,,Actif,4887,2021,5,73.9,12,Moyen
+1401,Nom_1401,Prenom_1401,Analyste,Opérations,2022-05-18,,Actif,872,2022,4.3,76.2,12,Moyen
+1402,Nom_1402,Prenom_1402,Analyste,Opérations,2021-09-11,,Actif,998,2021,4.9,82.7,12,Élevé
+1403,Nom_1403,Prenom_1403,RH,Informatique,2021-09-19,,Actif,4001,2021,4.9,77.1,12,Élevé
+1404,Nom_1404,Prenom_1404,RH,Direction Générale,2023-07-05,,Actif,2581,2023,3.1,78.6,12,Élevé
+1405,Nom_1405,Prenom_1405,Manager,Ressources Humaines,2023-06-28,,Actif,1371,2023,3.1,74.9,12,Moyen
+1406,Nom_1406,Prenom_1406,RH,Juridique,2021-04-07,2023-04-08,Parti,1590,2021,2,76.6,12,Élevé
+1407,Nom_1407,Prenom_1407,Manager,Ventes,2020-11-13,,Actif,2438,2020,5.8,70.3,12,Faible
+1408,Nom_1408,Prenom_1408,Analyste,Juridique,2023-01-23,,Actif,2631,2023,3.6,79.2,12,Élevé
+1409,Nom_1409,Prenom_1409,Developpeur,Service Client,2021-09-30,,Actif,2655,2021,4.9,77.3,12,Élevé
+1410,Nom_1410,Prenom_1410,Finance,Ressources Humaines,2019-12-22,,Actif,1974,2019,6.7,74.8,12,Moyen
+1411,Nom_1411,Prenom_1411,Analyste,Ressources Humaines,2021-10-04,,Actif,4540,2021,4.9,69.3,12,Faible
+1412,Nom_1412,Prenom_1412,RH,Ventes,2022-09-09,,Actif,4077,2022,3.9,80.8,12,Élevé
+1413,Nom_1413,Prenom_1413,Finance,Marketing,2022-03-02,,Actif,978,2022,4.5,72.1,12,Faible
+1414,Nom_1414,Prenom_1414,Developpeur,Juridique,2021-06-06,,Actif,3044,2021,5.2,73.3,12,Moyen
+1415,Nom_1415,Prenom_1415,Developpeur,Finance,2019-05-07,,Actif,4886,2019,7.3,77.1,12,Élevé
+1416,Nom_1416,Prenom_1416,Manager,Opérations,2022-02-03,,Actif,1534,2022,4.5,70.4,12,Faible
+1417,Nom_1417,Prenom_1417,Finance,Marketing,2021-10-05,,Actif,1598,2021,4.9,81.9,12,Élevé
+1418,Nom_1418,Prenom_1418,Manager,Finance,2020-08-26,,Actif,1587,2020,6,72.8,12,Moyen
+1419,Nom_1419,Prenom_1419,Analyste,Direction Générale,2023-12-28,,Actif,3595,2023,2.6,75.2,12,Moyen
+1420,Nom_1420,Prenom_1420,Finance,Ventes,2022-11-02,,Actif,3884,2022,3.8,77.2,12,Élevé
+1421,Nom_1421,Prenom_1421,Analyste,Direction Générale,2021-10-10,,Actif,3718,2021,4.9,65.8,12,Faible
+1422,Nom_1422,Prenom_1422,Manager,Opérations,2019-02-20,,Actif,1531,2019,7.5,81.6,12,Élevé
+1423,Nom_1423,Prenom_1423,Finance,Data & Analytics,2021-11-18,2022-06-11,Parti,1929,2021,0.6,78.4,12,Élevé
+1424,Nom_1424,Prenom_1424,Manager,Finance,2023-01-25,,Actif,4246,2023,3.6,76.8,12,Élevé
+1425,Nom_1425,Prenom_1425,Finance,Marketing,2022-08-12,,Actif,2405,2022,4,63.3,12,Faible
+1426,Nom_1426,Prenom_1426,Manager,Finance,2022-08-13,,Actif,4578,2022,4,69.2,12,Faible
+1427,Nom_1427,Prenom_1427,Developpeur,Finance,2023-10-16,,Actif,3545,2023,2.8,65.8,12,Faible
+1428,Nom_1428,Prenom_1428,Manager,Ventes,2021-02-17,,Actif,3970,2021,5.5,69.7,12,Faible
+1429,Nom_1429,Prenom_1429,Developpeur,Direction Générale,2022-12-01,,Actif,3733,2022,3.7,83.2,12,Élevé
+1430,Nom_1430,Prenom_1430,Manager,Juridique,2023-11-28,2024-06-21,Parti,2015,2023,0.6,78.7,12,Élevé
+1431,Nom_1431,Prenom_1431,Finance,Data & Analytics,2021-03-24,,Actif,1124,2021,5.4,77.5,12,Élevé
+1432,Nom_1432,Prenom_1432,Finance,Ventes,2023-06-25,,Actif,2650,2023,3.2,76.7,12,Élevé
+1433,Nom_1433,Prenom_1433,Finance,Service Client,2022-11-29,,Actif,2290,2022,3.7,73.6,12,Moyen
+1434,Nom_1434,Prenom_1434,RH,Ventes,2022-10-01,,Actif,1693,2022,3.9,78.8,12,Élevé
+1435,Nom_1435,Prenom_1435,Analyste,Opérations,2023-07-04,,Actif,2190,2023,3.1,80.3,12,Élevé
+1436,Nom_1436,Prenom_1436,Finance,Data & Analytics,2020-02-24,,Actif,4189,2020,6.5,76.9,12,Élevé
+1437,Nom_1437,Prenom_1437,Developpeur,Ressources Humaines,2022-04-20,,Actif,3063,2022,4.3,65.9,12,Faible
+1438,Nom_1438,Prenom_1438,Finance,Service Client,2021-09-09,,Actif,4232,2021,4.9,75.8,12,Moyen
+1439,Nom_1439,Prenom_1439,RH,Informatique,2021-04-04,,Actif,3171,2021,5.4,76.1,12,Moyen
+1440,Nom_1440,Prenom_1440,Developpeur,Ventes,2021-10-21,,Actif,3886,2021,4.8,77.8,12,Élevé
+1441,Nom_1441,Prenom_1441,RH,Finance,2020-07-20,,Actif,2315,2020,6.1,79.3,12,Élevé
+1442,Nom_1442,Prenom_1442,Developpeur,Juridique,2020-01-06,,Actif,3717,2020,6.6,75.2,12,Moyen
+1443,Nom_1443,Prenom_1443,Manager,Ressources Humaines,2021-07-24,,Actif,3152,2021,5.1,69.8,12,Faible
+1444,Nom_1444,Prenom_1444,Analyste,Ventes,2020-10-22,,Actif,1967,2020,5.8,74.5,12,Moyen
+1445,Nom_1445,Prenom_1445,Analyste,Ventes,2022-12-25,,Actif,910,2022,3.7,63.3,12,Faible
+1446,Nom_1446,Prenom_1446,RH,Marketing,2021-08-26,,Actif,4455,2021,5,76.5,12,Élevé
+1447,Nom_1447,Prenom_1447,Analyste,Marketing,2022-08-25,,Actif,4593,2022,4,76.9,12,Élevé
+1448,Nom_1448,Prenom_1448,RH,Ressources Humaines,2022-03-06,,Actif,2555,2022,4.5,68,12,Faible
+1449,Nom_1449,Prenom_1449,RH,Direction Générale,2019-07-21,2021-12-18,Parti,2377,2019,2.4,74.5,12,Moyen
+1450,Nom_1450,Prenom_1450,RH,Marketing,2022-12-30,,Actif,2096,2022,3.6,71,12,Faible
+1451,Nom_1451,Prenom_1451,Analyste,Finance,2019-11-09,,Actif,4574,2019,6.8,64.7,12,Faible
+1452,Nom_1452,Prenom_1452,RH,Service Client,2019-04-27,,Actif,3020,2019,7.3,77.9,12,Élevé
+1453,Nom_1453,Prenom_1453,Analyste,Informatique,2023-08-17,,Actif,1772,2023,3,76.9,12,Élevé
+1454,Nom_1454,Prenom_1454,RH,Data & Analytics,2021-07-25,2025-01-31,Parti,1830,2021,3.5,77.7,12,Élevé
+1455,Nom_1455,Prenom_1455,Finance,Informatique,2020-07-28,2022-12-06,Parti,3393,2020,2.4,68.8,12,Faible
+1456,Nom_1456,Prenom_1456,RH,Informatique,2019-09-01,,Actif,4792,2019,7,78.3,12,Élevé
+1457,Nom_1457,Prenom_1457,Developpeur,Data & Analytics,2020-06-20,,Actif,1713,2020,6.2,71.8,12,Faible
+1458,Nom_1458,Prenom_1458,RH,Marketing,2023-06-14,,Actif,2981,2023,3.2,69,12,Faible
+1459,Nom_1459,Prenom_1459,Manager,Ressources Humaines,2019-03-16,,Actif,3997,2019,7.4,80.7,12,Élevé
+1460,Nom_1460,Prenom_1460,RH,Data & Analytics,2020-01-21,,Actif,2262,2020,6.6,78.4,12,Élevé
+1461,Nom_1461,Prenom_1461,Developpeur,Opérations,2022-05-18,2023-12-31,Parti,3178,2022,1.6,81.6,12,Élevé
+1462,Nom_1462,Prenom_1462,Developpeur,Direction Générale,2020-04-19,,Actif,4254,2020,6.3,69.9,12,Faible
+1463,Nom_1463,Prenom_1463,Analyste,Service Client,2020-02-22,,Actif,4353,2020,6.5,75.8,12,Moyen
+1464,Nom_1464,Prenom_1464,Finance,Juridique,2019-12-13,,Actif,2107,2019,6.7,67.3,12,Faible
+1465,Nom_1465,Prenom_1465,RH,Marketing,2023-04-02,,Actif,1989,2023,3.4,72,12,Faible
+1466,Nom_1466,Prenom_1466,Analyste,Direction Générale,2020-10-01,,Actif,1487,2020,5.9,79.5,12,Élevé
+1467,Nom_1467,Prenom_1467,Finance,Data & Analytics,2021-07-27,,Actif,2007,2021,5.1,78.7,12,Élevé
+1468,Nom_1468,Prenom_1468,RH,Opérations,2021-08-12,,Actif,2694,2021,5,75.7,12,Moyen
+1469,Nom_1469,Prenom_1469,Manager,Juridique,2021-05-25,,Actif,2611,2021,5.2,74,12,Moyen
+1470,Nom_1470,Prenom_1470,RH,Service Client,2021-02-01,,Actif,3983,2021,5.5,75.4,12,Moyen
+1471,Nom_1471,Prenom_1471,Developpeur,Service Client,2022-04-17,,Actif,4597,2022,4.3,78.2,12,Élevé
+1472,Nom_1472,Prenom_1472,Developpeur,Marketing,2022-04-20,,Actif,2444,2022,4.3,75.2,12,Moyen
+1473,Nom_1473,Prenom_1473,Manager,Data & Analytics,2020-10-25,,Actif,4768,2020,5.8,75.9,12,Moyen
+1474,Nom_1474,Prenom_1474,Analyste,Direction Générale,2019-01-25,,Actif,3516,2019,7.6,70,12,Faible
+1475,Nom_1475,Prenom_1475,Finance,Ressources Humaines,2022-04-18,,Actif,990,2022,4.3,69.2,12,Faible
+1476,Nom_1476,Prenom_1476,RH,Direction Générale,2020-12-10,2021-11-21,Parti,2135,2020,0.9,78.2,12,Élevé
+1477,Nom_1477,Prenom_1477,Developpeur,Direction Générale,2023-03-05,,Actif,3906,2023,3.5,71.5,12,Faible
+1478,Nom_1478,Prenom_1478,Analyste,Service Client,2022-03-30,,Actif,1178,2022,4.4,71.2,12,Faible
+1479,Nom_1479,Prenom_1479,Manager,Ressources Humaines,2019-06-26,,Actif,4629,2019,7.2,70.1,12,Faible
+1480,Nom_1480,Prenom_1480,Developpeur,Ressources Humaines,2019-10-12,2024-12-27,Parti,1415,2019,5.2,87.8,12,Élevé
+1481,Nom_1481,Prenom_1481,Manager,Marketing,2019-03-04,,Actif,3130,2019,7.5,80.3,12,Élevé
+1482,Nom_1482,Prenom_1482,RH,Juridique,2021-09-29,,Actif,2554,2021,4.9,71.8,12,Faible
+1483,Nom_1483,Prenom_1483,Finance,Ventes,2020-10-23,,Actif,1263,2020,5.8,78.9,12,Élevé
+1484,Nom_1484,Prenom_1484,Developpeur,Informatique,2020-10-27,,Actif,1766,2020,5.8,73.5,12,Moyen
+1485,Nom_1485,Prenom_1485,Developpeur,Informatique,2019-06-05,,Actif,3958,2019,7.2,79.2,12,Élevé
+1486,Nom_1486,Prenom_1486,RH,Service Client,2023-02-01,,Actif,4424,2023,3.6,69.7,12,Faible
+1487,Nom_1487,Prenom_1487,Analyste,Ventes,2021-12-08,2022-11-21,Parti,1489,2021,1,71.1,12,Faible
+1488,Nom_1488,Prenom_1488,Finance,Juridique,2021-08-24,,Actif,3422,2021,5,72.9,12,Moyen
+1489,Nom_1489,Prenom_1489,Developpeur,Ventes,2021-04-28,,Actif,3012,2021,5.3,72.9,12,Moyen
+1490,Nom_1490,Prenom_1490,Finance,Marketing,2022-01-12,,Actif,1182,2022,4.6,80.8,12,Élevé
+1491,Nom_1491,Prenom_1491,Developpeur,Direction Générale,2022-10-16,2023-11-28,Parti,3056,2022,1.1,78,12,Élevé
+1492,Nom_1492,Prenom_1492,Finance,Service Client,2020-11-19,,Actif,4610,2020,5.8,69.6,12,Faible
+1493,Nom_1493,Prenom_1493,Manager,Ressources Humaines,2019-05-28,,Actif,4303,2019,7.2,67.7,12,Faible
+1494,Nom_1494,Prenom_1494,Developpeur,Service Client,2023-07-12,,Actif,2212,2023,3.1,73.6,12,Moyen
+1495,Nom_1495,Prenom_1495,Finance,Informatique,2019-12-08,2024-11-23,Parti,2383,2019,5,79.9,12,Élevé
+1496,Nom_1496,Prenom_1496,Analyste,Juridique,2020-04-20,,Actif,1171,2020,6.3,78.8,12,Élevé
+1497,Nom_1497,Prenom_1497,Manager,Ventes,2021-12-22,,Actif,1410,2021,4.7,73.8,12,Moyen
+1498,Nom_1498,Prenom_1498,Manager,Juridique,2023-09-21,,Actif,915,2023,2.9,73.1,12,Moyen
+1499,Nom_1499,Prenom_1499,Analyste,Marketing,2022-10-15,2024-04-13,Parti,1246,2022,1.5,68.7,12,Faible
+1500,Nom_1500,Prenom_1500,Finance,Service Client,2020-07-14,,Actif,2191,2020,6.1,74.5,12,Moyen
