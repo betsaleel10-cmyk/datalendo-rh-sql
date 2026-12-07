@@ -1,5 +1,7 @@
 # Projet RH Analytics — DataLendo
 
+> 🤖 **Réalisé avec l'IA.** Je ne suis pas développeur : les requêtes SQL de ce projet ont été écrits avec un assistant IA (Claude), sous ma direction. Les questions métier, les choix d'analyse, la vérification des résultats et les recommandations sont les miens.
+
 Analyse SQL des effectifs, de la performance et du turnover pour le service RH de DataLendo. Ce dépôt répond aux 15 questions business posées par le manager RH et fournit un dataset enrichi ainsi qu'une synthèse d'insights.
 
 ## Structure du dépôt
